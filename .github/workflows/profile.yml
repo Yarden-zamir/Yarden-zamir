@@ -1,0 +1,66 @@
+name: Profile page
+
+# Draws README.md every day. It needs no secret and no outside action, so nothing in here expires.
+on:
+  schedule: [{ cron: "17 4 * * *" }]
+  workflow_dispatch:
+  push:
+    paths: ["profile/*.py", "profile/intro.md", ".github/workflows/profile.yml"]
+
+permissions:
+  contents: write # commits the page
+  issues: write # reports old numbers
+  actions: write # keeps the schedule on
+
+concurrency: { group: "profile-${{ github.ref }}" }
+
+env:
+  GH_TOKEN: ${{ github.token }}
+  GITHUB_TOKEN: ${{ github.token }}
+  GH_REPO: ${{ github.repository }}
+  BRANCH: ${{ github.ref_name }}
+
+jobs:
+  draw:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Get the repository
+        run: |
+          gh auth setup-git
+          git clone --depth 1 --branch "$BRANCH" "https://github.com/$GH_REPO" .
+      - name: Test
+        if: github.event_name == 'push'
+        run: python3 -m unittest discover -s profile -v
+      - name: Collect the data
+        run: python3 profile/collect.py
+      - name: Draw the page
+        id: draw
+        if: ${{ !cancelled() }} # Also after a failed collect, so the page can say that it is old.
+        run: python3 profile/render.py
+      - name: Save the page
+        if: ${{ !cancelled() && steps.draw.outcome == 'success' }}
+        run: |
+          git add README.md profile/data.json profile/img
+          git diff --cached --quiet && exit 0
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
+            commit -q -m "chore: update the profile page"
+          git push || { git pull --rebase -q && git push; }
+      - name: Keep the schedule on # GitHub turns a schedule off after 60 quiet days. This starts the count again.
+        if: ${{ !cancelled() && github.ref_name == github.event.repository.default_branch }}
+        run: gh workflow enable profile.yml
+      - name: Report old numbers
+        if: ${{ !cancelled() }}
+        env:
+          OLD: ${{ steps.draw.outputs.old }}
+          FAILED: ${{ job.status == 'failure' }}
+          RUN: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+          TITLE: The profile page shows old numbers
+        run: |
+          open=$(gh issue list --state open --search "in:title \"$TITLE\"" --json number,title --jq "map(select(.title == \"$TITLE\"))[0].number // empty")
+          if [ -n "$OLD" ] || [ "$FAILED" = true ]; then
+            [ -n "$open" ] || gh issue create --title "$TITLE" --assignee "$GITHUB_REPOSITORY_OWNER" \
+              --body "The daily update has a problem. Old sources: ${OLD:-none yet, but the run failed}. The log is in $RUN. This issue closes itself after the next good run."
+          elif [ -n "$open" ]; then
+            gh issue close "$open" --comment "The numbers are fresh again: $RUN"
+          fi
