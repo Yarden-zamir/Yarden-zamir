@@ -1,6 +1,6 @@
 {
  "curseforge": {
-  "at": "2026-12-25T16:59:26Z",
+  "at": "2026-12-25T17:01:36Z",
   "data": {
    "ae2-personal-me-system": 395,
    "columnquickswap": 146,
@@ -10,9 +10,9 @@
   }
  },
  "github": {
-  "at": "2026-12-25T16:59:26Z",
+  "at": "2026-12-25T17:01:36Z",
   "data": {
-   "contributions": 16402,
+   "contributions": 16405,
    "repos": [
     {
      "commits": 376,
@@ -659,19 +659,19 @@
      }
     },
     {
-     "commits": 275,
+     "commits": 277,
      "createdAt": "2023-02-25T13:33:07Z",
      "description": "🥑",
      "homepageUrl": "https://brew.yarden-zamir.com",
      "isArchived": false,
      "isFork": false,
-     "last": "2026-12-25T09:43:53Z",
+     "last": "2026-12-25T17:01:17Z",
      "name": "homebrew-tap",
      "nameWithOwner": "Yarden-zamir/homebrew-tap",
      "primaryLanguage": {
       "name": "HTML"
      },
-     "recent": 84,
+     "recent": 86,
      "releases": {
       "totalCount": 0
      }
@@ -1357,19 +1357,19 @@
      }
     },
     {
-     "commits": 1951,
+     "commits": 1952,
      "createdAt": "2026-05-28T14:49:23Z",
      "description": "Deploy GitHub repos to your own VPS with GitHub Actions, with pull request previews",
      "homepageUrl": "https://kitshn.yarden-zamir.com",
      "isArchived": false,
      "isFork": false,
-     "last": "2026-12-25T16:58:34Z",
+     "last": "2026-12-25T17:01:21Z",
      "name": "kitshn",
      "nameWithOwner": "Yarden-zamir/kitshn",
      "primaryLanguage": {
       "name": "TypeScript"
      },
-     "recent": 1906,
+     "recent": 1907,
      "releases": {
       "totalCount": 620
      }
@@ -2515,13 +2515,13 @@
     ],
     [
      "2026-12-20",
-     1265
+     1268
     ]
    ]
   }
  },
  "modrinth": {
-  "at": "2026-12-25T16:59:26Z",
+  "at": "2026-12-25T17:01:36Z",
   "data": {
    "ae2-personal-me-system": {
     "description": "provides a wearable personal terminal that replaces your inventory key",
@@ -2590,7 +2590,7 @@
   }
  },
  "releases": {
-  "at": "2026-12-25T16:59:26Z",
+  "at": "2026-12-25T17:01:36Z",
   "data": {
    "Yarden-zamir/ProjectGear": 1999,
    "Yarden-zamir/bookmarkctl": 7,
@@ -2615,7 +2615,7 @@
   }
  },
  "sites": {
-  "at": "2026-12-25T16:59:26Z",
+  "at": "2026-12-25T17:01:36Z",
   "data": {
    "Yarden-zamir/climbing": "https://climbing.yarden-zamir.com",
    "Yarden-zamir/free-oracle-vps": "https://free-oracle-vps.yarden-zamir.com",
@@ -2633,7 +2633,7 @@
   }
  },
  "tap": {
-  "at": "2026-12-20T04:17:00Z",
+  "at": "2026-12-25T17:01:36Z",
   "data": [
    {
     "desc": "Browse, search, and resume Claude Code and opencode sessions with fzf",

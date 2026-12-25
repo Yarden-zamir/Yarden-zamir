@@ -4,7 +4,7 @@ I started with open source modding and game development, then tooling, team mana
 
 **[yarden-zamir.com](https://www.yarden-zamir.com)** · **[CV](https://cv.yarden-zamir.com)** · **[Homebrew tap](https://brew.yarden-zamir.com)**
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/img/year-dark.svg"><img src="profile/img/year-light.svg" alt="16,402 contributions in a year, as of 20 December 2026"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="profile/img/downloads-dark.svg"><img src="profile/img/downloads-light.svg" alt="144,016 downloads: 62,972 on Modrinth, 58,067 on CurseForge, 22,977 on GitHub"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="profile/img/counts-dark.svg"><img src="profile/img/counts-light.svg" alt="11 projects open to try, 41 started in the last 12 months, 26 quiet for more than 2 years"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/img/year-dark.svg"><img src="profile/img/year-light.svg" alt="16,405 contributions in a year, as of 25 December 2026"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="profile/img/downloads-dark.svg"><img src="profile/img/downloads-light.svg" alt="144,016 downloads: 62,972 on Modrinth, 58,067 on CurseForge, 22,977 on GitHub"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="profile/img/counts-dark.svg"><img src="profile/img/counts-light.svg" alt="11 projects open to try, 41 started in the last 12 months, 26 quiet for more than 2 years"></picture>
 
 ### What I work on now
 
@@ -41,4 +41,4 @@ I started with open source modding and game development, then tooling, team mana
 - **[ae2-personal-me-system](https://modrinth.com/project/ae2-personal-me-system)** Add a bauble to replace inventory with me system (1,228 downloads)
 - **[Column-Quick-Swap](https://modrinth.com/project/column-quick-swap)** Hold a key to quickly change items in hotbar with items in inventory (902 downloads)
 
-<sub>⚠️ **Some of these numbers are old.** The last full update was on 20 December 2026. This page draws itself every day from public data. [All 92 projects](https://github.com/Yarden-zamir?tab=repositories)</sub>
+<sub>Updated on 25 December 2026. This page draws itself every day from public data. [All 92 projects](https://github.com/Yarden-zamir?tab=repositories)</sub>
