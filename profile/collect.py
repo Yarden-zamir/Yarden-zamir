@@ -19,7 +19,7 @@ from pathlib import Path
 
 LOGIN = "Yarden-zamir"
 OWNERS = [LOGIN, "game-design-driven"]
-TAP = "https://brew.yarden-zamir.com/formulae.json"
+TAP = "https://brew.yarden-zamir.com/drill-404.json"
 HIDDEN = ["example.yarden-zamir.com", "shahar-zamir.com"]  # Each entry also hides its subdomains.
 IGNORED_HEADLINES = {"chore: add MIT license"}  # A housekeeping pass, not work on a project.
 RECENT_DAYS = 90
