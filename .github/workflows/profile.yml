@@ -57,7 +57,7 @@ jobs:
           RUN: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
           TITLE: The profile page shows old numbers
         run: |
-          open=$(gh issue list --state open --search "in:title \"$TITLE\"" --json number,title --jq "map(select(.title == \"$TITLE\"))[0].number // empty")
+          open=$(gh issue list --state open --limit 200 --json number,title --jq "map(select(.title == \"$TITLE\"))[0].number // empty")
           if [ -n "$OLD" ] || [ "$FAILED" = true ]; then
             [ -n "$open" ] || gh issue create --title "$TITLE" --assignee "$GITHUB_REPOSITORY_OWNER" \
               --body "The daily update has a problem. Old sources: ${OLD:-none yet, but the run failed}. The log is in $RUN. This issue closes itself after the next good run."
