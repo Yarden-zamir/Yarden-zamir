@@ -4,7 +4,7 @@ I started with open source modding and game development, then tooling, team mana
 
 **[yarden-zamir.com](https://www.yarden-zamir.com)** · **[CV](https://cv.yarden-zamir.com)** · **[Homebrew tap](https://brew.yarden-zamir.com)**
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/img/year-dark.svg"><img src="profile/img/year-light.svg" alt="16,397 contributions in a year, as of 25 December 2026"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="profile/img/downloads-dark.svg"><img src="profile/img/downloads-light.svg" alt="144,001 downloads: 62,972 on Modrinth, 58,067 on CurseForge, 22,962 on GitHub"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="profile/img/counts-dark.svg"><img src="profile/img/counts-light.svg" alt="11 projects open to try, 41 started in the last 12 months, 26 quiet for more than 2 years"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/img/year-dark.svg"><img src="profile/img/year-light.svg" alt="16,399 contributions in a year, as of 25 December 2026"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="profile/img/downloads-dark.svg"><img src="profile/img/downloads-light.svg" alt="144,001 downloads: 62,972 on Modrinth, 58,067 on CurseForge, 22,962 on GitHub"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="profile/img/counts-dark.svg"><img src="profile/img/counts-light.svg" alt="11 projects open to try, 41 started in the last 12 months, 26 quiet for more than 2 years"></picture>
 
 ### What I work on now
 
