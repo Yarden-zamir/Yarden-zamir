@@ -15,8 +15,8 @@ jobs:
           for op in ("state.read",):
               q = urllib.request.Request(f"{S}/deploy/op/{op}", b"{}", {"authorization": "Bearer " + t, "content-type": "application/json", "user-agent": "github-profile-page"})
               try:
-                  b = json.load(urllib.request.urlopen(q, timeout=40)); v = b.get("result", b.get("value", b)); cards = v.get("cards", [])
-                  print(op, "keys", sorted(b), "cards", len(cards), "public", sum(bool(c.get("publicView")) for c in cards), "rooms", len(v.get("rooms", [])))
+                  b = json.load(urllib.request.urlopen(q, timeout=40)); v = b["data"]; cards = v.get("cards", [])
+                  print(op, "keys", sorted(b), "cards", len(cards), "public", sum(bool(c.get("publicView")) for c in cards), "rooms", len(v.get("rooms", [])), "everyone", sum(any(g.get("leafId") == "everyone" for g in c.get("grants") or []) for c in cards), "roomKnown", sum(c.get("roomId") in {x["id"] for x in v["rooms"]} for c in cards), "roomFields", sorted(v["rooms"][0]) if v["rooms"] else None, "cardFields", sorted(cards[0]) if cards else None, "hasPublicSites", any(x["id"] == "circle:everyone" for x in v["rooms"]))
               except urllib.error.HTTPError as e:
                   d = json.loads(e.read() or b"{}"); print(op, e.code, (d.get("error") or {}).get("code"), str((d.get("error") or {}).get("message"))[:200])
           PY
