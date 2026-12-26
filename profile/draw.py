@@ -3,7 +3,6 @@ import html
 import json
 import math
 import re
-from functools import lru_cache
 from pathlib import Path
 
 HERE = Path(__file__).parent
@@ -24,23 +23,17 @@ FONTS = json.loads((HERE / "glyphs.json").read_text())
 SANS, BOLD, MONO = "sans500", "sans800", "mono500"
 
 
-@lru_cache(None)
-def outline(font, char):
-    width, path = FONTS[font]["glyphs"][char]
-    return width / FONTS[font]["em"], re.findall(r"([MLQCZ])([^MLQCZ]*)", path)
-
-
 def drawable(text):
     return re.sub(r"\s+", " ", "".join(c for c in text if c in FONTS[SANS]["glyphs"])).strip()
 
 
 def width(text, font, size, track=0):
-    return sum(outline(font, c)[0] * size + track for c in text)
+    return sum(FONTS[font]["glyphs"][c][0] / FONTS[font]["em"] * size + track for c in text)
 
 
 class Picture:
     def __init__(self, width, height, theme, title):
-        self.width, self.height, self.theme, self.title, self.parts = width, height, theme, title, []
+        self.width, self.height, self.theme, self.title, self.parts, self.letters = width, height, theme, title, [], {}
 
     def rect(self, x, y, w, h, fill, radius=0, border=0):
         line = f' stroke="{self.theme["border"]}" stroke-width="{border}"' if border else ""
@@ -49,14 +42,16 @@ class Picture:
     def text(self, x, y, text, font=SANS, size=13.5, fill="ink", end=False, track=0):
         if end:
             x -= width(text, font, size, track)
-        scale, d = size / FONTS[font]["em"], []
+        # Each letter is drawn once per picture, in the units of its font, and used again wherever it appears.
+        scale, at, letters = size / FONTS[font]["em"], 0, []
         for char in text:
-            advance, path = outline(font, char)
-            for command, numbers in path:
-                n = [int(v) for v in numbers.split()]
-                d.append(command + " ".join(f"{x + a * scale:.1f} {y - b * scale:.1f}" for a, b in zip(n[::2], n[1::2])))
-            x += advance * size + track
-        self.parts.append(f'<path fill="{self.theme.get(fill, fill)}" d="{"".join(d)}"/>')
+            advance, d = FONTS[font]["glyphs"][char]
+            if d:
+                name = f"{font[0]}{font[-3]}{ord(char):x}"
+                self.letters[name] = d
+                letters.append(f'<use href="#{name}" x="{at:.0f}"/>')
+            at += advance + track / scale
+        self.parts.append(f'<g fill="{self.theme.get(fill, fill)}" transform="translate({x:.1f} {y:.1f}) scale({scale:.5f} -{scale:.5f})">{"".join(letters)}</g>')
 
     def tag(self, right, y, text, fill, tilt=0):
         text = text.upper()
@@ -67,8 +62,9 @@ class Picture:
         self.parts.append("</g>")
 
     def svg(self):
+        letters = "".join(f'<path id="{name}" d="{d}"/>' for name, d in sorted(self.letters.items()))
         return (f'<svg xmlns="http://www.w3.org/2000/svg" width="{self.width}" height="{self.height}" viewBox="0 0 {self.width} {self.height}" role="img">'
-                f'<title>{html.escape(self.title)}</title>{"".join(self.parts)}</svg>\n')
+                f'<title>{html.escape(self.title)}</title><defs>{letters}</defs>{"".join(self.parts)}</svg>\n')
 
 
 def picture(name, wide, alt, draw, link=None, left=False, start=0, full=None):
