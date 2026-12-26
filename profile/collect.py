@@ -20,6 +20,7 @@ import urllib.error
 import urllib.parse
 import urllib.request
 from pathlib import Path
+from xml.etree import ElementTree
 
 LOGIN = "Yarden-zamir"
 OWNERS = [LOGIN, "game-design-driven"]
@@ -221,7 +222,7 @@ def hidden(host):
 def icon_links(page):
     """The icons that a page names, the best one for a small picture first: SVG, then small, then the big ones for phones."""
     found = []
-    for tag in re.findall(r"<link\b[^>]*>", page, re.I):
+    for tag in re.findall(r"""<link\b(?:"[^"]*"|'[^']*'|[^>"'])*>""", page, re.I):
         named = {k.lower(): html.unescape(a or b or c) for k, a, b, c in re.findall(r"""([\w-]+)\s*=\s*(?:"([^"]*)"|'([^']*)'|([^\s>]+))""", tag)}
         rel, href = named.get("rel", "").lower(), named.get("href", "")
         if href and "icon" in rel and "mask" not in rel:
@@ -240,7 +241,11 @@ def as_picture(raw):
     kinds = ((b"\x89PNG", "png"), (b"\xff\xd8", "jpeg"), (b"GIF8", "gif"), (b"\0\0\1\0", "x-icon"))
     kind = next((name for start, name in kinds if raw.startswith(start)), None)
     if not kind and b"<svg" in raw[:2000] and b"http://www.w3.org/2000/svg" in raw:
-        kind = "svg+xml"
+        try:
+            ElementTree.fromstring(raw)  # A drawing that is cut off would show as a broken picture.
+            kind = "svg+xml"
+        except ElementTree.ParseError:
+            pass
     if kind and len(raw) <= ICON_BYTES:
         return f"data:image/{kind};base64,{base64.b64encode(raw).decode()}"
 
@@ -250,7 +255,9 @@ def icon_of(links):
     broken = False
     for link in links:
         try:
-            if picture := as_picture(fetch(link, tries=1)):
+            kind, _, inline = link.partition(",")
+            raw = fetch(link, tries=1) if not link.startswith("data:") else base64.b64decode(inline) if kind.endswith("base64") else urllib.parse.unquote_to_bytes(inline)
+            if picture := as_picture(raw):
                 return picture
         except urllib.error.HTTPError as error:
             broken = broken or error.code >= 500

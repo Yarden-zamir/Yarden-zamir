@@ -143,6 +143,13 @@ class Profile(unittest.TestCase):
         self.assertEqual([found[hosts[n]]["icon"] for n in "bcd"], ["", "", ""])  # Two share one, and one has none.
         self.assertEqual(found[hosts["e"]]["icon"], "data:old")  # The icon did not answer today, so the last one stays.
 
+    def test_an_icon_inside_the_page(self):
+        svg = '<svg xmlns="http://www.w3.org/2000/svg"><circle r="1"/></svg>'
+        page = f"""<link rel="icon" href='data:image/svg+xml,{svg}' /><title>x</title>"""
+        with mock.patch.object(collect, "fetch", side_effect=AssertionError):
+            self.assertTrue(collect.icon_of(collect.icon_links(page)).startswith("data:image/svg+xml;base64,"))
+        self.assertIsNone(collect.as_picture(svg[:-6].encode()))
+
     def test_the_best_icon_comes_first(self):
         page = """<link rel="apple-touch-icon" href="/big.png"><link rel=icon sizes="16x16" href=/16.png><link rel="icon" sizes="48x48" href="/48.png">
                   <link rel="mask-icon" href="/mask.svg"><link rel="stylesheet" href="/x.css"><link rel="shortcut icon" type="image/svg+xml" href='/a.svg?x=1&amp;y=2'>"""
