@@ -44,7 +44,7 @@ def build(data):
     stars = sum(r["stargazerCount"] for r in own) + numbers["private_stars"]
     downloads = [("Modrinth", sum(m["downloads"] for m in data["modrinth"]["data"].values() if m["own"]), "green"),
                  ("CurseForge", sum(data["curseforge"]["data"].values()), "violet"),
-                 ("GitHub", sum(data["releases"]["data"].values()), "accent")]
+                 ("Homebrew / GitHub", sum(data["releases"]["data"].values()), "accent")]
     total = sum(n for _, n, _ in downloads)
     # The site with the newest commit comes first. Sites without a known commit or release stand at the end.
     live = sorted(((h, s) for h, s in sites.items() if s["live"]), key=lambda s: s[0])
@@ -89,7 +89,7 @@ def build(data):
         stamp(p, right - 104, 351, level, top)
         rule(p, x, right, y - 8)
         y += 18
-        line(p, x, right, y, "Downloads", f"{total:,}")
+        line(p, x, right, y, "Downloads (1 = 1k)", f"{total:,}")
         at_x = x
         for name, n, color in downloads:
             p.rect(at_x, y + 9, 8, 8, color, 1.5)
@@ -97,7 +97,6 @@ def build(data):
             note = f"{name} {n / 1000:.0f}k"
             p.text(at_x, y + 17, note, SANS, 12.5, "muted")
             at_x += width(note, SANS, 12.5) + 14
-        p.text(right, y + 17, "box = 1,000", SANS, 12.5, "muted", end=True)
         y += 25 + boxes(p, downloads, x, y + 25) + 22
         graveyard = f"{drawable(risen[0])} is back from the dead!" if risen else "projects with no commit from me in 2+ years"
         for name, n, note, shapes in (("Graveyard", grave, graveyard, ["stone"] * grave),
