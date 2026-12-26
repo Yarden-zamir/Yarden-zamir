@@ -109,8 +109,8 @@ class Profile(unittest.TestCase):
         self.assertIn("down", self.check(was, {host: None}, shown=[host])[host])  # Still on the map, but broken.
 
     def test_every_project_of_the_week_has_a_box(self):
-        for n in (0, 1, 13, 14, 18, 30, 49):
-            week = [{"name": f"thing-{i}", "week": n - i} for i in range(n)]
+        for n in (0, 1, 13, 14, 18, 30, 37):
+            week = [{"name": f"thing-{i}", "nameWithOwner": f"me/thing-{i}", "week": n - i} for i in range(n)]
             p = draw.Picture(shop.WIDE, 0, draw.LIGHT, "")
             empty = draw.Picture(shop.WIDE, 0, draw.LIGHT, "")
             shop.checkout(p, week, "working")
@@ -142,6 +142,25 @@ class Profile(unittest.TestCase):
         self.assertEqual(found[hosts["a"]]["icon"], collect.as_picture(png(1)))
         self.assertEqual([found[hosts[n]]["icon"] for n in "bcd"], ["", "", ""])  # Two share one, and one has none.
         self.assertEqual(found[hosts["e"]]["icon"], "data:old")  # The icon did not answer today, so the last one stays.
+
+    def test_a_project_icon_comes_from_its_site_or_its_files(self):
+        files = ["mod/a/b/c/icon.png", "docs/icon.png", "web/public/favicon.ico", "public/favicon.svg", "src/icons.svg"]
+        self.data["github"]["data"]["repos"] = [{"nameWithOwner": f"me/{n}", "week": w} for n, w in (("site", 2), ("files", 1), ("quiet", 0), ("bare", 1))]
+        self.data["sites"]["data"] = {"site.example": {"repo": "me/site", "icon": "data:site"}}
+        asked = []
+
+        def fetch(link, headers=None, tries=4):
+            asked.append(link)
+            if "/git/trees/" in link:
+                return json.dumps({"tree": [{"path": f, "size": 99} for f in (files if "me/files" in link else [])]}).encode()
+            return b"\x89PNG" + link.encode()
+        with mock.patch.object(collect, "fetch", side_effect=fetch), mock.patch.dict("os.environ", {"GITHUB_TOKEN": "x"}):
+            icons = collect.project_icons(self.data)
+        self.assertEqual((sorted(icons), icons["me/site"]), (["me/files", "me/site"], "data:site"))
+        self.assertIn("https://raw.githubusercontent.com/me/files/HEAD/public/favicon.svg", asked)
+        self.data["icons"] = {"data": {"me/files": "data:last"}}
+        with mock.patch.object(collect, "fetch", side_effect=collect.http.client.IncompleteRead(b"")), mock.patch.dict("os.environ", {"GITHUB_TOKEN": "x"}):
+            self.assertEqual(collect.project_icons(self.data), {"me/site": "data:site", "me/files": "data:last"})
 
     def test_an_icon_inside_the_page(self):
         svg = '<svg xmlns="http://www.w3.org/2000/svg"><circle r="1"/></svg>'
@@ -191,7 +210,7 @@ class Profile(unittest.TestCase):
         path = Path(tempfile.mkdtemp()) / "data.json"
         path.write_text(json.dumps(self.data))
         broken = mock.Mock(side_effect=RuntimeError("down"))
-        names = ("github", "modrinth", "tap", "sites", "curseforge", "releases", "kitshn_state")
+        names = ("github", "modrinth", "tap", "sites", "curseforge", "releases", "kitshn_state", "project_icons")
         with mock.patch.multiple(collect, DATA=path, **{n: broken for n in names}):
             collect.main()
         self.assertEqual(json.loads(path.read_text()), self.data)

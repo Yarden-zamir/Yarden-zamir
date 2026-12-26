@@ -3,11 +3,11 @@ import datetime as dt
 import math
 
 from collect import is_dead
-from draw import BOLD, MONO, SANS, drawable, line, middle, paper, rule, things, width
+from draw import BOLD, MONO, SANS, drawable, icon, line, middle, paper, rule, things, width
 
 WIDE = 836
 NAMED = 13  # The busiest projects get a big box with a name.
-PILE = 13  # The small boxes stand in up to 3 layers on this many places.
+PILE = 9  # The small boxes stand in up to 3 layers on this many places.
 SLOT = 31.6  # The 13th box ends at the middle, so no box is cut where the two halves meet.
 INK = "#19191b"
 
@@ -121,22 +121,26 @@ def cat(p, x, y, mood):
         centered(p, x - 48, h - 96, "!", BOLD, 26, "coral")
 
 
-def checkout(p, week, mood):
+def checkout(p, week, mood, icons={}):
     """One box on the belt for each project of this week, and the cat behind the till."""
-    floor = 164
+    floor = 184
     p.rect(1, floor, WIDE - 2, 14, "grave", 7, 1.5)
     for x in range(12, WIDE - 4, 26):
         dot(p, x, floor + 7, 3.4, "surface", "ink", 1.2)
     colors = ("green", "accent", "info", "violet", "coral")
     for i, r in enumerate(week[:NAMED]):
         name, x = drawable(r["name"]), 8.5 + i * SLOT
-        tall = max(46, 34 + min(82, 11 * math.log2(r["week"] + 1)))
+        tall = 54 + min(82, 11 * math.log2(r["week"] + 1))
+        picture = icons.get(r["nameWithOwner"])
+        foot = 28 if picture else 6  # The name starts above the icon.
         p.rect(x, floor - tall, 27, tall, colors[i % 5], 3, 1.5)
         p.rect(x, floor - tall, 27, 7, "#ffffff", 3, 1.2)
-        size = min(12.5, 12 * (tall - 16) / width(name, BOLD, 12))
-        p.parts.append(f'<g transform="translate({x + 17.8:.1f} {floor - 6}) rotate(-90)">')
+        size = min(12.5, 12 * (tall - 10 - foot) / width(name, BOLD, 12))
+        p.parts.append(f'<g transform="translate({x + 17.8:.1f} {floor - foot}) rotate(-90)">')
         p.text(0, 0, name, BOLD, size, INK)
         p.parts.append("</g>")
+        if picture:
+            icon(p, x + 4, floor - 24, 19, picture, on_color=True)
         centered(p, x + 13.5, floor - tall - 5, f"{r['week']:,}", BOLD, 11, "ink")
     # The quiet projects are still there, as a pile of small boxes without a name.
     small = week[NAMED:]
@@ -144,7 +148,10 @@ def checkout(p, week, mood):
     left, spot = len(small), 0
     for layer in range(3):
         for i in range(min(left, base - layer)):
-            p.rect(8.5 + NAMED * SLOT + (i + layer / 2) * 15.5, floor - 14 * (layer + 1), 14, 14, colors[(spot + NAMED) % 5], 2, 1.3)
+            x, y = 8.5 + NAMED * SLOT + (i + layer / 2) * 21.5, floor - 20 * (layer + 1)
+            p.rect(x, y, 20, 20, colors[(spot + NAMED) % 5], 2.5, 1.4)
+            if picture := icons.get(small[spot]["nameWithOwner"]):
+                icon(p, x + 2.5, y + 2.5, 15, picture, radius=2, on_color=True)
             spot += 1
         left = len(small) - spot
     if not week:

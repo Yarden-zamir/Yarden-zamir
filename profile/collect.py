@@ -9,6 +9,7 @@ import base64
 import datetime as dt
 import hashlib
 import html
+import http.client
 import json
 import os
 import re
@@ -59,7 +60,7 @@ def fetch(url, data=None, headers={}, tries=4):
             if n == tries - 1 or error.code in (401, 404):
                 raise
             time.sleep(4 * 2**n)
-        except (urllib.error.URLError, TimeoutError, ConnectionError):
+        except (urllib.error.URLError, TimeoutError, ConnectionError, http.client.HTTPException):
             if n == tries - 1:
                 raise
             time.sleep(4 * 2**n)
@@ -261,7 +262,7 @@ def icon_of(links):
                 return picture
         except urllib.error.HTTPError as error:
             broken = broken or error.code >= 500
-        except (urllib.error.URLError, TimeoutError, ConnectionError, ValueError, struct.error):
+        except (urllib.error.URLError, TimeoutError, ConnectionError, http.client.HTTPException, ValueError, struct.error):
             broken = True
     return None if broken else ""
 
@@ -300,7 +301,7 @@ def look(host):
                         raise
                     url = target
             return "", "", []
-        except (urllib.error.URLError, TimeoutError, ConnectionError, ValueError):
+        except (urllib.error.URLError, TimeoutError, ConnectionError, http.client.HTTPException, ValueError):
             time.sleep(2 * n)
     return None, "", []
 
@@ -374,12 +375,15 @@ def sites(data):
     by_name = {r["name"].lower(): r for r in gh["repos"] if not r["isFork"]}
     private = json.loads(os.environ.get("ACCOUNT_NUMBERS") or "{}").get("private_last", {})
 
+    def repo_of(host):
+        number = data["kitshn"]["data"].get("repos", {}).get(host)
+        repo = numbers.get(number) or repos.get(host) or by_name.get(host) or by_name.get((titles[host] or "").lower())
+        return repo or next((r for r in gh["repos"] if not r["isFork"] and host_of(r["homepageUrl"] or "") == host), {})
+
     def last_commit(host):
         """The day of the last commit behind a site. A site without a repository has the day of its last release, if known."""
         number = data["kitshn"]["data"].get("repos", {}).get(host)
-        repo = numbers.get(number) or repos.get(host) or by_name.get(host) or by_name.get((titles[host] or "").lower())
-        repo = repo or next((r for r in gh["repos"] if not r["isFork"] and host_of(r["homepageUrl"] or "") == host), None)
-        return (repo or {}).get("last") or private.get(str(number)) or answers[host][1] or known.get(host, {}).get("changed", "")
+        return repo_of(host).get("last") or private.get(str(number)) or answers[host][1] or known.get(host, {}).get("changed", "")
 
     # One site can answer at several hosts, with the same title or the same first word. Keep the shortest one.
     best, seen = [], set()
@@ -395,7 +399,7 @@ def sites(data):
         was, title = known.get(host, {}), titles[host]
         if not was and not title:
             continue
-        entry = {"changed": last_commit(host), "title": title or was["title"], "live": host in best, "kitshn": host in shown or was.get("kitshn", False),
+        entry = {"changed": last_commit(host), "repo": repo_of(host).get("nameWithOwner", ""), "title": title or was["title"], "live": host in best, "kitshn": host in shown or was.get("kitshn", False),
                  "since": was.get("since") or (repos[host]["createdAt"][:10] if host in repos else today)}
         # A site that kitshn no longer shows was closed on purpose, so it gets no sign.
         broken = title is None and (host in shown or not entry["kitshn"]) or title == "" and host in shown
@@ -409,6 +413,36 @@ def sites(data):
         if shown_icons.count(entry["icon"]) > 1:
             entry["icon"] = ""
     return result
+
+
+# An icon file near the top of a repository, such as public/favicon.svg. Deeper ones are art of a game or a test.
+ICON_FILE = re.compile(r"^(?:[^/]+/){0,3}(favicon|app-?icon|icon|logo)(?:[-_]?\d+(?:x\d+)?)?\.(svg|png|ico)$", re.I)
+
+
+def project_icons(data):
+    """The icon of each project of this week. Most have one on their site, and the rest is looked up in the repository."""
+    on_site = {s["repo"]: s["icon"] for s in data["sites"]["data"].values() if s.get("icon") and s.get("repo")}
+    week = [r["nameWithOwner"] for r in data["github"]["data"]["repos"] if r["week"]]
+    headers = {"Authorization": f"bearer {os.environ['GITHUB_TOKEN']}"}
+
+    last = data.get("icons", {}).get("data", {})
+
+    def find(name):
+        try:
+            return on_site.get(name) or in_files(name)
+        except Exception as error:  # An icon is decoration, so it never stops the page.
+            print(f"::warning::no answer about the icon of {name}, keeping the last one: {error}")
+            return last.get(name, "")
+
+    def in_files(name):
+        files = json.loads(fetch(f"https://api.github.com/repos/{name}/git/trees/HEAD?recursive=1", headers=headers))["tree"]
+        found = [(f["path"], ICON_FILE.match(f["path"])) for f in files if f.get("size", ICON_BYTES + 1) <= ICON_BYTES]
+        # A favicon is made for a small place. Then SVG before a photo, and the file nearest to the top.
+        best = sorted((m[1].lower() != "favicon", m[2].lower() != "svg", path.count("/"), path) for path, m in found if m)
+        return icon_of([f"https://raw.githubusercontent.com/{name}/HEAD/{urllib.parse.quote(path)}" for *_, path in best[:3]]) or last.get(name, "") * bool(best)
+
+    with cf.ThreadPoolExecutor(6) as pool:
+        return {name: icon for name, icon in zip(week, pool.map(find, week)) if icon}
 
 
 def main():
@@ -434,6 +468,7 @@ def main():
         gh = data["github"]["data"]
         second = [("sites", lambda: sites(data)), ("curseforge", lambda: curseforge(data), True), ("releases", lambda: releases(gh), True)]
         list(pool.map(lambda s: refresh(*s), second))
+    refresh("icons", lambda: project_icons(data))
     account(data)
     DATA.write_text(json.dumps(data, indent=1, ensure_ascii=False, sort_keys=True) + "\n")
 

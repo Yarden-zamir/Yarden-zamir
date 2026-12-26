@@ -34,6 +34,7 @@ def width(text, font, size, track=0):
 class Picture:
     def __init__(self, width, height, theme, title):
         self.width, self.height, self.theme, self.title, self.parts, self.letters = width, height, theme, title, [], {}
+        self.view = (0, width)  # What shows of the drawing. A part outside of it needs no big data.
 
     def rect(self, x, y, w, h, fill, radius=0, border=0):
         line = f' stroke="{self.theme["border"]}" stroke-width="{border}"' if border else ""
@@ -67,13 +68,16 @@ class Picture:
                 f'<title>{html.escape(self.title)}</title><defs>{letters}</defs>{"".join(self.parts)}</svg>\n')
 
 
-def icon(p, x, y, size, address, name, key):
+def icon(p, x, y, size, address, name="", key="", radius=4, on_color=False):
     """The icon of a site on a light tile, so a dark icon shows in the dark too. Without one, the first letter in a color."""
     if address:
-        if p.theme is DARK:
-            p.rect(x, y, size, size, "ink", 4)
-        p.parts.append(f'<clipPath id="tile"><rect x="{x}" y="{y}" width="{size}" height="{size}" rx="4"/></clipPath>'
-                       f'<image href="{html.escape(address)}" x="{x}" y="{y}" width="{size}" height="{size}" clip-path="url(#tile)"/>')
+        if x + size < p.view[0] or x > p.view[1]:
+            return
+        tile = f"tile{len(p.parts)}"
+        if p.theme is DARK or on_color:
+            p.rect(x, y, size, size, "#ffffff" if on_color else "ink", radius)
+        p.parts.append(f'<clipPath id="{tile}"><rect x="{x:g}" y="{y:g}" width="{size}" height="{size}" rx="{radius}"/></clipPath>'
+                       f'<image href="{html.escape(address)}" x="{x:g}" y="{y:g}" width="{size}" height="{size}" clip-path="url(#{tile})"/>')
         return
     p.rect(x, y, size, size, ("green", "accent", "info", "violet", "coral")[sum(map(ord, key)) % 5], 4, 1.2)
     letter = next((c for c in name.upper() if c.isalnum()), "?")
@@ -86,6 +90,7 @@ def picture(name, wide, alt, draw, link=None, left=False, start=0, full=None):
     height = round(draw(Picture(full or wide, 0, LIGHT, alt)))
     for theme_name, theme in (("light", LIGHT), ("dark", DARK)):
         p = Picture(full or wide, height, theme, alt)
+        p.view = (start, start + wide)
         draw(p)
         svg = p.svg().replace(f'width="{p.width}" height="{height}" viewBox="0 0 {p.width}', f'width="{wide}" height="{height}" viewBox="{start} 0 {wide}', 1)
         (IMG / f"{name}-{theme_name}.svg").write_text(svg)
