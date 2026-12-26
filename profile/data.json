@@ -15,7 +15,7 @@
   }
  },
  "curseforge": {
-  "at": "2026-12-26T09:35:12Z",
+  "at": "2026-12-26T09:36:44Z",
   "data": {
    "ae2-personal-me-system": 395,
    "columnquickswap": 146,
@@ -25,9 +25,9 @@
   }
  },
  "github": {
-  "at": "2026-12-26T09:35:12Z",
+  "at": "2026-12-26T09:36:44Z",
   "data": {
-   "contributions": 16531,
+   "contributions": 16532,
    "days": [
     [
      "2026-12-13",
@@ -83,7 +83,7 @@
     ],
     [
      "2026-12-26",
-     54
+     55
     ]
    ],
    "joined": "2014-07-16",
@@ -277,17 +277,17 @@
      "stargazerCount": 1
     },
     {
-     "commits": 43,
+     "commits": 44,
      "createdAt": "2022-01-18T09:03:46Z",
      "databaseId": 449212356,
      "description": "My GitHub profile README",
      "homepageUrl": null,
      "isArchived": false,
      "isFork": false,
-     "last": "2026-12-26T09:03:47Z",
+     "last": "2026-12-26T09:36:04Z",
      "name": "Yarden-zamir",
      "nameWithOwner": "Yarden-zamir/Yarden-zamir",
-     "recent": 8,
+     "recent": 9,
      "releases": {
       "totalCount": 0
      },
@@ -2496,13 +2496,13 @@
     ],
     [
      "2026-12-20",
-     1394
+     1395
     ]
    ]
   }
  },
  "kitshn": {
-  "at": "2026-12-26T09:35:12Z",
+  "at": "2026-12-26T09:36:44Z",
   "data": {
    "off": [
     "3c22e83daee775d8",
@@ -2594,7 +2594,7 @@
   }
  },
  "modrinth": {
-  "at": "2026-12-26T09:35:12Z",
+  "at": "2026-12-26T09:36:44Z",
   "data": {
    "ae2-personal-me-system": {
     "description": "provides a wearable personal terminal that replaces your inventory key",
@@ -2663,7 +2663,7 @@
   }
  },
  "releases": {
-  "at": "2026-12-26T09:35:12Z",
+  "at": "2026-12-26T09:36:44Z",
   "data": {
    "Yarden-zamir/ProjectGear": 1999,
    "Yarden-zamir/bookmarkctl": 7,
@@ -2688,7 +2688,7 @@
   }
  },
  "sites": {
-  "at": "2026-12-26T09:35:12Z",
+  "at": "2026-12-26T09:36:44Z",
   "data": {
    "3tees.yarden-zamir.com": {
     "changed": "",
@@ -3043,7 +3043,7 @@
   }
  },
  "tap": {
-  "at": "2026-12-26T09:35:12Z",
+  "at": "2026-12-26T09:36:44Z",
   "data": [
    {
     "desc": "Browse, search, and resume Claude Code and opencode sessions with fzf",
