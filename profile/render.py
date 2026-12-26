@@ -89,7 +89,7 @@ def build(data):
         stamp(p, right - 104, 351, level, top)
         rule(p, x, right, y - 8)
         y += 18
-        line(p, x, right, y, "Downloads (1 box = 1,000)", f"{total:,}")
+        line(p, x, right, y, "Downloads (1 = 1k)", f"{total:,}")
         at_x = x
         for name, n, color in downloads:
             p.rect(at_x, y + 9, 8, 8, color, 1.5)
