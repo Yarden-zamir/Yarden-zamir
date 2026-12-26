@@ -34,6 +34,7 @@ jobs:
         if: github.event_name == 'push'
         run: python3 -m unittest discover -s profile -v
       - name: Collect the data
+        env: { ACCOUNT_NUMBERS: "${{ vars.ACCOUNT_NUMBERS }}" }
         run: python3 profile/collect.py
       - name: Draw the page
         id: draw

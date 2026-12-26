@@ -164,9 +164,10 @@ def build(data):
         old_picture.unlink()
     github, sites, tap = data["github"]["data"], data["sites"]["data"], data["tap"]["data"]
     own = [r for r in github["repos"] if not r["isFork"]]
-    grave = sum(r["createdAt"] < ago(730) and r["last"] < ago(730) for r in own)
+    grave = sum(r["createdAt"] < ago(730) and r["last"] < ago(730) for r in own) + data["account"]["data"]["private_grave"]
     tourists = sum(r["isFork"] and not r["commits"] for r in github["repos"])
-    stars = sum(r["stargazerCount"] for r in own)
+    numbers = data["account"]["data"]
+    stars = sum(r["stargazerCount"] for r in own) + numbers["private_stars"]
     downloads = [("Modrinth", sum(m["downloads"] for m in data["modrinth"]["data"].values() if m["own"]), "green"),
                  ("CurseForge", sum(data["curseforge"]["data"].values()), "violet"),
                  ("GitHub", sum(data["releases"]["data"].values()), "accent")]
@@ -178,8 +179,7 @@ def build(data):
     at = {name: dt.datetime.fromisoformat(source["at"]) for name, source in data.items()}
     old = sorted(name for name, when in at.items() if NOW - when > dt.timedelta(days=OLD_AFTER_DAYS))
     day = min(at.values())
-    level, top = grade(github["numbers"], stars)
-    numbers = github["numbers"]
+    level, top = grade(numbers, stars)
 
     def receipt(p):
         x, right = 28, p.width - 31
@@ -204,8 +204,8 @@ def build(data):
         y = 289
         items = [("Stars earned", stars), ("Commits in 12 months", numbers["commits"]), ("Pull requests", numbers["pull_requests"]),
                  ("Issues", numbers["issues"]), ("Contributed to", numbers["contributed_to"]),
-                 ("Releases shipped", sum(r["releases"]["totalCount"] for r in own)),
-                 ("New projects in 12 months", sum(r["createdAt"] > ago(365) for r in own))]
+                 ("Releases shipped", sum(r["releases"]["totalCount"] for r in own) + numbers["private_releases"]),
+                 ("New projects in 12 months", sum(r["createdAt"] > ago(365) for r in own) + numbers["private_new"])]
         for name, value in items:
             line(p, x, right, y, name, f"{value:,}")
             y += 24
@@ -282,7 +282,7 @@ def build(data):
     status = f"⚠️ **Some of these numbers are old.** The last full update was on {long_date(day)}." if old else f"Updated on {long_date(day)}."
     page = ["<!-- profile/render.py writes this file every day. Edit profile/intro.md or the script, not this file. -->",
             (HERE / "intro.md").read_text().strip(), " ".join(pictures), '<br clear="left">',
-            f"<sub>{status} This page draws itself every day from public data. [All {len(own)} projects](https://github.com/{LOGIN}?tab=repositories)</sub>"]
+            f"<sub>{status} This page draws itself every day. [All {len(own)} projects](https://github.com/{LOGIN}?tab=repositories)</sub>"]
     (HERE.parent / "README.md").write_text("\n\n".join(page) + "\n")
     if output := os.environ.get("GITHUB_OUTPUT"):
         with open(output, "a") as f:

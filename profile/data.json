@@ -1,6 +1,21 @@
 {
+ "account": {
+  "at": "2026-12-26T08:19:49Z",
+  "data": {
+   "commits": 7751,
+   "contributed_to": 94,
+   "followers": 17,
+   "issues": 1073,
+   "private_grave": 6,
+   "private_new": 15,
+   "private_releases": 2,
+   "private_stars": 12,
+   "pull_requests": 4833,
+   "reviews": 16
+  }
+ },
  "curseforge": {
-  "at": "2026-12-26T08:11:21Z",
+  "at": "2026-12-26T08:20:02Z",
   "data": {
    "ae2-personal-me-system": 395,
    "columnquickswap": 146,
@@ -14,14 +29,6 @@
   "data": {
    "contributions": 16484,
    "name": "Yarden zamir",
-   "numbers": {
-    "commits": 7750,
-    "contributed_to": 18,
-    "followers": 17,
-    "issues": 928,
-    "pull_requests": 2900,
-    "reviews": 16
-   },
    "repos": [
     {
      "commits": 376,
@@ -2306,7 +2313,7 @@
   }
  },
  "kitshn": {
-  "at": "2026-12-26T08:11:21Z",
+  "at": "2026-12-26T08:20:02Z",
   "data": [
    "apk.yarden-zamir.com",
    "books.yarden-zamir.com",
@@ -2325,29 +2332,38 @@
    "gr52.yarden-zamir.com",
    "groceries.yarden-zamir.com",
    "hanukkah.yarden-zamir.com",
+   "hot-cargo-features.yarden-zamir.com",
    "kitshn-site.yarden-zamir.com",
    "kitshn.com",
    "knesset.yarden-zamir.com",
    "media.yarden-zamir.com",
+   "model-orchestration.yarden-zamir.com",
+   "money.yarden-zamir.com",
    "municipal-shekel.yarden-zamir.com",
    "news.yarden-zamir.com",
    "nimble-comet-55.yarden-zamir.com",
+   "noamzamir.com",
+   "noamzamir.yarden-zamir.com",
    "nz-south-island.yarden-zamir.com",
    "onion-climbers.com",
    "posthog-duckdb.yarden-zamir.com",
+   "prints.yarden-zamir.com",
    "psychometric-formulas.yarden-zamir.com",
    "redcanyon.yarden-zamir.com",
    "riffle.yarden-zamir.com",
    "stickfight.yarden-zamir.com",
    "stremio-subtitles.yarden-zamir.com",
+   "tal-raz.com",
+   "tal-raz.yarden-zamir.com",
    "the-riffle.yarden-zamir.com",
    "tick3d.yarden-zamir.com",
+   "wadiara.yarden-zamir.com",
    "www.yarden-zamir.com",
    "yam2yam.yarden-zamir.com"
   ]
  },
  "modrinth": {
-  "at": "2026-12-26T08:11:21Z",
+  "at": "2026-12-26T08:20:02Z",
   "data": {
    "ae2-personal-me-system": {
     "description": "provides a wearable personal terminal that replaces your inventory key",
@@ -2416,14 +2432,14 @@
   }
  },
  "releases": {
-  "at": "2026-12-26T08:11:21Z",
+  "at": "2026-12-26T08:20:02Z",
   "data": {
    "Yarden-zamir/ProjectGear": 1999,
    "Yarden-zamir/bookmarkctl": 7,
    "Yarden-zamir/claude-proxy": 42,
    "Yarden-zamir/gr52": 64,
    "Yarden-zamir/issuegator": 1,
-   "Yarden-zamir/kitshn": 13196,
+   "Yarden-zamir/kitshn": 13218,
    "Yarden-zamir/navgator": 38,
    "Yarden-zamir/nz-south-island": 53,
    "Yarden-zamir/palindromeClient": 31,
@@ -2441,7 +2457,7 @@
   }
  },
  "sites": {
-  "at": "2026-12-26T08:11:21Z",
+  "at": "2026-12-26T08:20:02Z",
   "data": {
    "3tees.yarden-zamir.com": {
     "live": true,
@@ -2538,6 +2554,11 @@
     "since": "2026-12-26",
     "title": "חידון חנוכה"
    },
+   "hot-cargo-features.yarden-zamir.com": {
+    "live": true,
+    "since": "2026-12-26",
+    "title": "Hot Cargo Features"
+   },
    "kitshn-site.yarden-zamir.com": {
     "live": false,
     "since": "2026-12-26",
@@ -2558,6 +2579,16 @@
     "since": "2026-12-26",
     "title": "Films by Yarden Zamir"
    },
+   "model-orchestration.yarden-zamir.com": {
+    "live": true,
+    "since": "2026-12-26",
+    "title": "Modern AI model orchestration · Yarden Zamir"
+   },
+   "money.yarden-zamir.com": {
+    "live": true,
+    "since": "2026-07-29",
+    "title": "money — budget"
+   },
    "municipal-shekel.yarden-zamir.com": {
     "live": false,
     "since": "2026-12-26",
@@ -2572,6 +2603,16 @@
     "live": true,
     "since": "2026-10-13",
     "title": "The Riffle · Vol. 1 · No. 11 · 19 December 2026"
+   },
+   "noamzamir.com": {
+    "live": true,
+    "since": "2026-12-18",
+    "title": "נועם זמיר — להפוך את הבית שלכם לבית אמיתי"
+   },
+   "noamzamir.yarden-zamir.com": {
+    "live": false,
+    "since": "2026-12-26",
+    "title": "נועם זמיר — להפוך את הבית שלכם לבית אמיתי"
    },
    "nz-south-island.yarden-zamir.com": {
     "live": true,
@@ -2592,6 +2633,11 @@
     "live": false,
     "since": "2025-12-24",
     "title": "prepare-to-dye.yarden-zamir.com"
+   },
+   "prints.yarden-zamir.com": {
+    "live": true,
+    "since": "2026-12-26",
+    "title": "Print Lab · Yarden Zamir"
    },
    "psychometric-formulas.yarden-zamir.com": {
     "live": true,
@@ -2623,6 +2669,16 @@
     "since": "2026-11-11",
     "title": "Subtitle Translator"
    },
+   "tal-raz.com": {
+    "live": true,
+    "since": "2026-12-18",
+    "title": "טל רז — תכשיט של טיול | ואדי עארה מזוית אחרת — מפגש בין נוף, אומנויות ותרבויות"
+   },
+   "tal-raz.yarden-zamir.com": {
+    "live": false,
+    "since": "2026-12-26",
+    "title": "טל רז — תכשיט של טיול | ואדי עארה מזוית אחרת — מפגש בין נוף, אומנויות ותרבויות"
+   },
    "the-riffle.yarden-zamir.com": {
     "live": false,
     "since": "2026-10-16",
@@ -2632,6 +2688,11 @@
     "live": true,
     "since": "2026-10-04",
     "title": "tick3d · 3D tic-tac-toe"
+   },
+   "wadiara.yarden-zamir.com": {
+    "live": true,
+    "since": "2026-12-26",
+    "title": "מרבד ירוק — ואדי עארה | מארג של אנשים, תרבויות ונופים"
    },
    "www.onion-climbers.com": {
     "live": false,
@@ -2651,7 +2712,7 @@
   }
  },
  "tap": {
-  "at": "2026-12-26T08:11:21Z",
+  "at": "2026-12-26T08:20:02Z",
   "data": [
    {
     "desc": "Browse, search, and resume Claude Code and opencode sessions with fzf",

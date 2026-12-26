@@ -22,7 +22,7 @@ class Profile(unittest.TestCase):
             self.addCleanup(patch.stop)
         self.readme = root / "README.md"
         self.addCleanup(mock.patch.stopall)
-        mock.patch.dict("os.environ", {"GITHUB_OUTPUT": str(root / "out")}).start()
+        mock.patch.dict("os.environ", {"GITHUB_OUTPUT": str(root / "out"), "ACCOUNT_NUMBERS": ""}).start()
         self.output = root / "out"
 
     def draw(self, data):
@@ -53,7 +53,7 @@ class Profile(unittest.TestCase):
         self.draw(self.data)
 
     def test_hidden_sites_stay_out(self):
-        for host in ("www.shahar-zamir.com", "example.yarden-zamir.com", "tal-raz.yarden-zamir.com", "wadiara.org.il"):
+        for host in ("www.shahar-zamir.com", "example.yarden-zamir.com", "shahar-zamir.yarden-zamir.com"):
             self.assertTrue(collect.hidden(host), host)
         self.assertFalse(collect.hidden("tick3d.yarden-zamir.com"))
         for host in ("pr.1.tick3d.yarden-zamir.com", "tal-raz-com-pr-3.yarden-zamir.com", "nimble-comet-55.yarden-zamir.com", "climbing-old.yarden-zamir.com"):
@@ -67,8 +67,13 @@ class Profile(unittest.TestCase):
                     "capabilities": {"workload": {"config": {"hostname": host}}}, "status": None}
         rooms = [{"id": "a", "name": "Public sites"}, {"id": "b", "name": "Archive"}]
         cards = [card("yes.example"), card("closed.example", public=False), card("friend.example", who="dana"), card("old.example", "b"),
-                 card("unknown.example", "c"), card("preview.example", links=["preview_of"]), card("wadiara.org.il")]
-        self.assertEqual(collect.public_hosts({"rooms": rooms, "cards": cards}), ["yes.example"])
+                 card("unknown.example", "c"), card("preview.example", links=["preview_of"]), card("shahar-zamir.com"), card("money.yarden-zamir.com", "b")]
+        self.assertEqual(collect.public_hosts({"rooms": rooms, "cards": cards}), ["money.yarden-zamir.com", "yes.example"])
+
+    def test_old_account_numbers_are_reported(self):
+        self.data["account"]["at"] = collect.ago(4)
+        self.draw(self.data)
+        self.assertEqual(self.output.read_text(), "old=account\n")
 
     def test_a_broken_source_keeps_its_answer(self):
         path = Path(tempfile.mkdtemp()) / "data.json"

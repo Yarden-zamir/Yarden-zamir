@@ -22,10 +22,12 @@ LOGIN = "Yarden-zamir"
 OWNERS = [LOGIN, "game-design-driven"]
 TAP = "https://brew.yarden-zamir.com/formulae.json"
 KITSHN = "https://kitshn.yarden-zamir.com"
-# Each entry also hides its subdomains, and every other address of the same site.
-HIDDEN = ["example.yarden-zamir.com", "shahar-zamir.com", "noamzamir.com", "tal-raz.com", "wadiara.org.il"]
+# Each entry also hides its subdomains, and every other address with the same first word.
+HIDDEN = ["example.yarden-zamir.com", "shahar-zamir.com"]
 # The kitshn map decides what the page shows: a public site in one of these Rooms stays off it.
 HIDDEN_ROOMS = {"Archive", "Private", "Shared files", "Family and friends (public)"}
+# Yarden asked for these, whatever their Room.
+SHOWN = {f"{name}.yarden-zamir.com" for name in ("money", "hot-cargo-features", "prints", "model-orchestration")}
 # Previews, old copies, and addresses that kitshn made up for a file, such as nimble-comet-55.
 NOT_A_SITE = re.compile(r"^pr[.-]?\d|\.pr\.|-pr-\d+\.|^[a-z]+-[a-z]+-\d+\.|^[^.]+-(old|next|demo|preview|staging)\.|^(kitshn|github-stats)\.yarden-zamir")
 NOT_FOR_STRANGERS = re.compile(r"\b(placeholder|superseded|deprecated|experiments?)\b", re.I)
@@ -68,9 +70,7 @@ pageInfo{hasNextPage endCursor} nodes{name nameWithOwner description homepageUrl
 
 
 def github():
-    user = graphql("""query($login:String!){user(login:$login){id name websiteUrl followers{totalCount} pullRequests{totalCount} issues{totalCount}
-        repositoriesContributedTo(first:1,contributionTypes:[COMMIT,ISSUE,PULL_REQUEST,REPOSITORY]){totalCount}
-        contributionsCollection{totalCommitContributions totalPullRequestReviewContributions contributionCalendar{
+    user = graphql("""query($login:String!){user(login:$login){id name websiteUrl contributionsCollection{contributionCalendar{
         totalContributions weeks{firstDay contributionDays{contributionCount}}}}}}""", login=LOGIN)["user"]
 
     def repos_of(owner):
@@ -101,14 +101,18 @@ def github():
         list(pool.map(commits_of, [repos[i:i + 10] for i in range(0, len(repos), 10)]))
     if not repos:
         raise RuntimeError("GitHub returned no repositories")
-    year = user["contributionsCollection"]
-    calendar = year["contributionCalendar"]
+    calendar = user["contributionsCollection"]["contributionCalendar"]
     weeks = [[w["firstDay"], sum(d["contributionCount"] for d in w["contributionDays"])] for w in calendar["weeks"]]
-    numbers = {
-        "commits": year["totalCommitContributions"], "reviews": year["totalPullRequestReviewContributions"],
-        "pull_requests": user["pullRequests"]["totalCount"], "issues": user["issues"]["totalCount"],
-        "contributed_to": user["repositoriesContributedTo"]["totalCount"], "followers": user["followers"]["totalCount"]}
-    return {"name": user["name"] or LOGIN, "website": user["websiteUrl"] or "", "numbers": numbers, "contributions": calendar["totalContributions"], "weeks": weeks, "repos": repos}
+    return {"name": user["name"] or LOGIN, "website": user["websiteUrl"] or "", "contributions": calendar["totalContributions"], "weeks": weeks, "repos": repos}
+
+
+def account(data):
+    """The totals that only Yarden's own login sees. send-account.sh puts them in a variable, with the time it read them."""
+    sent = json.loads(os.environ.get("ACCOUNT_NUMBERS") or "{}")
+    if sent and all(isinstance(n, int) for n in sent["data"].values()):
+        data["account"] = {"at": sent["at"], "data": sent["data"]}
+    elif "account" not in data:
+        sys.exit("the variable ACCOUNT_NUMBERS is empty: run send-account.sh")
 
 
 def modrinth():
@@ -189,7 +193,7 @@ class NoRedirect(urllib.request.HTTPRedirectHandler):
 
 
 def hidden(host):
-    twin = host.split(".")[0] in {h.split(".")[0] for h in HIDDEN}  # wadiara.org.il also answers at wadiara.yarden-zamir.com
+    twin = host.split(".")[0] in {h.split(".")[0] for h in HIDDEN}  # shahar-zamir.com can also answer at shahar-zamir.yarden-zamir.com
     return twin or any(host == h or host.endswith("." + h) for h in HIDDEN)
 
 
@@ -240,12 +244,13 @@ def public_hosts(state):
     for card in state["cards"]:
         open_to_all = card["publicView"] and any(g["leafId"] == "everyone" for g in card["grants"])
         preview = any(link["relation"] == "preview_of" for link in card["links"])
-        if not open_to_all or preview or rooms.get(card["roomId"], "Private") in HIDDEN_ROOMS:
+        if not open_to_all or preview:
             continue
         texts = [c["config"].get(k) for c in card["capabilities"].values() for k in ("hostname", "hostnames", "address")]
         texts += [f["value"] for f in (card["status"] or {}).get("facts", []) if f["label"] == "Address"]
         hosts = {h.lower() for t in texts if t for h in ([t] if isinstance(t, str) else t) if re.fullmatch(r"[\w.-]+\.\w+", h)}
-        if not any(map(hidden, hosts)):
+        shown = rooms.get(card["roomId"], "Private") not in HIDDEN_ROOMS or hosts & SHOWN
+        if shown and not any(map(hidden, hosts)):
             found |= hosts
     if not found:
         raise RuntimeError("kitshn shows no public site")
@@ -272,20 +277,23 @@ def sites(data):
     mine = {".".join(h.split(".")[-2:]) for h in data["kitshn"]["data"]} | {domain}
     hosts = {*known, *data["kitshn"]["data"], *certificates(domain), f"www.{domain}"}
     hosts |= {h for h in homes if ".".join(h.split(".")[-2:]) in mine} | {h for h, r in repos.items() if not r["isArchived"]}
-    skip = {h for h, r in repos.items() if r["isArchived"] or NOT_FOR_STRANGERS.search(r["description"] or "")}
+    skip = {h for h, r in repos.items() if h not in SHOWN and ( r["isArchived"] or NOT_FOR_STRANGERS.search(r["description"] or ""))}
     hosts = sorted(h for h in hosts if not hidden(h) and not NOT_A_SITE.search(h) and h not in skip and h != domain)
 
     with cf.ThreadPoolExecutor(24) as pool:
         titles = dict(zip(hosts, pool.map(look, hosts)))
-    # One site can answer at several hosts. Keep the shortest one.
-    best = {}
+    # One site can answer at several hosts, with the same title or the same first word. Keep the shortest one.
+    best, seen = [], set()
     for host in sorted((h for h in hosts if titles[h]), key=lambda h: (len(h), h)):
-        best.setdefault(titles[host], host)
+        names = {titles[host], host.split(".")[0]}
+        if not names & seen:
+            best.append(host)
+        seen |= names
     if not best:
         raise RuntimeError("no site answered, so the check itself is broken")
     today = NOW.strftime("%Y-%m-%d")
     since = {h: known.get(h, {}).get("since") or (repos[h]["createdAt"][:10] if h in repos else today) for h in hosts if titles[h] or h in known}
-    return {h: {"since": since[h], "title": titles[h] or known[h]["title"], "live": h in best.values()} for h in since}
+    return {h: {"since": since[h], "title": titles[h] or known[h]["title"], "live": h in best} for h in since}
 
 
 def main():
@@ -310,6 +318,7 @@ def main():
         gh = data["github"]["data"]
         second = [("sites", lambda: sites(data)), ("curseforge", lambda: curseforge(data), True), ("releases", lambda: releases(gh), True)]
         list(pool.map(lambda s: refresh(*s), second))
+    account(data)
     DATA.write_text(json.dumps(data, indent=1, ensure_ascii=False, sort_keys=True) + "\n")
 
 
