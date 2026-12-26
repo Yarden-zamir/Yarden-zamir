@@ -1,21 +1,21 @@
 {
  "account": {
-  "at": "2026-12-26T08:20:11Z",
+  "at": "2026-12-26T09:30:39Z",
   "data": {
-   "commits": 7751,
+   "commits": 7761,
    "contributed_to": 94,
    "followers": 17,
-   "issues": 1073,
+   "issues": 1077,
    "private_grave": 6,
    "private_new": 15,
    "private_releases": 2,
    "private_stars": 12,
-   "pull_requests": 4833,
+   "pull_requests": 4850,
    "reviews": 16
   }
  },
  "curseforge": {
-  "at": "2026-12-26T09:04:02Z",
+  "at": "2026-12-26T09:35:12Z",
   "data": {
    "ae2-personal-me-system": 395,
    "columnquickswap": 146,
@@ -25,14 +25,74 @@
   }
  },
  "github": {
-  "at": "2026-12-26T09:04:02Z",
+  "at": "2026-12-26T09:35:12Z",
   "data": {
-   "contributions": 16519,
+   "contributions": 16531,
+   "days": [
+    [
+     "2026-12-13",
+     99
+    ],
+    [
+     "2026-12-14",
+     84
+    ],
+    [
+     "2026-12-15",
+     179
+    ],
+    [
+     "2026-12-16",
+     249
+    ],
+    [
+     "2026-12-17",
+     103
+    ],
+    [
+     "2026-12-18",
+     67
+    ],
+    [
+     "2026-12-19",
+     40
+    ],
+    [
+     "2026-12-20",
+     174
+    ],
+    [
+     "2026-12-21",
+     102
+    ],
+    [
+     "2026-12-22",
+     349
+    ],
+    [
+     "2026-12-23",
+     94
+    ],
+    [
+     "2026-12-24",
+     364
+    ],
+    [
+     "2026-12-25",
+     257
+    ],
+    [
+     "2026-12-26",
+     54
+    ]
+   ],
+   "joined": "2014-07-16",
    "name": "Yarden zamir",
    "repos": [
     {
      "commits": 376,
      "createdAt": "2018-03-26T16:00:24Z",
+     "databaseId": 126854016,
      "description": "Project gear development",
      "homepageUrl": "",
      "isArchived": false,
@@ -49,6 +109,7 @@
     {
      "commits": 30,
      "createdAt": "2018-05-07T18:32:38Z",
+     "databaseId": 132501363,
      "description": "A bot that I wrote to help develop Project Gear",
      "homepageUrl": "",
      "isArchived": false,
@@ -65,6 +126,7 @@
     {
      "commits": 1,
      "createdAt": "2018-09-26T14:10:28Z",
+     "databaseId": 150437072,
      "description": "Java project for an alternate reality game",
      "homepageUrl": null,
      "isArchived": false,
@@ -81,6 +143,7 @@
     {
      "commits": 2,
      "createdAt": "2019-11-25T13:02:49Z",
+     "databaseId": 223950073,
      "description": "Minecraft modpack about rebuilding a dead Earth for a space company",
      "homepageUrl": null,
      "isArchived": false,
@@ -97,6 +160,7 @@
     {
      "commits": 1,
      "createdAt": "2020-02-21T13:48:53Z",
+     "databaseId": 242149376,
      "description": "Discord utility bot in Java",
      "homepageUrl": null,
      "isArchived": false,
@@ -113,6 +177,7 @@
     {
      "commits": 1,
      "createdAt": "2020-12-22T06:24:22Z",
+     "databaseId": 323540802,
      "description": "Economy simulation in Java",
      "homepageUrl": null,
      "isArchived": false,
@@ -129,6 +194,7 @@
     {
      "commits": 0,
      "createdAt": "2021-10-09T17:42:26Z",
+     "databaseId": 415380169,
      "description": "Fork of KubeJS, the Minecraft scripting mod",
      "homepageUrl": "https://kubejs.com",
      "isArchived": false,
@@ -145,6 +211,7 @@
     {
      "commits": 0,
      "createdAt": "2021-10-24T11:17:22Z",
+     "databaseId": 420662520,
      "description": "SevTech: Ages is a massive Minecraft modpack packed with content and progression.",
      "homepageUrl": "https://minecraft.curseforge.com/projects/sevtech-ages",
      "isArchived": false,
@@ -161,6 +228,7 @@
     {
      "commits": 3,
      "createdAt": "2021-10-31T00:01:45Z",
+     "databaseId": 423015774,
      "description": "A bot I made to bridge the annoying gap between discord comunity and github development.",
      "homepageUrl": null,
      "isArchived": false,
@@ -177,6 +245,7 @@
     {
      "commits": 0,
      "createdAt": "2021-11-12T09:14:59Z",
+     "databaseId": 427297807,
      "description": "A plugin for the note taking app Obsidian to add better external file links to your notes.",
      "homepageUrl": "https://www.marc-julian.de",
      "isArchived": false,
@@ -193,6 +262,7 @@
     {
      "commits": 4,
      "createdAt": "2022-01-08T07:14:52Z",
+     "databaseId": 445751156,
      "description": "Published note: Alignment of interest",
      "homepageUrl": null,
      "isArchived": false,
@@ -209,6 +279,7 @@
     {
      "commits": 43,
      "createdAt": "2022-01-18T09:03:46Z",
+     "databaseId": 449212356,
      "description": "My GitHub profile README",
      "homepageUrl": null,
      "isArchived": false,
@@ -225,6 +296,7 @@
     {
      "commits": 2,
      "createdAt": "2022-01-18T09:16:31Z",
+     "databaseId": 449216303,
      "description": "A battle tracker for role playing games",
      "homepageUrl": null,
      "isArchived": false,
@@ -241,6 +313,7 @@
     {
      "commits": 10,
      "createdAt": "2022-01-18T11:02:07Z",
+     "databaseId": 449249328,
      "description": "A game I wrote years ago while learning java",
      "homepageUrl": null,
      "isArchived": false,
@@ -257,6 +330,7 @@
     {
      "commits": 106,
      "createdAt": "2022-03-20T18:23:07Z",
+     "databaseId": 472066346,
      "description": "An application that manages messages and preforms basic checks on them",
      "homepageUrl": null,
      "isArchived": false,
@@ -273,6 +347,7 @@
     {
      "commits": 6,
      "createdAt": "2022-03-24T06:38:54Z",
+     "databaseId": 473485900,
      "description": "A palindrome client that uses palindromeRESTapi for managing messages",
      "homepageUrl": null,
      "isArchived": false,
@@ -289,6 +364,7 @@
     {
      "commits": 1,
      "createdAt": "2022-06-01T08:28:36Z",
+     "databaseId": 498652517,
      "description": "Fig adds autocomplete to your terminal.",
      "homepageUrl": "https://fig.io",
      "isArchived": false,
@@ -305,6 +381,7 @@
     {
      "commits": 2,
      "createdAt": "2022-07-08T07:31:00Z",
+     "databaseId": 511804575,
      "description": "Discord.py bot from the Railway starter template",
      "homepageUrl": null,
      "isArchived": false,
@@ -321,6 +398,7 @@
     {
      "commits": 18,
      "createdAt": "2022-09-18T09:08:12Z",
+     "databaseId": 538055133,
      "description": "24-hour challenge project in Rust",
      "homepageUrl": null,
      "isArchived": false,
@@ -337,6 +415,7 @@
     {
      "commits": 0,
      "createdAt": "2022-09-18T19:01:20Z",
+     "databaseId": 538211612,
      "description": "OpenVSCode Server example setup",
      "homepageUrl": null,
      "isArchived": false,
@@ -353,6 +432,7 @@
     {
      "commits": 524,
      "createdAt": "2022-10-25T14:24:45Z",
+     "databaseId": 557348716,
      "description": "Zsh, Ghostty and herdr configuration for macOS and a Linux VPS",
      "homepageUrl": "",
      "isArchived": false,
@@ -369,6 +449,7 @@
     {
      "commits": 5,
      "createdAt": "2022-11-08T17:11:24Z",
+     "databaseId": 563466622,
      "description": "Devcontainer experiments",
      "homepageUrl": null,
      "isArchived": false,
@@ -385,6 +466,7 @@
     {
      "commits": 54,
      "createdAt": "2022-11-20T08:17:07Z",
+     "databaseId": 568343204,
      "description": "Earlier version of my notes site, built with Next.js",
      "homepageUrl": null,
      "isArchived": false,
@@ -401,6 +483,7 @@
     {
      "commits": 385,
      "createdAt": "2022-11-21T13:38:48Z",
+     "databaseId": 568822911,
      "description": "Using Yarden-zamir/obsidian-zola-plus to create Yarden-zamir.com",
      "homepageUrl": "https://yarden-zamir.com",
      "isArchived": false,
@@ -417,6 +500,7 @@
     {
      "commits": 183,
      "createdAt": "2022-11-21T15:49:02Z",
+     "databaseId": 568877925,
      "description": "A no-brainer solution to turning your Obsidian PKM into a Zola site. Forked and continued by Yarden",
      "homepageUrl": "https://www.yarden-zamir.com",
      "isArchived": false,
@@ -433,6 +517,7 @@
     {
      "commits": 0,
      "createdAt": "2022-11-26T09:54:48Z",
+     "databaseId": 570840565,
      "description": "Fork of the Obsidian Rich Links plugin",
      "homepageUrl": null,
      "isArchived": false,
@@ -449,6 +534,7 @@
     {
      "commits": 0,
      "createdAt": "2022-11-27T21:42:09Z",
+     "databaseId": 571329262,
      "description": "An Obsidian plugin that formats and styles your notes with a focus on configurability and extensibility.",
      "homepageUrl": "",
      "isArchived": false,
@@ -465,6 +551,7 @@
     {
      "commits": 0,
      "createdAt": "2022-11-28T07:58:31Z",
+     "databaseId": 571472732,
      "description": "Fork of TomCohenDev/kroniker",
      "homepageUrl": null,
      "isArchived": false,
@@ -481,6 +568,7 @@
     {
      "commits": 0,
      "createdAt": "2022-11-28T08:27:54Z",
+     "databaseId": 571482823,
      "description": "Effortlessly transmitting Morse Code of chess moves to your butthole 💝",
      "homepageUrl": "",
      "isArchived": false,
@@ -497,6 +585,7 @@
     {
      "commits": 0,
      "createdAt": "2022-11-28T08:34:25Z",
+     "databaseId": 571485167,
      "description": "Library with a IModelBinder which will rebind route input into a model",
      "homepageUrl": null,
      "isArchived": false,
@@ -513,6 +602,7 @@
     {
      "commits": 0,
      "createdAt": "2022-11-28T08:35:31Z",
+     "databaseId": 571485565,
      "description": "Simple way to serialize and deserialize polymorphic types for Json.NET with a custom name resolver",
      "homepageUrl": "",
      "isArchived": false,
@@ -529,6 +619,7 @@
     {
      "commits": 0,
      "createdAt": "2022-11-28T08:51:28Z",
+     "databaseId": 571491406,
      "description": "A list of all the algorithmic questions i solved",
      "homepageUrl": null,
      "isArchived": false,
@@ -545,6 +636,7 @@
     {
      "commits": 0,
      "createdAt": "2022-12-27T13:19:36Z",
+     "databaseId": 582647934,
      "description": "The open-source repo for docs.github.com",
      "homepageUrl": "https://docs.github.com",
      "isArchived": false,
@@ -561,6 +653,7 @@
     {
      "commits": 2,
      "createdAt": "2022-12-27T13:36:13Z",
+     "databaseId": 582653059,
      "description": "A simple github action to generate runners on any ssh-able machine",
      "homepageUrl": null,
      "isArchived": false,
@@ -577,6 +670,7 @@
     {
      "commits": 132,
      "createdAt": "2023-01-11T13:11:00Z",
+     "databaseId": 587733781,
      "description": "Generates 'wraps' for functions in any language using 'processors'",
      "homepageUrl": "",
      "isArchived": false,
@@ -593,6 +687,7 @@
     {
      "commits": 0,
      "createdAt": "2023-01-12T08:45:14Z",
+     "databaseId": 588066522,
      "description": "Ranked list of awesome digital gardens / second brains",
      "homepageUrl": null,
      "isArchived": false,
@@ -609,6 +704,7 @@
     {
      "commits": 279,
      "createdAt": "2023-02-25T13:33:07Z",
+     "databaseId": 606432875,
      "description": "🥑",
      "homepageUrl": "https://brew.yarden-zamir.com",
      "isArchived": false,
@@ -625,6 +721,7 @@
     {
      "commits": 0,
      "createdAt": "2023-02-26T19:22:20Z",
+     "databaseId": 606860825,
      "description": "Datasette formula for Homebrew",
      "homepageUrl": null,
      "isArchived": false,
@@ -641,6 +738,7 @@
     {
      "commits": 6,
      "createdAt": "2023-03-13T15:08:24Z",
+     "databaseId": 613436472,
      "description": "a figma-like vscode infinite workspace",
      "homepageUrl": "https://twitter.com/anas_araid/status/1635255061088735232",
      "isArchived": false,
@@ -657,6 +755,7 @@
     {
      "commits": 43,
      "createdAt": "2023-03-25T10:13:42Z",
+     "databaseId": 618775778,
      "description": "A plugin manager for people who don't like plugin managers",
      "homepageUrl": "",
      "isArchived": false,
@@ -673,6 +772,7 @@
     {
      "commits": 0,
      "createdAt": "2023-03-26T14:28:32Z",
+     "databaseId": 619187573,
      "description": "bash and zsh key bindings for Git objects, powered by fzf, forked by yarden",
      "homepageUrl": "",
      "isArchived": false,
@@ -689,6 +789,7 @@
     {
      "commits": 16,
      "createdAt": "2023-03-30T17:29:06Z",
+     "databaseId": 621450495,
      "description": "a collection of fzf-tab completion sources. Forked by yarden",
      "homepageUrl": "",
      "isArchived": false,
@@ -705,6 +806,7 @@
     {
      "commits": 13,
      "createdAt": "2023-04-19T22:17:51Z",
+     "databaseId": 630203205,
      "description": "Make eldritch horror endless",
      "homepageUrl": null,
      "isArchived": false,
@@ -721,6 +823,7 @@
     {
      "commits": 53,
      "createdAt": "2023-05-02T16:21:50Z",
+     "databaseId": 635408598,
      "description": "Completion for act (github actions local runner) using generation directly from docs",
      "homepageUrl": null,
      "isArchived": false,
@@ -737,6 +840,7 @@
     {
      "commits": 25,
      "createdAt": "2023-05-09T10:24:30Z",
+     "databaseId": 638217344,
      "description": "Action for installing odbc drivers for mssql",
      "homepageUrl": "",
      "isArchived": false,
@@ -753,6 +857,7 @@
     {
      "commits": 21,
      "createdAt": "2023-05-17T10:24:27Z",
+     "databaseId": 641865473,
      "description": "Github action to launch a workflow and follow it",
      "homepageUrl": "",
      "isArchived": false,
@@ -769,6 +874,7 @@
     {
      "commits": 0,
      "createdAt": "2023-11-14T11:45:56Z",
+     "databaseId": 718584889,
      "description": "[Forge Mod] Building Tools and Aesthetic Technology",
      "homepageUrl": "",
      "isArchived": false,
@@ -785,6 +891,7 @@
     {
      "commits": 5,
      "createdAt": "2023-11-16T14:42:28Z",
+     "databaseId": 719615454,
      "description": "Redirect to the Create: Prepare to Dye modpack on Modrinth",
      "homepageUrl": null,
      "isArchived": false,
@@ -801,6 +908,7 @@
     {
      "commits": 0,
      "createdAt": "2023-12-02T14:43:02Z",
+     "databaseId": 726485989,
      "description": "Forked for distribution until we get a modrinth release",
      "homepageUrl": null,
      "isArchived": false,
@@ -817,6 +925,7 @@
     {
      "commits": 0,
      "createdAt": "2023-12-04T09:50:41Z",
+     "databaseId": 727155714,
      "description": "Forge mod to find your way in the world. Forked by Yarden for distribution purposes, abiding with license",
      "homepageUrl": null,
      "isArchived": false,
@@ -833,6 +942,7 @@
     {
      "commits": 106,
      "createdAt": "2023-12-05T14:40:14Z",
+     "databaseId": 727770294,
      "description": "Discord bot that syncs GitHub issues with Discord",
      "homepageUrl": null,
      "isArchived": false,
@@ -849,6 +959,7 @@
     {
      "commits": 0,
      "createdAt": "2023-12-20T10:36:57Z",
+     "databaseId": 733878174,
      "description": "Source code of Create Diesel Generators mod",
      "homepageUrl": "https://www.curseforge.com/minecraft/mc-mods/create-diesel-generators",
      "isArchived": false,
@@ -865,6 +976,7 @@
     {
      "commits": 0,
      "createdAt": "2023-12-26T13:46:55Z",
+     "databaseId": 735931027,
      "description": "Dapr user documentation, used to build docs.dapr.io",
      "homepageUrl": "https://docs.dapr.io",
      "isArchived": false,
@@ -881,6 +993,7 @@
     {
      "commits": 0,
      "createdAt": "2023-12-31T08:39:48Z",
+     "databaseId": 737492512,
      "description": "Our game launcher which can be used as a CLI, GUI, and a library for creating and playing Modrinth projects.",
      "homepageUrl": "",
      "isArchived": false,
@@ -897,6 +1010,7 @@
     {
      "commits": 0,
      "createdAt": "2024-01-22T18:35:43Z",
+     "databaseId": 746822074,
      "description": "A recreation of my very first mod - Building Gadgets. This time with less DireCode. Or more, depending on how you look at it....",
      "homepageUrl": null,
      "isArchived": false,
@@ -913,6 +1027,7 @@
     {
      "commits": 28,
      "createdAt": "2024-03-17T08:48:35Z",
+     "databaseId": 773285702,
      "description": "Word frequency analysis script",
      "homepageUrl": null,
      "isArchived": false,
@@ -929,6 +1044,7 @@
     {
      "commits": 25,
      "createdAt": "2024-03-18T20:01:50Z",
+     "databaseId": 774020824,
      "description": "Demoing docker, automated testing, promotion to envs, etc",
      "homepageUrl": null,
      "isArchived": false,
@@ -945,6 +1061,7 @@
     {
      "commits": 18,
      "createdAt": "2024-05-21T07:29:22Z",
+     "databaseId": 803680124,
      "description": "NiceGUI app that invents waffle characters with OpenAI",
      "homepageUrl": null,
      "isArchived": false,
@@ -961,6 +1078,7 @@
     {
      "commits": 22,
      "createdAt": "2024-05-22T11:20:25Z",
+     "databaseId": 804317880,
      "description": "Docker Compose setup for Jellyfin, SABnzbd and n8n",
      "homepageUrl": null,
      "isArchived": false,
@@ -977,6 +1095,7 @@
     {
      "commits": 10,
      "createdAt": "2024-08-31T08:50:13Z",
+     "databaseId": 850245171,
      "description": "My NixOS configuration",
      "homepageUrl": null,
      "isArchived": false,
@@ -993,6 +1112,7 @@
     {
      "commits": 0,
      "createdAt": "2024-11-20T12:21:19Z",
+     "databaseId": 891484309,
      "description": "Python pathlib-style classes for cloud storage services such as Amazon S3, Azure Blob Storage, and Google Cloud Storage.",
      "homepageUrl": "https://cloudpathlib.drivendata.org",
      "isArchived": false,
@@ -1009,6 +1129,7 @@
     {
      "commits": 0,
      "createdAt": "2025-01-06T17:44:46Z",
+     "databaseId": 912938236,
      "description": "The project where literally anything* goes.",
      "homepageUrl": "",
      "isArchived": false,
@@ -1025,6 +1146,7 @@
     {
      "commits": 0,
      "createdAt": "2025-04-27T10:12:19Z",
+     "databaseId": 973589412,
      "description": "Generate modern Python clients from OpenAPI",
      "homepageUrl": "",
      "isArchived": false,
@@ -1041,6 +1163,7 @@
     {
      "commits": 1,
      "createdAt": "2025-04-28T07:56:10Z",
+     "databaseId": 974067702,
      "description": "Web UI that builds fzf commands. Made to test Lovable.",
      "homepageUrl": null,
      "isArchived": false,
@@ -1057,6 +1180,7 @@
     {
      "commits": 1,
      "createdAt": "2025-04-28T08:12:46Z",
+     "databaseId": 974076066,
      "description": "Four-player checkers game made with Lovable",
      "homepageUrl": null,
      "isArchived": false,
@@ -1073,6 +1197,7 @@
     {
      "commits": 186,
      "createdAt": "2025-05-26T12:10:02Z",
+     "databaseId": 990637023,
      "description": "Daily summaries of popular Hacker News discussions",
      "homepageUrl": null,
      "isArchived": false,
@@ -1089,6 +1214,7 @@
     {
      "commits": 373,
      "createdAt": "2025-06-10T10:35:49Z",
+     "databaseId": 999493699,
      "description": "Web app for climbing albums, crew and memes",
      "homepageUrl": null,
      "isArchived": false,
@@ -1105,6 +1231,7 @@
     {
      "commits": 2,
      "createdAt": "2025-06-10T13:55:32Z",
+     "databaseId": 999601330,
      "description": "YARP demo showing how tunneling can be implemented over websockets",
      "homepageUrl": null,
      "isArchived": false,
@@ -1121,6 +1248,7 @@
     {
      "commits": 3,
      "createdAt": "2025-08-13T09:50:45Z",
+     "databaseId": 1037256414,
      "description": "Script that fills a D&D character sheet PDF",
      "homepageUrl": null,
      "isArchived": false,
@@ -1137,6 +1265,7 @@
     {
      "commits": 59,
      "createdAt": "2025-08-18T09:50:55Z",
+     "databaseId": 1039995011,
      "description": "Toolkit to deploy web services on a VPS with systemd, Caddy and GitHub Actions",
      "homepageUrl": null,
      "isArchived": false,
@@ -1153,6 +1282,7 @@
     {
      "commits": 10,
      "createdAt": "2025-10-29T07:14:05Z",
+     "databaseId": 1085538050,
      "description": "Combat timeline calculator for Arc Raiders shields and healing",
      "homepageUrl": null,
      "isArchived": false,
@@ -1169,6 +1299,7 @@
     {
      "commits": 2413,
      "createdAt": "2025-12-24T12:26:11Z",
+     "databaseId": 1122286314,
      "description": "Create: Prepare to Dye 2, an automation-focused Minecraft modpack",
      "homepageUrl": null,
      "isArchived": false,
@@ -1185,6 +1316,7 @@
     {
      "commits": 2498,
      "createdAt": "2026-01-02T16:57:04Z",
+     "databaseId": 1126833835,
      "description": "Create: Prepare to Dye an opinionated, minimalistic modpack centered around complex and interesting automation.",
      "homepageUrl": "",
      "isArchived": false,
@@ -1201,6 +1333,7 @@
     {
      "commits": 11,
      "createdAt": "2026-01-27T16:05:48Z",
+     "databaseId": 1143466075,
      "description": "Shared Rust TUI and tooling primitives for the gator app family",
      "homepageUrl": null,
      "isArchived": false,
@@ -1217,6 +1350,7 @@
     {
      "commits": 28,
      "createdAt": "2026-04-26T11:38:41Z",
+     "databaseId": 1221562586,
      "description": "OpenCode mobile client via Telegram: run and monitor AI coding tasks from your phone while everything runs locally on your machine. Scheduled tasks support. Can be used as lightweight OpenClaw alternative.",
      "homepageUrl": "",
      "isArchived": true,
@@ -1231,16 +1365,17 @@
      "stargazerCount": 1
     },
     {
-     "commits": 1975,
+     "commits": 1976,
      "createdAt": "2026-05-28T14:49:23Z",
+     "databaseId": 1252467602,
      "description": "Deploy GitHub repos to your own VPS with GitHub Actions, with pull request previews",
      "homepageUrl": "https://kitshn.yarden-zamir.com",
      "isArchived": false,
      "isFork": false,
-     "last": "2026-12-26T09:03:35Z",
+     "last": "2026-12-26T09:28:56Z",
      "name": "kitshn",
      "nameWithOwner": "Yarden-zamir/kitshn",
-     "recent": 1930,
+     "recent": 1931,
      "releases": {
       "totalCount": 636
      },
@@ -1249,6 +1384,7 @@
     {
      "commits": 15,
      "createdAt": "2026-05-28T17:16:13Z",
+     "databaseId": 1252594309,
      "description": "KitSHn recipe that runs opencode serve behind Caddy",
      "homepageUrl": null,
      "isArchived": true,
@@ -1265,6 +1401,7 @@
     {
      "commits": 2,
      "createdAt": "2026-06-17T14:30:28Z",
+     "databaseId": 1272357342,
      "description": "Design documents",
      "homepageUrl": null,
      "isArchived": false,
@@ -1281,6 +1418,7 @@
     {
      "commits": 10,
      "createdAt": "2026-07-01T17:06:23Z",
+     "databaseId": 1286331525,
      "description": "Browse, search, and resume Claude Code and opencode sessions with fzf",
      "homepageUrl": null,
      "isArchived": false,
@@ -1297,6 +1435,7 @@
     {
      "commits": 66,
      "createdAt": "2026-07-02T17:14:37Z",
+     "databaseId": 1287426166,
      "description": "Rust TUI project navigator with Git worktree and preview support",
      "homepageUrl": null,
      "isArchived": false,
@@ -1313,6 +1452,7 @@
     {
      "commits": 56,
      "createdAt": "2026-07-02T17:14:52Z",
+     "databaseId": 1287426363,
      "description": "Rust TUI browser for Claude Code and opencode sessions",
      "homepageUrl": null,
      "isArchived": false,
@@ -1329,6 +1469,7 @@
     {
      "commits": 18,
      "createdAt": "2026-07-02T17:14:52Z",
+     "databaseId": 1287426369,
      "description": "Rust TUI GitHub issue explorer for the current repository",
      "homepageUrl": null,
      "isArchived": false,
@@ -1345,6 +1486,7 @@
     {
      "commits": 5,
      "createdAt": "2026-07-04T00:34:52Z",
+     "databaseId": 1288772532,
      "description": "Control Chrome bookmarks from a CLI through a local extension",
      "homepageUrl": null,
      "isArchived": false,
@@ -1361,6 +1503,7 @@
     {
      "commits": 79,
      "createdAt": "2026-07-08T06:26:16Z",
+     "databaseId": 1293146148,
      "description": "Riffle: a personal news and changelog reader for sources and social accounts",
      "homepageUrl": "https://riffle.yarden-zamir.com",
      "isArchived": false,
@@ -1377,6 +1520,7 @@
     {
      "commits": 9,
      "createdAt": "2026-07-08T12:25:39Z",
+     "databaseId": 1293571621,
      "description": "OpenAI-compatible bridge in front of a shared opencode serve instance (KitSHn recipe)",
      "homepageUrl": null,
      "isArchived": true,
@@ -1393,6 +1537,7 @@
     {
      "commits": 78,
      "createdAt": "2026-07-29T13:46:11Z",
+     "databaseId": 1316183007,
      "description": "Envelope budgeting and shared expenses from the same records",
      "homepageUrl": null,
      "isArchived": true,
@@ -1409,6 +1554,7 @@
     {
      "commits": 4,
      "createdAt": "2026-08-13T07:22:50Z",
+     "databaseId": 1332826111,
      "description": "Experiments with GitHub Actions features and performance",
      "homepageUrl": null,
      "isArchived": false,
@@ -1425,6 +1571,7 @@
     {
      "commits": 0,
      "createdAt": "2026-09-02T21:11:52Z",
+     "databaseId": 1355235138,
      "description": "the runtime your coding agents live on",
      "homepageUrl": "https://herdr.dev",
      "isArchived": false,
@@ -1441,6 +1588,7 @@
     {
      "commits": 86,
      "createdAt": "2026-09-04T15:35:39Z",
+     "databaseId": 1357311284,
      "description": "The GR52 across the Mercantour with a tent, September 2026: the trail story in Hebrew and English, and the plan as it was",
      "homepageUrl": "https://gr52.yarden-zamir.com",
      "isArchived": false,
@@ -1457,6 +1605,7 @@
     {
      "commits": 7,
      "createdAt": "2026-09-06T15:23:58Z",
+     "databaseId": 1359271132,
      "description": "KitSHn recipe for the GitHub login gate in front of Collie",
      "homepageUrl": null,
      "isArchived": false,
@@ -1473,6 +1622,7 @@
     {
      "commits": 59,
      "createdAt": "2026-09-07T09:11:44Z",
+     "databaseId": 1360010550,
      "description": "Template for a multi-day hike site: a plan with a live map from the GPX, weather and offline mode, then the trip as a story with pictures on the map and editing on the page. Deploys with KitSHn.",
      "homepageUrl": "https://gr52.yarden-zamir.com",
      "isArchived": false,
@@ -1489,6 +1639,7 @@
     {
      "commits": 60,
      "createdAt": "2026-09-07T09:49:22Z",
+     "databaseId": 1360047986,
      "description": "The Sea to Sea trail (Yam el Yam) across the Upper Galilee with a tent, 10-13 September 2026: the plan with map, weather and a day simulator",
      "homepageUrl": "https://yam2yam.yarden-zamir.com",
      "isArchived": false,
@@ -1505,6 +1656,7 @@
     {
      "commits": 892,
      "createdAt": "2026-10-04T11:52:26Z",
+     "databaseId": 1404333575,
      "description": "3D tic-tac-toe on a 4x4x4 cube: play a friend or the computer on three levels, with sound. Deploys with KitSHn.",
      "homepageUrl": "https://tick3d.yarden-zamir.com",
      "isArchived": false,
@@ -1521,6 +1673,7 @@
     {
      "commits": 10,
      "createdAt": "2026-10-04T15:37:49Z",
+     "databaseId": 1404574589,
      "description": "KitSHn landing page and deploy badge server",
      "homepageUrl": null,
      "isArchived": true,
@@ -1535,24 +1688,26 @@
      "stargazerCount": 1
     },
     {
-     "commits": 3272,
+     "commits": 3275,
      "createdAt": "2026-10-10T14:12:43Z",
+     "databaseId": 1413269743,
      "description": null,
      "homepageUrl": "https://t3.codes",
      "isArchived": false,
      "isFork": true,
-     "last": "2026-12-26T08:56:57Z",
+     "last": "2026-12-26T09:11:43Z",
      "name": "t3code",
      "nameWithOwner": "Yarden-zamir/t3code",
-     "recent": 3272,
+     "recent": 3275,
      "releases": {
-      "totalCount": 818
+      "totalCount": 820
      },
      "stargazerCount": 1
     },
     {
      "commits": 51,
      "createdAt": "2026-10-15T09:58:49Z",
+     "databaseId": 1420506339,
      "description": "The changelorg Gazette: a weekly newspaper built by an agent from changelorg feeds. Renderer, agent skill and site for news.yarden-zamir.com.",
      "homepageUrl": "https://news.yarden-zamir.com",
      "isArchived": false,
@@ -1569,6 +1724,7 @@
     {
      "commits": 16,
      "createdAt": "2026-10-20T09:23:51Z",
+     "databaseId": 1426793461,
      "description": "Free 4-core, 24 GB RAM Oracle Cloud ARM server with cost guards: one uv script or one agent prompt.",
      "homepageUrl": "https://free-oracle-vps.yarden-zamir.com",
      "isArchived": false,
@@ -1585,6 +1741,7 @@
     {
      "commits": 76,
      "createdAt": "2026-10-26T23:26:49Z",
+     "databaseId": 1435033594,
      "description": "KitSHn 1: deploy GitHub repos to your own VPS with GitHub Actions, with pull request previews. Superseded by kitshn.",
      "homepageUrl": null,
      "isArchived": false,
@@ -1601,6 +1758,7 @@
     {
      "commits": 13,
      "createdAt": "2026-10-28T14:48:22Z",
+     "databaseId": 1437223259,
      "description": "A 1v1 quiz race for two devices (psychometric practice).",
      "homepageUrl": null,
      "isArchived": false,
@@ -1617,6 +1775,7 @@
     {
      "commits": 0,
      "createdAt": "2026-10-29T06:34:34Z",
+     "databaseId": 1438040466,
      "description": "✨ Making your shell magical",
      "homepageUrl": "https://atuin.sh",
      "isArchived": false,
@@ -1633,6 +1792,7 @@
     {
      "commits": 36,
      "createdAt": "2026-10-31T08:19:24Z",
+     "databaseId": 1440652944,
      "description": "Personal Claude proxy setup and Kitshn integration",
      "homepageUrl": null,
      "isArchived": false,
@@ -1649,6 +1809,7 @@
     {
      "commits": 0,
      "createdAt": "2026-11-01T18:14:18Z",
+     "databaseId": 1442103237,
      "description": "A free, open source, and extensible speech-to-text application that works completely offline.",
      "homepageUrl": "https://handy.computer",
      "isArchived": false,
@@ -1665,6 +1826,7 @@
     {
      "commits": 11,
      "createdAt": "2026-11-01T19:01:22Z",
+     "databaseId": 1442141661,
      "description": "Private Atuin sync server deployed with kitshn 2",
      "homepageUrl": null,
      "isArchived": false,
@@ -1681,6 +1843,7 @@
     {
      "commits": 8,
      "createdAt": "2026-11-11T20:53:29Z",
+     "databaseId": 1454487552,
      "description": "Stremio addon that translates the English subtitle Stremio would pick into any language (Google Translate, Claude, OpenAI-compatible, LibreTranslate)",
      "homepageUrl": null,
      "isArchived": false,
@@ -1697,6 +1860,7 @@
     {
      "commits": 40,
      "createdAt": "2026-11-25T16:44:52Z",
+     "databaseId": 1472071017,
      "description": "Call MCP tools and claude.ai connectors through Claude Code, with no model call and no tokens",
      "homepageUrl": null,
      "isArchived": false,
@@ -1713,6 +1877,7 @@
     {
      "commits": 7,
      "createdAt": "2026-12-04T21:28:48Z",
+     "databaseId": 1484030098,
      "description": "Wait for Slack replies, reactions, DMs and mentions with zero model calls. Wakes an agent or script only when a matching message arrives.",
      "homepageUrl": null,
      "isArchived": false,
@@ -1729,6 +1894,7 @@
     {
      "commits": 12,
      "createdAt": "2026-12-12T21:41:18Z",
+     "databaseId": 1494386001,
      "description": "A kitshn password manager with a native CLI, web app and Chrome extension",
      "homepageUrl": null,
      "isArchived": false,
@@ -1745,6 +1911,7 @@
     {
      "commits": 44,
      "createdAt": "2026-12-16T23:08:31Z",
+     "databaseId": 1499907627,
      "description": "A native macOS launcher built for productivity. Fast, lightweight, and open source.",
      "homepageUrl": "https://tinycast.dev",
      "isArchived": false,
@@ -1761,6 +1928,7 @@
     {
      "commits": 23,
      "createdAt": "2026-12-18T18:03:13Z",
+     "databaseId": 1502387784,
      "description": "Noam Zamir — handcrafted reclaimed wood furniture & homes (kitshn Active Site)",
      "homepageUrl": null,
      "isArchived": false,
@@ -1777,6 +1945,7 @@
     {
      "commits": 27,
      "createdAt": "2026-12-18T18:03:23Z",
+     "databaseId": 1502387960,
      "description": "Tal Raz — A Jewel of a Tour in Wadi Ara (kitshn Active Site)",
      "homepageUrl": null,
      "isArchived": false,
@@ -1793,6 +1962,7 @@
     {
      "commits": 16,
      "createdAt": "2026-12-18T18:27:22Z",
+     "databaseId": 1502412857,
      "description": "Zero-dependency schema-driven CMS core, widgets, and full-featured content editor for kitshn Active Sites",
      "homepageUrl": null,
      "isArchived": false,
@@ -1809,6 +1979,7 @@
     {
      "commits": 13,
      "createdAt": "2026-12-18T20:24:40Z",
+     "databaseId": 1502521768,
      "description": "מרבד ירוק ואדי עארה — Green Tapestry Wadi Ara tourism association site on kitshn",
      "homepageUrl": null,
      "isArchived": false,
@@ -1825,6 +1996,7 @@
     {
      "commits": 10,
      "createdAt": "2026-12-18T20:54:30Z",
+     "databaseId": 1502547057,
      "description": "South Island NZ trip plan: an installable app with offline Topo50 maps, DOC tracks and campsites",
      "homepageUrl": "https://nz-south-island.yarden-zamir.com",
      "isArchived": false,
@@ -1841,6 +2013,7 @@
     {
      "commits": 5,
      "createdAt": "2026-12-20T19:12:28Z",
+     "databaseId": 1504737453,
      "description": "Fast macOS Dock management CLI and Tinycast extension",
      "homepageUrl": null,
      "isArchived": false,
@@ -1857,6 +2030,7 @@
     {
      "commits": 85,
      "createdAt": "2026-12-24T20:28:59Z",
+     "databaseId": 1510599183,
      "description": "Two LLMs fight as 3D stickmen. Your prompt is the fighter. Winner gets the Big Cheese.",
      "homepageUrl": "https://stickfight.yarden-zamir.com",
      "isArchived": false,
@@ -1873,6 +2047,7 @@
     {
      "commits": 4,
      "createdAt": "2026-12-25T19:47:20Z",
+     "databaseId": 1511751822,
      "description": "An email starts an agent in T3 Code. Cloudflare Email Routing, one Worker, no polling.",
      "homepageUrl": null,
      "isArchived": false,
@@ -1889,6 +2064,7 @@
     {
      "commits": 2343,
      "createdAt": "2021-08-16T10:56:48Z",
+     "databaseId": 396752075,
      "description": "Create: Prepare to Dye an opinionated, minimalistic modpack centered around complex and interesting automation.",
      "homepageUrl": "",
      "isArchived": false,
@@ -1905,6 +2081,7 @@
     {
      "commits": 41,
      "createdAt": "2023-12-27T00:54:10Z",
+     "databaseId": 736090362,
      "description": "Create: Prepare to Dye Plus",
      "homepageUrl": null,
      "isArchived": false,
@@ -1921,6 +2098,7 @@
     {
      "commits": 0,
      "createdAt": "2024-01-03T11:51:24Z",
+     "databaseId": 738510738,
      "description": "test repo to see if org is useful",
      "homepageUrl": null,
      "isArchived": false,
@@ -1937,6 +2115,7 @@
     {
      "commits": 43,
      "createdAt": "2024-11-18T15:10:45Z",
+     "databaseId": 890438346,
      "description": null,
      "homepageUrl": null,
      "isArchived": false,
@@ -1953,6 +2132,7 @@
     {
      "commits": 20,
      "createdAt": "2025-12-22T06:22:33Z",
+     "databaseId": 1120911001,
      "description": "Hold a key to quickly change items in hotbar with items in inventory",
      "homepageUrl": null,
      "isArchived": false,
@@ -1969,6 +2149,7 @@
     {
      "commits": 42,
      "createdAt": "2025-12-22T15:49:48Z",
+     "databaseId": 1121203662,
      "description": "Addon to tooltipsreforged that adds support for showing tags and wares trade info",
      "homepageUrl": "",
      "isArchived": false,
@@ -1985,6 +2166,7 @@
     {
      "commits": 35,
      "createdAt": "2025-12-23T15:03:22Z",
+     "databaseId": 1121792067,
      "description": "Add a bauble to replace inventory with me system",
      "homepageUrl": null,
      "isArchived": false,
@@ -2001,6 +2183,7 @@
     {
      "commits": 2662,
      "createdAt": "2025-12-24T11:26:45Z",
+     "databaseId": 1122260290,
      "description": "Create: Prepare to Dye an opinionated modpack centered around complex and interesting automation",
      "homepageUrl": "",
      "isArchived": false,
@@ -2017,6 +2200,7 @@
     {
      "commits": 2,
      "createdAt": "2026-01-07T08:12:05Z",
+     "databaseId": 1129530153,
      "description": null,
      "homepageUrl": null,
      "isArchived": false,
@@ -2033,6 +2217,7 @@
     {
      "commits": 62,
      "createdAt": "2026-01-11T10:54:52Z",
+     "databaseId": 1132111457,
      "description": null,
      "homepageUrl": null,
      "isArchived": false,
@@ -2049,6 +2234,7 @@
     {
      "commits": 19,
      "createdAt": "2026-01-16T10:05:26Z",
+     "databaseId": 1135589173,
      "description": null,
      "homepageUrl": null,
      "isArchived": false,
@@ -2065,6 +2251,7 @@
     {
      "commits": 2373,
      "createdAt": "2026-11-11T15:55:37Z",
+     "databaseId": 1454185105,
      "description": "Cosmoteer career mod: stolen corporate tech, rising heat, FTL-length runs",
      "homepageUrl": null,
      "isArchived": false,
@@ -2081,6 +2268,7 @@
     {
      "commits": 291,
      "createdAt": "2026-11-23T07:23:55Z",
+     "databaseId": 1468426384,
      "description": "Reflowable EPUB 3 and a continuous web edition built from it. Synthetic placeholder content.",
      "homepageUrl": null,
      "isArchived": false,
@@ -2095,6 +2283,7 @@
      "stargazerCount": 0
     }
    ],
+   "risen": {},
    "website": "yarden-zamir.com",
    "weeks": [
     [
@@ -2307,63 +2496,105 @@
     ],
     [
      "2026-12-20",
-     1382
+     1394
     ]
    ]
   }
  },
  "kitshn": {
-  "at": "2026-12-26T09:04:02Z",
-  "data": [
-   "apk.yarden-zamir.com",
-   "books.yarden-zamir.com",
-   "brew.yarden-zamir.com",
-   "climbing-old.yarden-zamir.com",
-   "climbing.yarden-zamir.com",
-   "cv.yarden-zamir.com",
-   "degreesearch.yarden-zamir.com",
-   "dive.yarden-zamir.com",
-   "edgework.yarden-zamir.com",
-   "eli-raz.yarden-zamir.com",
-   "epub-web-edition.yarden-zamir.com",
-   "florb-packs.yarden-zamir.com",
-   "florb.yarden-zamir.com",
-   "free-oracle-vps.yarden-zamir.com",
-   "gr52.yarden-zamir.com",
-   "groceries.yarden-zamir.com",
-   "hanukkah.yarden-zamir.com",
-   "hot-cargo-features.yarden-zamir.com",
-   "kitshn-site.yarden-zamir.com",
-   "kitshn.com",
-   "knesset.yarden-zamir.com",
-   "media.yarden-zamir.com",
-   "model-orchestration.yarden-zamir.com",
-   "money.yarden-zamir.com",
-   "municipal-shekel.yarden-zamir.com",
-   "news.yarden-zamir.com",
-   "nimble-comet-55.yarden-zamir.com",
-   "noamzamir.com",
-   "noamzamir.yarden-zamir.com",
-   "nz-south-island.yarden-zamir.com",
-   "onion-climbers.com",
-   "posthog-duckdb.yarden-zamir.com",
-   "prints.yarden-zamir.com",
-   "psychometric-formulas.yarden-zamir.com",
-   "redcanyon.yarden-zamir.com",
-   "riffle.yarden-zamir.com",
-   "stickfight.yarden-zamir.com",
-   "stremio-subtitles.yarden-zamir.com",
-   "tal-raz.com",
-   "tal-raz.yarden-zamir.com",
-   "the-riffle.yarden-zamir.com",
-   "tick3d.yarden-zamir.com",
-   "wadiara.yarden-zamir.com",
-   "www.yarden-zamir.com",
-   "yam2yam.yarden-zamir.com"
-  ]
+  "at": "2026-12-26T09:35:12Z",
+  "data": {
+   "off": [
+    "3c22e83daee775d8",
+    "4cab9aab85009ff5",
+    "a9ae9242f99d055f",
+    "c950b2331c492d2f",
+    "cf6200c2929115fa",
+    "d68a60caaa1c8f9a",
+    "fdec14e7ef7b2053"
+   ],
+   "repos": {
+    "apk.yarden-zamir.com": 1413269743,
+    "brew.yarden-zamir.com": 606432875,
+    "climbing-old.yarden-zamir.com": 999493699,
+    "climbing.yarden-zamir.com": 999493699,
+    "cv.yarden-zamir.com": 568822911,
+    "degreesearch.yarden-zamir.com": 1404489101,
+    "eli-raz.yarden-zamir.com": 1468426384,
+    "epub-web-edition.yarden-zamir.com": 1468426384,
+    "florb-packs.yarden-zamir.com": 1447668317,
+    "florb.yarden-zamir.com": 1447668317,
+    "free-oracle-vps.yarden-zamir.com": 1426793461,
+    "gr52.yarden-zamir.com": 1357311284,
+    "groceries.yarden-zamir.com": 1442250319,
+    "kitshn-site.yarden-zamir.com": 1252467602,
+    "kitshn.com": 1252467602,
+    "money.yarden-zamir.com": 1316183007,
+    "news.yarden-zamir.com": 1420506339,
+    "noamzamir.com": 1502387784,
+    "noamzamir.yarden-zamir.com": 1502387784,
+    "onion-climbers.com": 999493699,
+    "riffle.yarden-zamir.com": 1293146148,
+    "stremio-subtitles.yarden-zamir.com": 1454487552,
+    "tal-raz.com": 1502387960,
+    "tal-raz.yarden-zamir.com": 1502387960,
+    "the-riffle.yarden-zamir.com": 1420506339,
+    "tick3d.yarden-zamir.com": 1404333575,
+    "wadiara.yarden-zamir.com": 1502521768,
+    "www.yarden-zamir.com": 568822911,
+    "yam2yam.yarden-zamir.com": 1360047986
+   },
+   "shown": [
+    "apk.yarden-zamir.com",
+    "books.yarden-zamir.com",
+    "brew.yarden-zamir.com",
+    "climbing-old.yarden-zamir.com",
+    "climbing.yarden-zamir.com",
+    "cv.yarden-zamir.com",
+    "degreesearch.yarden-zamir.com",
+    "dive.yarden-zamir.com",
+    "edgework.yarden-zamir.com",
+    "eli-raz.yarden-zamir.com",
+    "epub-web-edition.yarden-zamir.com",
+    "florb-packs.yarden-zamir.com",
+    "florb.yarden-zamir.com",
+    "free-oracle-vps.yarden-zamir.com",
+    "gr52.yarden-zamir.com",
+    "groceries.yarden-zamir.com",
+    "hanukkah.yarden-zamir.com",
+    "hot-cargo-features.yarden-zamir.com",
+    "kitshn-site.yarden-zamir.com",
+    "kitshn.com",
+    "knesset.yarden-zamir.com",
+    "media.yarden-zamir.com",
+    "model-orchestration.yarden-zamir.com",
+    "money.yarden-zamir.com",
+    "municipal-shekel.yarden-zamir.com",
+    "news.yarden-zamir.com",
+    "nimble-comet-55.yarden-zamir.com",
+    "noamzamir.com",
+    "noamzamir.yarden-zamir.com",
+    "nz-south-island.yarden-zamir.com",
+    "onion-climbers.com",
+    "posthog-duckdb.yarden-zamir.com",
+    "prints.yarden-zamir.com",
+    "psychometric-formulas.yarden-zamir.com",
+    "redcanyon.yarden-zamir.com",
+    "riffle.yarden-zamir.com",
+    "stickfight.yarden-zamir.com",
+    "stremio-subtitles.yarden-zamir.com",
+    "tal-raz.com",
+    "tal-raz.yarden-zamir.com",
+    "the-riffle.yarden-zamir.com",
+    "tick3d.yarden-zamir.com",
+    "wadiara.yarden-zamir.com",
+    "www.yarden-zamir.com",
+    "yam2yam.yarden-zamir.com"
+   ]
+  }
  },
  "modrinth": {
-  "at": "2026-12-26T09:04:02Z",
+  "at": "2026-12-26T09:35:12Z",
   "data": {
    "ae2-personal-me-system": {
     "description": "provides a wearable personal terminal that replaces your inventory key",
@@ -2383,7 +2614,7 @@
    },
    "create-prepare-to-dye": {
     "description": "An opinionated new take on automation based gameplay",
-    "downloads": 57526,
+    "downloads": 57547,
     "own": true,
     "project_type": "modpack",
     "source_url": "https://github.com/game-design-driven/Create-Prepare-to-Dye",
@@ -2391,7 +2622,7 @@
    },
    "create-prepare-to-dye-2": {
     "description": "complex and interesting automation",
-    "downloads": 2060,
+    "downloads": 2061,
     "own": true,
     "project_type": "modpack",
     "source_url": "https://github.com/game-design-driven/Create-Prepare-to-Dye-2",
@@ -2399,7 +2630,7 @@
    },
    "item-converter": {
     "description": "A key to convert the items to another one",
-    "downloads": 8952,
+    "downloads": 8953,
     "own": false,
     "project_type": "mod",
     "source_url": "https://github.com/game-design-driven/ItemConverter",
@@ -2407,7 +2638,7 @@
    },
    "ptdye-plus": {
     "description": "A mod for the Create: Prepare to Dye modpack",
-    "downloads": 16300,
+    "downloads": 16301,
     "own": false,
     "project_type": "mod",
     "source_url": "https://github.com/jasperalani/ptdye-plus",
@@ -2432,14 +2663,14 @@
   }
  },
  "releases": {
-  "at": "2026-12-26T09:04:02Z",
+  "at": "2026-12-26T09:35:12Z",
   "data": {
    "Yarden-zamir/ProjectGear": 1999,
    "Yarden-zamir/bookmarkctl": 7,
    "Yarden-zamir/claude-proxy": 42,
    "Yarden-zamir/gr52": 64,
    "Yarden-zamir/issuegator": 1,
-   "Yarden-zamir/kitshn": 13229,
+   "Yarden-zamir/kitshn": 13232,
    "Yarden-zamir/navgator": 38,
    "Yarden-zamir/nz-south-island": 53,
    "Yarden-zamir/palindromeClient": 31,
@@ -2457,254 +2688,354 @@
   }
  },
  "sites": {
-  "at": "2026-12-26T09:04:02Z",
+  "at": "2026-12-26T09:35:12Z",
   "data": {
    "3tees.yarden-zamir.com": {
+    "changed": "",
+    "kitshn": false,
     "live": true,
     "since": "2025-04-28",
     "title": "voice-quad-checkers-arena"
    },
    "apk.yarden-zamir.com": {
+    "changed": "2026-12-26T09:11:43Z",
+    "kitshn": true,
     "live": true,
     "since": "2026-12-26",
     "title": "T3 Code fork Android builds"
    },
    "books.yarden-zamir.com": {
+    "changed": "",
+    "kitshn": true,
     "live": true,
     "since": "2026-12-26",
     "title": "Institutions With Inertia"
    },
    "brew.yarden-zamir.com": {
+    "changed": "2026-12-26T08:27:32Z",
+    "kitshn": true,
     "live": true,
     "since": "2023-02-25",
     "title": "Yarden's Homebrew tap"
    },
    "cale.yarden-zamir.com": {
+    "changed": "",
+    "kitshn": false,
     "live": false,
     "since": "2025-08-13",
     "title": "cale.yarden-zamir.com"
    },
    "changelorg.yarden-zamir.com": {
+    "changed": "",
+    "kitshn": false,
     "live": false,
     "since": "2026-07-08",
     "title": "changelorg.yarden-zamir.com"
    },
    "climbing.yarden-zamir.com": {
+    "changed": "2026-12-23T08:12:14Z",
+    "kitshn": true,
     "live": false,
     "since": "2025-06-10",
     "title": "Onion Climbers"
    },
    "cv.yarden-zamir.com": {
+    "changed": "2026-12-15T23:05:45Z",
+    "kitshn": true,
     "live": true,
     "since": "2022-11-21",
     "title": "cv.yarden-zamir.com"
    },
    "degreesearch.yarden-zamir.com": {
+    "changed": "2026-12-15T23:05:45Z",
+    "kitshn": true,
     "live": true,
     "since": "2026-10-04",
     "title": "איזה תואר להנדסה"
    },
    "dive.yarden-zamir.com": {
+    "changed": "",
+    "kitshn": true,
     "live": true,
     "since": "2026-12-26",
     "title": "נדיר · משחק טריוויה יומי בעברית"
    },
    "edgework.yarden-zamir.com": {
+    "changed": "",
+    "kitshn": true,
     "live": true,
     "since": "2026-12-26",
     "title": "Character builder · Edgework"
    },
    "eli-raz.yarden-zamir.com": {
+    "changed": "2026-12-11T11:49:40Z",
+    "kitshn": true,
     "live": true,
     "since": "2026-12-26",
     "title": "אלי רז חוקר הבולענים · אלי רז"
    },
    "florb-packs.yarden-zamir.com": {
+    "changed": "2026-12-24T18:31:03Z",
+    "kitshn": true,
     "live": false,
     "since": "2026-12-26",
     "title": "florb-packs.yarden-zamir.com"
    },
    "florb.yarden-zamir.com": {
+    "changed": "2026-12-24T18:31:03Z",
+    "kitshn": true,
     "live": true,
     "since": "2026-12-26",
     "title": "Florb Launcher 4.3"
    },
    "free-oracle-vps.yarden-zamir.com": {
+    "changed": "2026-12-15T23:05:46Z",
+    "kitshn": true,
     "live": true,
     "since": "2026-10-20",
     "title": "Free Oracle VPS: 4 cores, 24 GB RAM, $0"
    },
    "fzf.yarden-zamir.com": {
+    "changed": "2026-10-01T09:02:02Z",
+    "kitshn": false,
     "live": true,
     "since": "2025-04-28",
     "title": "fuzzy-finder-vision"
    },
    "gr52.yarden-zamir.com": {
+    "changed": "2026-12-15T23:09:03Z",
+    "kitshn": true,
     "live": true,
     "since": "2026-09-04",
     "title": "GR52 + אוהל"
    },
    "groceries.yarden-zamir.com": {
+    "changed": "2026-12-16T08:28:59Z",
+    "kitshn": true,
     "live": true,
     "since": "2026-12-26",
     "title": "הסל השבועי"
    },
    "hanukkah.yarden-zamir.com": {
+    "changed": "",
+    "kitshn": true,
     "live": true,
     "since": "2026-12-26",
     "title": "חידון חנוכה"
    },
    "hot-cargo-features.yarden-zamir.com": {
+    "changed": "",
+    "kitshn": true,
     "live": true,
     "since": "2026-12-26",
     "title": "Hot Cargo Features"
    },
    "kitshn-site.yarden-zamir.com": {
+    "changed": "2026-12-26T09:28:56Z",
+    "kitshn": true,
     "live": false,
     "since": "2026-12-26",
     "title": "kitshn: put your projects online with a drag and drop"
    },
    "kitshn.com": {
+    "changed": "2026-12-26T09:28:56Z",
+    "kitshn": true,
     "live": true,
     "since": "2026-05-28",
     "title": "kitshn: put your projects online with a drag and drop"
    },
    "knesset.yarden-zamir.com": {
+    "changed": "",
+    "kitshn": true,
     "live": true,
     "since": "2026-12-26",
     "title": "הכנסת שלא רואים · נתוני כנסת פתוחה 2003–2026"
    },
    "media.yarden-zamir.com": {
+    "changed": "2026-12-25T17:58",
+    "kitshn": true,
     "live": true,
     "since": "2026-12-26",
     "title": "Films by Yarden Zamir"
    },
    "model-orchestration.yarden-zamir.com": {
+    "changed": "",
+    "kitshn": true,
     "live": true,
     "since": "2026-12-26",
     "title": "Modern AI model orchestration · Yarden Zamir"
    },
    "money.yarden-zamir.com": {
+    "changed": "2026-12-15T23:05:45Z",
+    "kitshn": true,
     "live": true,
     "since": "2026-07-29",
     "title": "money — budget"
    },
    "municipal-shekel.yarden-zamir.com": {
+    "changed": "",
+    "kitshn": true,
     "live": false,
     "since": "2026-12-26",
     "title": "municipal-shekel.yarden-zamir.com"
    },
    "n8n.yarden-zamir.com": {
+    "changed": "",
+    "kitshn": false,
     "live": false,
     "since": "2024-05-22",
     "title": "n8n.yarden-zamir.com"
    },
    "news.yarden-zamir.com": {
+    "changed": "2026-12-26T08:54:32Z",
+    "kitshn": true,
     "live": true,
     "since": "2026-10-13",
     "title": "The Riffle · Vol. 1 · No. 11 · 19 December 2026"
    },
    "noamzamir.com": {
+    "changed": "2026-12-21T08:55:10Z",
+    "kitshn": true,
     "live": true,
     "since": "2026-12-18",
     "title": "נועם זמיר — להפוך את הבית שלכם לבית אמיתי"
    },
    "noamzamir.yarden-zamir.com": {
+    "changed": "2026-12-21T08:55:10Z",
+    "kitshn": true,
     "live": false,
     "since": "2026-12-26",
     "title": "נועם זמיר — להפוך את הבית שלכם לבית אמיתי"
    },
    "nz-south-island.yarden-zamir.com": {
+    "changed": "2026-12-18T23:23:45Z",
+    "kitshn": true,
     "live": true,
     "since": "2026-12-18",
     "title": "האי הדרומי: טרקים וריצות"
    },
    "onion-climbers.com": {
+    "changed": "2026-12-23T08:12:14Z",
+    "kitshn": true,
     "live": true,
     "since": "2025-06-10",
     "title": "Onion Climbers"
    },
    "posthog-duckdb.yarden-zamir.com": {
+    "changed": "",
+    "kitshn": true,
     "live": true,
     "since": "2026-12-26",
     "title": "PostHog Leaves DuckDB"
    },
    "prepare-to-dye.yarden-zamir.com": {
+    "changed": "",
+    "kitshn": false,
     "live": false,
     "since": "2025-12-24",
     "title": "prepare-to-dye.yarden-zamir.com"
    },
    "prints.yarden-zamir.com": {
+    "changed": "2026-12-22T19:34",
+    "kitshn": true,
     "live": true,
     "since": "2026-12-26",
     "title": "Print Lab · Yarden Zamir"
    },
    "psychometric-formulas.yarden-zamir.com": {
+    "changed": "",
+    "kitshn": true,
     "live": true,
     "since": "2026-12-26",
     "title": "דף נוסחאות פסיכומטרי"
    },
    "psychometric.yarden-zamir.com": {
+    "changed": "2026-12-14T19:13:23Z",
+    "kitshn": false,
     "live": true,
     "since": "2026-10-17",
     "title": "פסיכו־דו־קרב"
    },
    "redcanyon.yarden-zamir.com": {
+    "changed": "2026-12-18T17:45",
+    "kitshn": true,
     "live": true,
     "since": "2026-12-26",
     "title": "הקניון האדום: גיאולוגיה"
    },
    "riffle.yarden-zamir.com": {
+    "changed": "2026-12-15T23:05:45Z",
+    "kitshn": true,
     "live": true,
     "since": "2026-07-08",
     "title": "Riffle"
    },
    "stickfight.yarden-zamir.com": {
+    "changed": "2026-12-26T07:23:59Z",
+    "kitshn": true,
     "live": true,
     "since": "2026-12-24",
     "title": "The Big Cheese"
    },
    "stremio-subtitles.yarden-zamir.com": {
+    "changed": "2026-12-15T23:05:45Z",
+    "kitshn": true,
     "live": true,
     "since": "2026-11-11",
     "title": "Subtitle Translator"
    },
    "tal-raz.com": {
+    "changed": "2026-12-21T09:01:04Z",
+    "kitshn": true,
     "live": true,
     "since": "2026-12-18",
     "title": "טל רז — תכשיט של טיול | ואדי עארה מזוית אחרת — מפגש בין נוף, אומנויות ותרבויות"
    },
    "tal-raz.yarden-zamir.com": {
+    "changed": "2026-12-21T09:01:04Z",
+    "kitshn": true,
     "live": false,
     "since": "2026-12-26",
     "title": "טל רז — תכשיט של טיול | ואדי עארה מזוית אחרת — מפגש בין נוף, אומנויות ותרבויות"
    },
    "the-riffle.yarden-zamir.com": {
+    "changed": "2026-12-26T08:54:32Z",
+    "kitshn": true,
     "live": false,
     "since": "2026-10-16",
     "title": "The Riffle · Vol. 1 · No. 11 · 19 December 2026"
    },
    "tick3d.yarden-zamir.com": {
+    "changed": "2026-12-21T10:45:33Z",
+    "kitshn": true,
     "live": true,
     "since": "2026-10-04",
     "title": "tick3d · 3D tic-tac-toe"
    },
    "wadiara.yarden-zamir.com": {
+    "changed": "2026-12-21T09:05:32Z",
+    "kitshn": true,
     "live": true,
     "since": "2026-12-26",
     "title": "מרבד ירוק — ואדי עארה | מארג של אנשים, תרבויות ונופים"
    },
    "www.onion-climbers.com": {
+    "changed": "",
+    "kitshn": false,
     "live": false,
     "since": "2026-09-29",
     "title": "www.onion-climbers.com"
    },
    "www.yarden-zamir.com": {
+    "changed": "2026-12-15T23:05:45Z",
+    "kitshn": true,
     "live": true,
     "since": "2022-11-21",
     "title": "an open sourced mind🧠"
    },
    "yam2yam.yarden-zamir.com": {
+    "changed": "2026-12-15T23:09:04Z",
+    "kitshn": true,
     "live": true,
     "since": "2026-09-07",
     "title": "Sea to Sea Dossier"
@@ -2712,7 +3043,7 @@
   }
  },
  "tap": {
-  "at": "2026-12-26T09:04:02Z",
+  "at": "2026-12-26T09:35:12Z",
   "data": [
    {
     "desc": "Browse, search, and resume Claude Code and opencode sessions with fzf",

@@ -6,6 +6,7 @@ Each source keeps its last good answer and its date. One broken source never emp
 """
 import concurrent.futures as cf
 import datetime as dt
+import hashlib
 import html
 import json
 import os
@@ -33,6 +34,9 @@ NOT_A_SITE = re.compile(r"^pr[.-]?\d|\.pr\.|-pr-\d+\.|^[a-z]+-[a-z]+-\d+\.|^[^.]
 NOT_FOR_STRANGERS = re.compile(r"\b(placeholder|superseded|deprecated|experiments?)\b", re.I)
 IGNORED_HEADLINES = {"chore: add MIT license"}  # A housekeeping pass, not work on a project.
 RECENT_DAYS = 90
+GRAVE_DAYS = 730
+SIGN_DAYS = 3  # How long a site that is down keeps a ticket that says "back soon".
+RISEN_DAYS = 7
 DATA = Path(__file__).with_name("data.json")
 NOW = dt.datetime.now(dt.timezone.utc)
 AGENT = {"User-Agent": "github-profile-page"}
@@ -66,12 +70,12 @@ def graphql(query, **variables):
 
 
 REPOS = """query($owner:String!,$after:String){repositoryOwner(login:$owner){repositories(first:50,after:$after,privacy:PUBLIC,ownerAffiliations:OWNER){
-pageInfo{hasNextPage endCursor} nodes{name nameWithOwner description homepageUrl isFork isArchived createdAt stargazerCount releases{totalCount}}}}}"""
+pageInfo{hasNextPage endCursor} nodes{databaseId name nameWithOwner description homepageUrl isFork isArchived createdAt stargazerCount releases{totalCount}}}}}"""
 
 
 def github():
-    user = graphql("""query($login:String!){user(login:$login){id name websiteUrl contributionsCollection{contributionCalendar{
-        totalContributions weeks{firstDay contributionDays{contributionCount}}}}}}""", login=LOGIN)["user"]
+    user = graphql("""query($login:String!){user(login:$login){id name createdAt websiteUrl contributionsCollection{contributionCalendar{
+        totalContributions weeks{firstDay contributionDays{date contributionCount}}}}}}""", login=LOGIN)["user"]
 
     def repos_of(owner):
         found, after = [], None
@@ -103,7 +107,8 @@ def github():
         raise RuntimeError("GitHub returned no repositories")
     calendar = user["contributionsCollection"]["contributionCalendar"]
     weeks = [[w["firstDay"], sum(d["contributionCount"] for d in w["contributionDays"])] for w in calendar["weeks"]]
-    return {"name": user["name"] or LOGIN, "website": user["websiteUrl"] or "", "contributions": calendar["totalContributions"], "weeks": weeks, "repos": repos}
+    days = [[d["date"], d["contributionCount"]] for w in calendar["weeks"] for d in w["contributionDays"]][-14:]
+    return {"days": days, "joined": user["createdAt"][:10], "name": user["name"] or LOGIN, "website": user["websiteUrl"] or "", "contributions": calendar["totalContributions"], "weeks": weeks, "repos": repos}
 
 
 def account(data):
@@ -113,6 +118,18 @@ def account(data):
         data["account"] = {"at": sent["at"], "data": sent["data"]}
     elif "account" not in data:
         sys.exit("the variable ACCOUNT_NUMBERS is empty: run send-account.sh")
+
+
+def is_dead(repo):
+    return repo["createdAt"] < ago(GRAVE_DAYS) and repo["last"] < ago(GRAVE_DAYS)
+
+
+def rise(before, now):
+    """Remembers for a week which project came back from the graveyard."""
+    dead = {r["nameWithOwner"] for r in before.get("repos", []) if not r["isFork"] and is_dead(r)}
+    risen = {name: day for name, day in before.get("risen", {}).items() if day > ago(RISEN_DAYS)[:10]}
+    risen |= {r["nameWithOwner"]: NOW.strftime("%Y-%m-%d") for r in now["repos"] if r["nameWithOwner"] in dead and not is_dead(r)}
+    return now | {"risen": risen}
 
 
 def modrinth():
@@ -198,12 +215,13 @@ def hidden(host):
 
 
 def look(host):
-    """The title of the page that a stranger gets at this host, or None. A redirect to another host is a login or a move."""
+    """The title of the page that a stranger gets at this host, and the day of its kitshn release, if it names one.
+    The title "" is an answer without a public page, such as a login. None is no answer at all."""
     url = f"https://{host}/"
     try:
         socket.getaddrinfo(host, 443)
     except OSError:
-        return None
+        return None, ""
     opener = urllib.request.build_opener(NoRedirect)
     for n in range(3):
         try:
@@ -211,23 +229,25 @@ def look(host):
                 try:
                     with opener.open(urllib.request.Request(url, headers=AGENT), timeout=10) as r:
                         kind = r.headers.get("Content-Type", "")
+                        release = re.match(r"(20\d\d)(\d\d)(\d\d)(\d\d)(\d\d)", r.headers.get("x-kitshn-release", ""))
+                        day = "{}-{}-{}T{}:{}".format(*release.groups()) if release else ""
                         if "application/pdf" in kind:
-                            return host
+                            return host, day
                         if "text/html" not in kind:
-                            return None
+                            return "", ""
                         title = re.search(r"<title[^>]*>([^<]*)", r.read(200_000).decode(errors="ignore"), re.I)
-                        return html.unescape(title[1]).strip() if title and title[1].strip() else host
+                        return html.unescape(title[1]).strip() if title and title[1].strip() else host, day
                 except urllib.error.HTTPError as e:
                     target = urllib.parse.urljoin(url, e.headers.get("Location") or "")
                     if e.code not in (301, 302, 303, 307, 308) or host_of(target) != host_of(url) or re.search(r"/auth|log-?in|sign_?in", target):
                         if e.code < 500:
-                            return None
+                            return "", ""
                         raise
                     url = target
-            return None
+            return "", ""
         except (urllib.error.URLError, TimeoutError, ConnectionError, ValueError):
             time.sleep(2 * n)
-    return None
+    return None, ""
 
 
 def kitshn_state():
@@ -238,9 +258,14 @@ def kitshn_state():
     return json.loads(fetch(f"{KITSHN}/deploy/op/state.read", b"{}", headers))["data"]
 
 
+def mark(host):
+    """data.json is public, so a site that Yarden took off the page stays in there as a hash only."""
+    return hashlib.sha256(host.encode()).hexdigest()[:16]
+
+
 def public_hosts(state):
     rooms = {r["id"]: r["name"] for r in state["rooms"]}
-    found = set()
+    found, off, source = set(), set(), {}
     for card in state["cards"]:
         open_to_all = card["publicView"] and any(g["leafId"] == "everyone" for g in card["grants"])
         preview = any(link["relation"] == "preview_of" for link in card["links"])
@@ -252,9 +277,14 @@ def public_hosts(state):
         shown = rooms.get(card["roomId"], "Private") not in HIDDEN_ROOMS or hosts & SHOWN
         if shown and not any(map(hidden, hosts)):
             found |= hosts
+            # The id of a card that a repository deploys holds the number of that repository.
+            if number := re.match(r"app-.*?-(\d{6,})(-|$)", card["id"]):
+                source |= dict.fromkeys(hosts, int(number[1]))
+        else:
+            off |= hosts
     if not found:
         raise RuntimeError("kitshn shows no public site")
-    return sorted(found)
+    return {"shown": sorted(found), "off": sorted(map(mark, off - found)), "repos": source}
 
 
 def certificates(domain):
@@ -274,14 +304,27 @@ def sites(data):
     repos = {f"{r['name'].lower()}.{domain}": r for r in gh["repos"] if not r["isFork"] and re.fullmatch(r"[\w-]+", r["name"])}
     homes = {host_of(r["homepageUrl"]) for r in repos.values() if r["homepageUrl"] and not r["isArchived"]}
     # Another domain in a homepage field can belong to somebody else, so only domains that kitshn serves count.
-    mine = {".".join(h.split(".")[-2:]) for h in data["kitshn"]["data"]} | {domain}
-    hosts = {*known, *data["kitshn"]["data"], *certificates(domain), f"www.{domain}"}
+    mine = {".".join(h.split(".")[-2:]) for h in data["kitshn"]["data"]["shown"]} | {domain}
+    hosts = {*known, *data["kitshn"]["data"]["shown"], *certificates(domain), f"www.{domain}"}
     hosts |= {h for h in homes if ".".join(h.split(".")[-2:]) in mine} | {h for h, r in repos.items() if not r["isArchived"]}
-    skip = {h for h, r in repos.items() if h not in SHOWN and ( r["isArchived"] or NOT_FOR_STRANGERS.search(r["description"] or ""))}
+    shown, off = set(data["kitshn"]["data"]["shown"]), set(data["kitshn"]["data"]["off"])
+    skip = {h for h in hosts if mark(h) in off} | {h for h, r in repos.items() if h not in SHOWN and ( r["isArchived"] or NOT_FOR_STRANGERS.search(r["description"] or ""))}
     hosts = sorted(h for h in hosts if not hidden(h) and not NOT_A_SITE.search(h) and h not in skip and h != domain)
 
     with cf.ThreadPoolExecutor(24) as pool:
-        titles = dict(zip(hosts, pool.map(look, hosts)))
+        answers = dict(zip(hosts, pool.map(look, hosts)))
+    titles = {host: title for host, (title, _) in answers.items()}
+    numbers = {r["databaseId"]: r for r in gh["repos"]}
+    by_name = {r["name"].lower(): r for r in gh["repos"] if not r["isFork"]}
+    private = json.loads(os.environ.get("ACCOUNT_NUMBERS") or "{}").get("private_last", {})
+
+    def last_commit(host):
+        """The day of the last commit behind a site. A site without a repository has the day of its last release, if known."""
+        number = data["kitshn"]["data"].get("repos", {}).get(host)
+        repo = numbers.get(number) or repos.get(host) or by_name.get(host) or by_name.get((titles[host] or "").lower())
+        repo = repo or next((r for r in gh["repos"] if not r["isFork"] and host_of(r["homepageUrl"] or "") == host), None)
+        return (repo or {}).get("last") or private.get(str(number)) or answers[host][1] or known.get(host, {}).get("changed", "")
+
     # One site can answer at several hosts, with the same title or the same first word. Keep the shortest one.
     best, seen = [], set()
     for host in sorted((h for h in hosts if titles[h]), key=lambda h: (len(h), h)):
@@ -291,9 +334,19 @@ def sites(data):
         seen |= names
     if not best:
         raise RuntimeError("no site answered, so the check itself is broken")
-    today = NOW.strftime("%Y-%m-%d")
-    since = {h: known.get(h, {}).get("since") or (repos[h]["createdAt"][:10] if h in repos else today) for h in hosts if titles[h] or h in known}
-    return {h: {"since": since[h], "title": titles[h] or known[h]["title"], "live": h in best} for h in since}
+    today, result = NOW.strftime("%Y-%m-%d"), {}
+    for host in hosts:
+        was, title = known.get(host, {}), titles[host]
+        if not was and not title:
+            continue
+        entry = {"changed": last_commit(host), "title": title or was["title"], "live": host in best, "kitshn": host in shown or was.get("kitshn", False),
+                 "since": was.get("since") or (repos[host]["createdAt"][:10] if host in repos else today)}
+        # A site that kitshn no longer shows was closed on purpose, so it gets no sign.
+        broken = title is None and (host in shown or not entry["kitshn"]) or title == "" and host in shown
+        if broken and (was.get("live") or was.get("down")) and not {entry["title"], host.split(".")[0]} & seen:
+            entry["down"] = was.get("down", today)
+        result[host] = entry
+    return result
 
 
 def main():
@@ -312,8 +365,9 @@ def main():
             if name not in data:
                 sys.exit(f"{name} has no earlier answer to keep")
 
+    before = data.get("github", {}).get("data", {})
     with cf.ThreadPoolExecutor(4) as pool:
-        first = [("github", github), ("modrinth", modrinth, True), ("tap", tap), ("kitshn", lambda: public_hosts(kitshn_state()))]
+        first = [("github", lambda: rise(before, github())), ("modrinth", modrinth, True), ("tap", tap), ("kitshn", lambda: public_hosts(kitshn_state()))]
         list(pool.map(lambda s: refresh(*s), first))
         gh = data["github"]["data"]
         second = [("sites", lambda: sites(data)), ("curseforge", lambda: curseforge(data), True), ("releases", lambda: releases(gh), True)]

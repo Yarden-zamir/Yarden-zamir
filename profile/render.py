@@ -1,145 +1,19 @@
 """Draws README.md and profile/img/ from profile/data.json. Reads nothing else, so it always works."""
 import datetime as dt
-import html
 import json
 import math
 import os
 import re
-from functools import lru_cache
 from pathlib import Path
 
-from collect import DATA, LOGIN, NOW, ago, host_of
+import draw
+import shop
+from collect import DATA, LOGIN, NOW, SIGN_DAYS, ago, host_of, is_dead
+from draw import BOLD, LIGHT, MONO, SANS, Picture, boxes, drawable, line, middle, paper, picture, rule, things, width
 
 HERE = Path(__file__).parent
-IMG = HERE / "img"
 OLD_AFTER_DAYS = 3
 TAP = f"{LOGIN.lower()}/tap"
-
-# The tokens of kitshn (packages/ui/src/styles/tokens.css).
-LIGHT = dict(surface="#ffffff", raised="#f4f4f2", ink="#19191b", muted="#606066", border="#19191b", shadow="#19191b",
-             accent="#ffd23f", green="#6ee7a0", info="#5cc8ff", violet="#c4b5fd", coral="#ff7a6b", stone="#c8c8c3",
-             grave="#8f8f8a", foam="#e9dcc0", stamp="#d8412f")
-DARK = LIGHT | dict(surface="#1e1e23", raised="#27272e", ink="#f4f4ef", muted="#a1a1aa", border="#3c3c46", shadow="#070709",
-                    green="#4ade80", violet="#b79eff", stone="#52525b", grave="#7d7d86", foam="#ffffff", stamp="#ff8a7c")
-ON_COLOR = "#19191b"
-
-# ---------- Drawing ----------
-
-# A picture on GitHub cannot load a font, so text is drawn as outlines (Bricolage Grotesque and JetBrains Mono, SIL OFL 1.1).
-FONTS = json.loads((HERE / "glyphs.json").read_text())
-SANS, BOLD, MONO = "sans500", "sans800", "mono500"
-
-
-@lru_cache(None)
-def outline(font, char):
-    width, path = FONTS[font]["glyphs"][char]
-    return width / FONTS[font]["em"], re.findall(r"([MLQCZ])([^MLQCZ]*)", path)
-
-
-def drawable(text):
-    return re.sub(r"\s+", " ", "".join(c for c in text if c in FONTS[SANS]["glyphs"])).strip()
-
-
-def width(text, font, size, track=0):
-    return sum(outline(font, c)[0] * size + track for c in text)
-
-
-class Picture:
-    def __init__(self, width, height, theme, title):
-        self.width, self.height, self.theme, self.title, self.parts = width, height, theme, title, []
-
-    def rect(self, x, y, w, h, fill, radius=0, border=0):
-        line = f' stroke="{self.theme["border"]}" stroke-width="{border}"' if border else ""
-        self.parts.append(f'<rect x="{x:.1f}" y="{y:.1f}" width="{w:.1f}" height="{h:.1f}" rx="{radius}" fill="{self.theme.get(fill, fill)}"{line}/>')
-
-    def text(self, x, y, text, font=SANS, size=13.5, fill="ink", end=False, track=0):
-        if end:
-            x -= width(text, font, size, track)
-        scale, d = size / FONTS[font]["em"], []
-        for char in text:
-            advance, path = outline(font, char)
-            for command, numbers in path:
-                n = [int(v) for v in numbers.split()]
-                d.append(command + " ".join(f"{x + a * scale:.1f} {y - b * scale:.1f}" for a, b in zip(n[::2], n[1::2])))
-            x += advance * size + track
-        self.parts.append(f'<path fill="{self.theme.get(fill, fill)}" d="{"".join(d)}"/>')
-
-    def tag(self, right, y, text, fill, tilt=0):
-        text = text.upper()
-        w = width(text, BOLD, 10.5, 0.45) + 12
-        self.parts.append(f'<g transform="rotate({tilt} {right - w / 2:.1f} {y + 9})">')
-        self.rect(right - w, y, w, 18, fill, 4, 1.5)
-        self.text(right - w + 6, y + 12.8, text, BOLD, 10.5, "ink" if fill == "raised" else ON_COLOR, track=0.45)
-        self.parts.append("</g>")
-
-    def svg(self):
-        return (f'<svg xmlns="http://www.w3.org/2000/svg" width="{self.width}" height="{self.height}" viewBox="0 0 {self.width} {self.height}" role="img">'
-                f'<title>{html.escape(self.title)}</title>{"".join(self.parts)}</svg>\n')
-
-
-def picture(name, wide, alt, draw, link=None, left=False):
-    """Saves a light and a dark picture, and returns the HTML that shows the right one. `draw` returns the height."""
-    height = round(draw(Picture(wide, 0, LIGHT, alt)))
-    for theme_name, theme in (("light", LIGHT), ("dark", DARK)):
-        p = Picture(wide, height, theme, alt)
-        draw(p)
-        (IMG / f"{name}-{theme_name}.svg").write_text(p.svg())
-    tag = (f'<picture><source media="(prefers-color-scheme: dark)" srcset="profile/img/{name}-dark.svg">'
-           f'<img{' align="left"' if left else ""} src="profile/img/{name}-light.svg" alt="{html.escape(alt)}"></picture>')
-    return f'<a href="{html.escape(link)}">{tag}</a>' if link else tag
-
-
-# ---------- Paper ----------
-
-def paper(p):
-    """A receipt with a torn edge at the top and the bottom."""
-    tooth, count = 9, round((p.width - 5) / 11)
-    step = (p.width - 5) / count
-    bottom = p.height - 5
-    for shift, look in ((3, f'fill="{p.theme["shadow"]}"'), (0, f'fill="{p.theme["surface"]}" stroke="{p.theme["border"]}" stroke-width="1.5" stroke-linejoin="round"')):
-        x, y = 1.5 + shift, 1.5 + shift
-        d = f"M{x} {y + tooth}" + "".join(f"L{x + (i + .5) * step:.1f} {y}L{x + (i + 1) * step:.1f} {y + tooth}" for i in range(count))
-        d += f"V{bottom - tooth + shift}" + "".join(f"L{x + (i + .5) * step:.1f} {bottom + shift}L{x + i * step:.1f} {bottom - tooth + shift}" for i in reversed(range(count)))
-        p.parts.append(f'<path d="{d}Z" {look}/>')
-
-
-def rule(p, x, right, y):
-    p.parts.append(f'<path d="M{x} {y}H{right}" stroke="{p.theme["muted"]}" stroke-width="1.3" stroke-dasharray="5 4"/>')
-
-
-def middle(p, y, text, font, size, fill="ink", track=0):
-    p.text((p.width - 3 - width(text, font, size, track)) / 2, y, text, font, size, fill, track=track)
-
-
-def line(p, x, right, y, name, value, size=14.5):
-    p.text(x, y, name, SANS, size)
-    p.text(right, y, value, MONO, size, end=True)
-    start, stop = x + width(name, SANS, size) + 7, right - width(value, MONO, size) - 7
-    p.parts.append(f'<path d="M{start:.0f} {y - 3}H{stop:.0f}" stroke="{p.theme["muted"]}" stroke-width="1.5" stroke-linecap="round" stroke-dasharray=".1 5"/>')
-
-
-# One thing is one shape. Each shape stands in a cell of 12 by 14.
-SHAPES = {
-    "stone": [("M1.5 14V6a4.5 4.5 0 0 1 9 0v8ZM4 6.4v1.3h4V6.4ZM4 9v1.3h4V9Z", "grave")],
-    "bag": [("M4 4V2.500h4V4h2.500A1 1 0 0 1 11.500 5v8a1 1 0 0 1-1 1h-9a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1ZM5 4h2V3.500H5Z", "coral")],
-    "beer": [("M1.500 4h7l-.6 10H2.100Z", "accent"), ("M1 4a2 2 0 0 1 2-2.500 2.500 2.500 0 0 1 4 0A2 2 0 0 1 9 4Z", "foam"),
-             ("M8.500 6h2.600v5H8.300V9.700h1.500V7.300H8.500Z", "accent")],
-}
-
-
-def things(p, shapes, x, y, scale, step, per_row, row):
-    for i, shape in enumerate(shapes):
-        for d, fill in SHAPES[shape]:
-            p.parts.append(f'<path transform="translate({x + i % per_row * step:.2f} {y + i // per_row * row:.2f}) scale({scale})" d="{d}" fill="{p.theme[fill]}" fill-rule="evenodd"/>')
-
-
-def boxes(p, groups, x, y):
-    """One small box per 1,000 downloads, in the color of its platform."""
-    colors = [color for _, n, color in groups for _ in range(round(n / 1000))]
-    per_row = 48
-    for i, color in enumerate(colors):
-        p.rect(x + i % per_row * 7.95, y + i // per_row * 8.4, 6.4, 6.4, color, 1)
-    return math.ceil(len(colors) / per_row) * 8.4
 
 
 # ---------- Page ----------
@@ -159,12 +33,12 @@ def long_date(day):
 
 
 def build(data):
-    IMG.mkdir(exist_ok=True)
-    for old_picture in IMG.glob("*.svg"):
+    draw.IMG.mkdir(exist_ok=True)
+    for old_picture in draw.IMG.glob("*.svg"):
         old_picture.unlink()
     github, sites, tap = data["github"]["data"], data["sites"]["data"], data["tap"]["data"]
     own = [r for r in github["repos"] if not r["isFork"]]
-    grave = sum(r["createdAt"] < ago(730) and r["last"] < ago(730) for r in own) + data["account"]["data"]["private_grave"]
+    grave = sum(map(is_dead, own)) + data["account"]["data"]["private_grave"]
     tourists = sum(r["isFork"] and not r["commits"] for r in github["repos"])
     numbers = data["account"]["data"]
     stars = sum(r["stargazerCount"] for r in own) + numbers["private_stars"]
@@ -172,14 +46,17 @@ def build(data):
                  ("CurseForge", sum(data["curseforge"]["data"].values()), "violet"),
                  ("GitHub", sum(data["releases"]["data"].values()), "accent")]
     total = sum(n for _, n, _ in downloads)
+    # The site with the newest commit comes first. Sites without a known commit or release stand at the end.
     live = sorted(((h, s) for h, s in sites.items() if s["live"]), key=lambda s: s[0])
-    live.sort(key=lambda s: s[1]["since"], reverse=True)
+    live.sort(key=lambda s: (s[1].get("changed", ""), s[1]["since"]), reverse=True)
     tap = sorted(tap, key=lambda f: f["updatedAt"], reverse=True)
     domain = host_of(github["website"])
     at = {name: dt.datetime.fromisoformat(source["at"]) for name, source in data.items()}
     old = sorted(name for name, when in at.items() if NOW - when > dt.timedelta(days=OLD_AFTER_DAYS))
     day = min(at.values())
     level, top = grade(numbers, stars)
+    risen = [name.split("/")[1] for name in github["risen"]]
+    down = [(h, s) for h, s in sites.items() if s.get("down", "") > ago(SIGN_DAYS)[:10]]
 
     def receipt(p):
         x, right = 28, p.width - 31
@@ -222,12 +99,17 @@ def build(data):
             at_x += width(note, SANS, 12.5) + 14
         p.text(right, y + 17, "box = 1,000", SANS, 12.5, "muted", end=True)
         y += 25 + boxes(p, downloads, x, y + 25) + 22
-        for name, n, note, shape in (("Graveyard", grave, "projects with no commit from me in 2+ years", "stone"),
-                                     ("Tourist forks", tourists, "forked, looked around, never committed", "bag")):
+        graveyard = f"{drawable(risen[0])} is back from the dead!" if risen else "projects with no commit from me in 2+ years"
+        for name, n, note, shapes in (("Graveyard", grave, graveyard, ["stone"] * grave),
+                                      ("Tourist forks", tourists, "forked, looked around, never committed", ["bag"] * tourists)):
             line(p, x, right, y, name, str(n))
             p.text(x, y + 17, note, SANS, 12.5, "muted")
-            things(p, [shape] * n, x, y + 24, 1.03, 14.1, 27, 19)
-            y += 24 + 19 * math.ceil(n / 27) + 21
+            things(p, shapes, x, y + 24, 1.03, 14.1, 27, 19)
+            extra = len(risen) if name == "Graveyard" else 0
+            for i in range(extra):  # Who came back stands after the stones, and is bigger.
+                spot = n + 2 * i + (1 if (n + 2 * i) % 27 == 26 else 0)
+                things(p, ["risen"], x + spot % 27 * 14.1 + 4, y + 16 + spot // 27 * 19, 1.6, 1, 1, 1)
+            y += 24 + 19 * math.ceil((n + 2 * extra) / 27) + 21
         rule(p, x, right, y - 8)
         middle(p, y + 17, f"Live on the web: {len(live)}", BOLD, 15)
         middle(p, y + 35, "tear off a ticket", SANS, 13, "muted")
@@ -260,6 +142,13 @@ def build(data):
             for o, look in ((2.5, f'fill="{p.theme["shadow"]}"'), (0, f'fill="{p.theme["surface"]}" stroke="{p.theme["border"]}" stroke-width="1.5"')):
                 p.parts.append(f'<path d="M{5 + o} {1 + o}H{w - 4 + o}Q{w + o} {1 + o} {w + o} {5 + o}V{h / 2 - r + o}A{r} {r} 0 0 0 {w + o} {h / 2 + r + o}V{h - 4 + o}Q{w + o} {h + o} {w - 4 + o} {h + o}'
                                f'H{5 + o}Q{1 + o} {h + o} {1 + o} {h - 4 + o}V{h / 2 + r + o}A{r} {r} 0 0 0 {1 + o} {h / 2 - r + o}V{5 + o}Q{1 + o} {1 + o} {5 + o} {1 + o}Z" {look}/>')
+            if site.get("down"):
+                size = 14
+                while width(name, BOLD, size) > w - 104:
+                    size -= 0.3
+                p.text(14, h / 2 + 5.5, name, BOLD, size, "muted")
+                p.tag(w - 11, h / 2 - 8, "back soon", "coral", -7)
+                return 36
             p.parts.append(f'<path d="M34 5V{h - 3}" stroke="{p.theme["muted"]}" stroke-width="1.3" stroke-dasharray="2.5 3"/>')
             year = "’" + site["since"][2:4]
             p.text(20 - width(year, MONO, 11.5) / 2, h / 2 + 4.5, year, MONO, 11.5, "muted")
@@ -268,11 +157,11 @@ def build(data):
                 size -= 0.3
             p.text(43, h / 2 + 5.5, name, BOLD, size)
             return 36
-        title = site["title"] if site["title"] != host else ""
+        title = "back soon" if site.get("down") else site["title"] if site["title"] != host else ""
         return picture("ticket-" + re.sub(r"[^a-z0-9]+", "-", host), 187, f"{name}: {title}" if title else name, draw, f"https://{host}/")
 
     counts = f"{github['contributions']:,} contributions in 12 months, grade {level}, {total:,} downloads, {grave} projects in the graveyard, {tourists} tourist forks"
-    tickets = [ticket(host, site) for host, site in live]
+    tickets = [ticket(host, site) for host, site in down + live]
     tap_card = picture("tap", 382, f"On tap: {len(tap)} Homebrew tools. " + ", ".join(f["name"] for f in tap), menu, f"https://brew.{domain}")
     # The receipt floats at the left. The card ends where the receipt ends, and the tickets after it use the full width.
     free = receipt(Picture(440, 0, LIGHT, "")) - menu(Picture(382, 0, LIGHT, ""))
@@ -280,8 +169,16 @@ def build(data):
     pictures = [picture("receipt", 440, f"Receipt of {long_date(day)}: {counts}", receipt, left=True),
                 *tickets[:before], tap_card, *tickets[before:]]
     status = f"⚠️ **Some of these numbers are old.** The last full update was on {long_date(day)}." if old else f"Updated on {long_date(day)}."
+    week = sorted((r for r in own if r["last"] > ago(7) and r["name"] != LOGIN and not r["name"].startswith(".")), key=lambda r: r["recent"], reverse=True)
+    mood = shop.mood(github["days"], github["joined"], bool(risen), day.date())
+    scene = f"{shop.MOODS[mood]} It stands at the checkout. On the belt: the {len(week)} projects of this week, " + ", ".join(r["name"] for r in week)
+    # Two halves: beside each other on a desktop, below each other on a phone.
+    checkout = "".join(picture(f"checkout-{i + 1}", shop.WIDE // 2, scene if i == 0 else "", lambda p: shop.checkout(p, week, mood), start=i * shop.WIDE // 2, full=shop.WIDE) for i in (0, 1))
+    everything = sorted((r for r in own if not r["name"].startswith(".")), key=lambda r: r["commits"], reverse=True)
+    long = picture("everything", 440, f"All {len(everything)} public projects by commits: " + ", ".join(f"{r['name']} {r['commits']}" for r in everything), lambda p: shop.everything(p, everything))
     page = ["<!-- profile/render.py writes this file twice a day. Edit profile/intro.md or the script, not this file. -->",
-            (HERE / "intro.md").read_text().strip(), " ".join(pictures), '<br clear="left">',
+            (HERE / "intro.md").read_text().strip(), checkout, " ".join(pictures), '<br clear="left">',
+            f"<details><summary><b>Print the full receipt</b> (it is long)</summary><br>\n\n{long}\n\n</details>",
             f"<sub>{status} This page draws itself twice a day. [All {len(own)} projects](https://github.com/{LOGIN}?tab=repositories)</sub>"]
     (HERE.parent / "README.md").write_text("\n\n".join(page) + "\n")
     if output := os.environ.get("GITHUB_OUTPUT"):
