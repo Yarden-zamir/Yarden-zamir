@@ -5,6 +5,7 @@ read private repositories, so no private name can reach the page.
 Each source keeps its last good answer and its date. One broken source never empties the page.
 """
 import concurrent.futures as cf
+import base64
 import datetime as dt
 import hashlib
 import html
@@ -12,12 +13,14 @@ import json
 import os
 import re
 import socket
+import struct
 import sys
 import time
 import urllib.error
 import urllib.parse
 import urllib.request
 from pathlib import Path
+from xml.etree import ElementTree
 
 LOGIN = "Yarden-zamir"
 OWNERS = [LOGIN, "game-design-driven"]
@@ -34,6 +37,7 @@ NOT_A_SITE = re.compile(r"^pr[.-]?\d|\.pr\.|-pr-\d+\.|^[a-z]+-[a-z]+-\d+\.|^[^.]
 NOT_FOR_STRANGERS = re.compile(r"\b(placeholder|superseded|deprecated|experiments?)\b", re.I)
 IGNORED_HEADLINES = {"chore: add MIT license"}  # A housekeeping pass, not work on a project.
 RECENT_DAYS = 90
+ICON_BYTES = 60_000
 GRAVE_DAYS = 730
 SIGN_DAYS = 3  # How long a site that is down keeps a ticket that says "back soon".
 RISEN_DAYS = 7
@@ -215,14 +219,62 @@ def hidden(host):
     return twin or any(host == h or host.endswith("." + h) for h in HIDDEN)
 
 
+def icon_links(page):
+    """The icons that a page names, the best one for a small picture first: SVG, then small, then the big ones for phones."""
+    found = []
+    for tag in re.findall(r"""<link\b(?:"[^"]*"|'[^']*'|[^>"'])*>""", page, re.I):
+        named = {k.lower(): html.unescape(a or b or c) for k, a, b, c in re.findall(r"""([\w-]+)\s*=\s*(?:"([^"]*)"|'([^']*)'|([^\s>]+))""", tag)}
+        rel, href = named.get("rel", "").lower(), named.get("href", "")
+        if href and "icon" in rel and "mask" not in rel:
+            size = int((re.match(r"\d+", named.get("sizes", "")) or ["48"])[0])
+            found.append((0 if "svg" in tag.lower() else 2 if "apple" in rel else 1, abs(size - 48), href))
+    return [href for _, _, href in sorted(found, key=lambda f: f[:2])]
+
+
+def as_picture(raw):
+    """An icon as a data address, or None if it is no picture that every browser can draw."""
+    if raw[:4] == b"\0\0\1\0":  # An .ico file holds several sizes. Take the PNG nearest to 48 pixels, if there is one.
+        count = struct.unpack("<H", raw[4:6])[0]
+        entries = [struct.unpack("<BBBBHHII", raw[6 + 16 * i:22 + 16 * i]) for i in range(count)]
+        pngs = [(abs((e[0] or 256) - 48), raw[e[7]:e[7] + e[6]]) for e in entries if raw[e[7]:e[7] + 4] == b"\x89PNG"]
+        raw = min(pngs)[1] if pngs else raw
+    kinds = ((b"\x89PNG", "png"), (b"\xff\xd8", "jpeg"), (b"GIF8", "gif"), (b"\0\0\1\0", "x-icon"))
+    kind = next((name for start, name in kinds if raw.startswith(start)), None)
+    if not kind and b"<svg" in raw[:2000] and b"http://www.w3.org/2000/svg" in raw:
+        try:
+            ElementTree.fromstring(raw)  # A drawing that is cut off would show as a broken picture.
+            kind = "svg+xml"
+        except ElementTree.ParseError:
+            pass
+    if kind and len(raw) <= ICON_BYTES:
+        return f"data:image/{kind};base64,{base64.b64encode(raw).decode()}"
+
+
+def icon_of(links):
+    """The first icon that works. "" means that the site has none, and None that the site did not say."""
+    broken = False
+    for link in links:
+        try:
+            kind, _, inline = link.partition(",")
+            raw = fetch(link, tries=1) if not link.startswith("data:") else base64.b64decode(inline) if kind.endswith("base64") else urllib.parse.unquote_to_bytes(inline)
+            if picture := as_picture(raw):
+                return picture
+        except urllib.error.HTTPError as error:
+            broken = broken or error.code >= 500
+        except (urllib.error.URLError, TimeoutError, ConnectionError, ValueError, struct.error):
+            broken = True
+    return None if broken else ""
+
+
 def look(host):
-    """The title of the page that a stranger gets at this host, and the day of its kitshn release, if it names one.
+    """The title of the page that a stranger gets at this host, the day of its kitshn release, if it names one,
+    and the addresses of its icons.
     The title "" is an answer without a public page, such as a login. None is no answer at all."""
     url = f"https://{host}/"
     try:
         socket.getaddrinfo(host, 443)
     except OSError:
-        return None, ""
+        return None, "", []
     opener = urllib.request.build_opener(NoRedirect)
     for n in range(3):
         try:
@@ -233,22 +285,24 @@ def look(host):
                         release = re.match(r"(20\d\d)(\d\d)(\d\d)(\d\d)(\d\d)", r.headers.get("x-kitshn-release", ""))
                         day = "{}-{}-{}T{}:{}".format(*release.groups()) if release else ""
                         if "application/pdf" in kind:
-                            return host, day
+                            return host, day, []
                         if "text/html" not in kind:
-                            return "", ""
-                        title = re.search(r"<title[^>]*>([^<]*)", r.read(200_000).decode(errors="ignore"), re.I)
-                        return html.unescape(title[1]).strip() if title and title[1].strip() else host, day
+                            return "", "", []
+                        page = r.read(200_000).decode(errors="ignore")
+                        title = re.search(r"<title[^>]*>([^<]*)", page, re.I)
+                        icons = [urllib.parse.urljoin(url, i) for i in icon_links(page)] + [f"https://{host}/favicon.ico"]
+                        return html.unescape(title[1]).strip() if title and title[1].strip() else host, day, icons
                 except urllib.error.HTTPError as e:
                     target = urllib.parse.urljoin(url, e.headers.get("Location") or "")
                     if e.code not in (301, 302, 303, 307, 308) or host_of(target) != host_of(url) or re.search(r"/auth|log-?in|sign_?in", target):
                         if e.code < 500:
-                            return "", ""
+                            return "", "", []
                         raise
                     url = target
-            return "", ""
+            return "", "", []
         except (urllib.error.URLError, TimeoutError, ConnectionError, ValueError):
             time.sleep(2 * n)
-    return None, ""
+    return None, "", []
 
 
 def kitshn_state():
@@ -314,7 +368,8 @@ def sites(data):
 
     with cf.ThreadPoolExecutor(24) as pool:
         answers = dict(zip(hosts, pool.map(look, hosts)))
-    titles = {host: title for host, (title, _) in answers.items()}
+        icons = dict(zip(hosts, pool.map(lambda h: icon_of(answers[h][2]) if answers[h][0] else None, hosts)))
+    titles = {host: title for host, (title, _, _) in answers.items()}
     numbers = {r["databaseId"]: r for r in gh["repos"]}
     by_name = {r["name"].lower(): r for r in gh["repos"] if not r["isFork"]}
     private = json.loads(os.environ.get("ACCOUNT_NUMBERS") or "{}").get("private_last", {})
@@ -346,7 +401,13 @@ def sites(data):
         broken = title is None and (host in shown or not entry["kitshn"]) or title == "" and host in shown
         if broken and (was.get("live") or was.get("down")) and not {entry["title"], host.split(".")[0]} & seen:
             entry["down"] = was.get("down", today)
+        entry["icon"] = was.get("icon", "") if icons[host] is None else icons[host]
         result[host] = entry
+    # Two sites with the same icon show the default icon of a tool, which says nothing about them.
+    shown_icons = [e["icon"] for e in result.values() if e["live"]]
+    for entry in result.values():
+        if shown_icons.count(entry["icon"]) > 1:
+            entry["icon"] = ""
     return result
 
 
