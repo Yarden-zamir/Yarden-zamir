@@ -280,9 +280,9 @@ def build(data):
     pictures = [picture("receipt", 440, f"Receipt of {long_date(day)}: {counts}", receipt, left=True),
                 *tickets[:before], tap_card, *tickets[before:]]
     status = f"⚠️ **Some of these numbers are old.** The last full update was on {long_date(day)}." if old else f"Updated on {long_date(day)}."
-    page = ["<!-- profile/render.py writes this file every day. Edit profile/intro.md or the script, not this file. -->",
+    page = ["<!-- profile/render.py writes this file twice a day. Edit profile/intro.md or the script, not this file. -->",
             (HERE / "intro.md").read_text().strip(), " ".join(pictures), '<br clear="left">',
-            f"<sub>{status} This page draws itself every day. [All {len(own)} projects](https://github.com/{LOGIN}?tab=repositories)</sub>"]
+            f"<sub>{status} This page draws itself twice a day. [All {len(own)} projects](https://github.com/{LOGIN}?tab=repositories)</sub>"]
     (HERE.parent / "README.md").write_text("\n\n".join(page) + "\n")
     if output := os.environ.get("GITHUB_OUTPUT"):
         with open(output, "a") as f:

@@ -1,8 +1,8 @@
 name: Profile page
 
-# Draws README.md every day. It needs no secret and no outside action, so nothing in here expires.
+# Draws README.md twice a day. It needs no secret and no outside action, so nothing in here expires.
 on:
-  schedule: [{ cron: "17 4 * * *" }]
+  schedule: [{ cron: "17 4,16 * * *" }]
   workflow_dispatch:
   push:
     paths: ["profile/*.py", "profile/intro.md", ".github/workflows/profile.yml"]
