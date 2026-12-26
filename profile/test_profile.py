@@ -118,6 +118,13 @@ class Profile(unittest.TestCase):
             boxes = sum(part.startswith("<rect") for part in p.parts) - sum(part.startswith("<rect") for part in empty.parts)
             self.assertEqual(boxes, n + min(n, shop.NAMED), n)  # A big box has a lid, which is a second shape.
 
+    def test_a_fork_with_commits_is_on_the_belt(self):
+        fork = next(r for r in self.data["github"]["data"]["repos"] if r["isFork"])
+        fork |= {"name": "my-fork", "week": 0}
+        self.assertNotIn("my-fork", self.page(self.data))
+        fork["week"] = 7
+        self.assertIn("my-fork 7", self.page(self.data))
+
     def test_the_newest_commit_comes_first(self):
         sites = {f"{n}.yarden-zamir.com": {"title": n, "live": True, "since": "2026-12-26", "changed": day}
                  for n, day in (("aaa", ""), ("bbb", "2026-12-01"), ("ccc", "2026-12-25"))}
