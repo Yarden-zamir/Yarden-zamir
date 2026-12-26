@@ -90,13 +90,14 @@ def github():
     def commits_of(chunk):
         fields = " ".join(
             f'r{i}:repository(owner:{json.dumps(r["nameWithOwner"].split("/")[0])},name:{json.dumps(r["name"])}){{defaultBranchRef{{target{{... on Commit{{'
-            f'recent:history(since:$since,author:{{id:$id}}){{totalCount}} last:history(first:3,author:{{id:$id}}){{totalCount nodes{{committedDate messageHeadline}}}}}}}}}}}}'
+            f'recent:history(since:$since,author:{{id:$id}}){{totalCount}} week:history(since:$week,author:{{id:$id}}){{totalCount}} last:history(first:3,author:{{id:$id}}){{totalCount nodes{{committedDate messageHeadline}}}}}}}}}}}}'
             for i, r in enumerate(chunk))
-        data = graphql(f"query($since:GitTimestamp!,$id:ID!){{{fields}}}", since=ago(RECENT_DAYS), id=user["id"])
+        data = graphql(f"query($since:GitTimestamp!,$week:GitTimestamp!,$id:ID!){{{fields}}}", since=ago(RECENT_DAYS), week=ago(7), id=user["id"])
         for i, r in enumerate(chunk):
             target = ((data[f"r{i}"] or {}).get("defaultBranchRef") or {}).get("target") or {}
             last = target.get("last", {"totalCount": 0, "nodes": []})
             r["recent"] = target.get("recent", {"totalCount": 0})["totalCount"]
+            r["week"] = target.get("week", {"totalCount": 0})["totalCount"]
             r["commits"] = last["totalCount"]
             r["last"] = next((c["committedDate"] for c in last["nodes"] if c["messageHeadline"] not in IGNORED_HEADLINES), "")
 

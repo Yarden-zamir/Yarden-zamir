@@ -169,9 +169,9 @@ def build(data):
     pictures = [picture("receipt", 440, f"Receipt of {long_date(day)}: {counts}", receipt, left=True),
                 *tickets[:before], tap_card, *tickets[before:]]
     status = f"⚠️ **Some of these numbers are old.** The last full update was on {long_date(day)}." if old else f"Updated on {long_date(day)}."
-    week = sorted((r for r in own if r["last"] > ago(7) and r["name"] != LOGIN and not r["name"].startswith(".")), key=lambda r: r["recent"], reverse=True)
+    week = sorted((r for r in own if r["week"] and r["name"] != LOGIN and not r["name"].startswith(".")), key=lambda r: (r["week"], r["last"]), reverse=True)
     mood = shop.mood(github["days"], github["joined"], bool(risen), day.date())
-    scene = f"{shop.MOODS[mood]} It stands at the checkout. On the belt: the {len(week)} projects of this week, " + ", ".join(r["name"] for r in week)
+    scene = f"{shop.MOODS[mood]} It stands at the checkout. On the belt: the {len(week)} projects of this week, " + ", ".join(f"{r['name']} {r['week']}" for r in week)
     # Two halves: beside each other on a desktop, below each other on a phone.
     checkout = "".join(picture(f"checkout-{i + 1}", shop.WIDE // 2, scene if i == 0 else "", lambda p: shop.checkout(p, week, mood), start=i * shop.WIDE // 2, full=shop.WIDE) for i in (0, 1))
     everything = sorted((r for r in own if not r["name"].startswith(".")), key=lambda r: r["commits"], reverse=True)

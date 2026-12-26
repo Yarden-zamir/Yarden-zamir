@@ -6,6 +6,8 @@ from collect import is_dead
 from draw import BOLD, MONO, SANS, drawable, line, middle, paper, rule, things, width
 
 WIDE = 836
+NAMED = 13  # The busiest projects get a big box with a name.
+PILE = 13  # The small boxes stand in up to 3 layers on this many places.
 SLOT = 31.6  # The 13th box ends at the middle, so no box is cut where the two halves meet.
 INK = "#19191b"
 
@@ -125,16 +127,26 @@ def checkout(p, week, mood):
     p.rect(1, floor, WIDE - 2, 14, "grave", 7, 1.5)
     for x in range(12, WIDE - 4, 26):
         dot(p, x, floor + 7, 3.4, "surface", "ink", 1.2)
-    fit = int((624 - 8.5) / SLOT)
-    for i, r in enumerate(week[:fit]):
+    colors = ("green", "accent", "info", "violet", "coral")
+    for i, r in enumerate(week[:NAMED]):
         name, x = drawable(r["name"]), 8.5 + i * SLOT
-        tall = max(46, 34 + min(82, 9.5 * math.log2(r["recent"] + 1)))
-        p.rect(x, floor - tall, 27, tall, ("green", "accent", "info", "violet", "coral")[i % 5], 3, 1.5)
+        tall = max(46, 34 + min(82, 11 * math.log2(r["week"] + 1)))
+        p.rect(x, floor - tall, 27, tall, colors[i % 5], 3, 1.5)
         p.rect(x, floor - tall, 27, 7, "#ffffff", 3, 1.2)
         size = min(12.5, 12 * (tall - 16) / width(name, BOLD, 12))
         p.parts.append(f'<g transform="translate({x + 17.8:.1f} {floor - 6}) rotate(-90)">')
         p.text(0, 0, name, BOLD, size, INK)
         p.parts.append("</g>")
+        centered(p, x + 13.5, floor - tall - 5, f"{r['week']:,}", BOLD, 11, "ink")
+    # The quiet projects are still there, as a pile of small boxes without a name.
+    small = week[NAMED:]
+    base = next((b for b in range(1, PILE) if 3 * b - 3 >= len(small) or b >= len(small)), PILE)
+    left, spot = len(small), 0
+    for layer in range(3):
+        for i in range(min(left, base - layer)):
+            p.rect(8.5 + NAMED * SLOT + (i + layer / 2) * 15.5, floor - 14 * (layer + 1), 14, 14, colors[(spot + NAMED) % 5], 2, 1.3)
+            spot += 1
+        left = len(small) - spot
     if not week:
         p.text(12, floor - 14, "Nothing on the belt this week. Suspicious.", SANS, 14, "muted")
     path(p, f"M640 {floor}V{floor - 34}h40V{floor}", "stone", "ink")
@@ -144,9 +156,9 @@ def checkout(p, week, mood):
     p.text(636, floor - 120, SCREEN.get(mood, "beep"), MONO, 13, "#6ee7a0")
     p.text(636, floor - 102, f"x{len(week)}", BOLD, 16, "#6ee7a0")
     cat(p, 776, floor, mood)
-    note = "This week on the belt. A taller box had more commits in 90 days."
-    if len(week) > fit:
-        note = f"This week on the belt, and {len(week) - fit} more in the cart."
+    note = "The last 7 days. The number is my commits this week."
+    if left:
+        note = f"The last 7 days, and {left} more projects in the cart."
     p.text(4, floor + 35, note, SANS, 12.5, "muted")
     return floor + 44
 

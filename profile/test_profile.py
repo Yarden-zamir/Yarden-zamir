@@ -108,6 +108,16 @@ class Profile(unittest.TestCase):
         self.assertNotIn("down", self.check(was, {host: ""})[host])  # Made private, so a login answers.
         self.assertIn("down", self.check(was, {host: None}, shown=[host])[host])  # Still on the map, but broken.
 
+    def test_every_project_of_the_week_has_a_box(self):
+        for n in (0, 1, 13, 14, 18, 30, 49):
+            week = [{"name": f"thing-{i}", "week": n - i} for i in range(n)]
+            p = draw.Picture(shop.WIDE, 0, draw.LIGHT, "")
+            empty = draw.Picture(shop.WIDE, 0, draw.LIGHT, "")
+            shop.checkout(p, week, "working")
+            shop.checkout(empty, [], "working")
+            boxes = sum(part.startswith("<rect") for part in p.parts) - sum(part.startswith("<rect") for part in empty.parts)
+            self.assertEqual(boxes, n + min(n, shop.NAMED), n)  # A big box has a lid, which is a second shape.
+
     def test_the_newest_commit_comes_first(self):
         sites = {f"{n}.yarden-zamir.com": {"title": n, "live": True, "since": "2026-12-26", "changed": day}
                  for n, day in (("aaa", ""), ("bbb", "2026-12-01"), ("ccc", "2026-12-25"))}

@@ -15,7 +15,7 @@
   }
  },
  "curseforge": {
-  "at": "2026-12-26T09:36:44Z",
+  "at": "2026-12-26T09:48:34Z",
   "data": {
    "ae2-personal-me-system": 395,
    "columnquickswap": 146,
@@ -25,9 +25,9 @@
   }
  },
  "github": {
-  "at": "2026-12-26T09:36:44Z",
+  "at": "2026-12-26T09:48:34Z",
   "data": {
-   "contributions": 16532,
+   "contributions": 16536,
    "days": [
     [
      "2026-12-13",
@@ -83,7 +83,7 @@
     ],
     [
      "2026-12-26",
-     55
+     59
     ]
    ],
    "joined": "2014-07-16",
@@ -104,7 +104,8 @@
      "releases": {
       "totalCount": 52
      },
-     "stargazerCount": 20
+     "stargazerCount": 20,
+     "week": 0
     },
     {
      "commits": 30,
@@ -121,7 +122,8 @@
      "releases": {
       "totalCount": 0
      },
-     "stargazerCount": 3
+     "stargazerCount": 3,
+     "week": 0
     },
     {
      "commits": 1,
@@ -138,7 +140,8 @@
      "releases": {
       "totalCount": 0
      },
-     "stargazerCount": 1
+     "stargazerCount": 1,
+     "week": 0
     },
     {
      "commits": 2,
@@ -155,7 +158,8 @@
      "releases": {
       "totalCount": 0
      },
-     "stargazerCount": 2
+     "stargazerCount": 2,
+     "week": 0
     },
     {
      "commits": 1,
@@ -172,7 +176,8 @@
      "releases": {
       "totalCount": 0
      },
-     "stargazerCount": 1
+     "stargazerCount": 1,
+     "week": 0
     },
     {
      "commits": 1,
@@ -189,7 +194,8 @@
      "releases": {
       "totalCount": 0
      },
-     "stargazerCount": 1
+     "stargazerCount": 1,
+     "week": 0
     },
     {
      "commits": 0,
@@ -206,7 +212,8 @@
      "releases": {
       "totalCount": 0
      },
-     "stargazerCount": 0
+     "stargazerCount": 0,
+     "week": 0
     },
     {
      "commits": 0,
@@ -223,7 +230,8 @@
      "releases": {
       "totalCount": 0
      },
-     "stargazerCount": 0
+     "stargazerCount": 0,
+     "week": 0
     },
     {
      "commits": 3,
@@ -240,7 +248,8 @@
      "releases": {
       "totalCount": 0
      },
-     "stargazerCount": 2
+     "stargazerCount": 2,
+     "week": 0
     },
     {
      "commits": 0,
@@ -257,7 +266,8 @@
      "releases": {
       "totalCount": 0
      },
-     "stargazerCount": 0
+     "stargazerCount": 0,
+     "week": 0
     },
     {
      "commits": 4,
@@ -274,7 +284,8 @@
      "releases": {
       "totalCount": 0
      },
-     "stargazerCount": 1
+     "stargazerCount": 1,
+     "week": 0
     },
     {
      "commits": 44,
@@ -291,7 +302,8 @@
      "releases": {
       "totalCount": 0
      },
-     "stargazerCount": 1
+     "stargazerCount": 1,
+     "week": 3
     },
     {
      "commits": 2,
@@ -308,7 +320,8 @@
      "releases": {
       "totalCount": 0
      },
-     "stargazerCount": 1
+     "stargazerCount": 1,
+     "week": 0
     },
     {
      "commits": 10,
@@ -325,7 +338,8 @@
      "releases": {
       "totalCount": 0
      },
-     "stargazerCount": 1
+     "stargazerCount": 1,
+     "week": 0
     },
     {
      "commits": 106,
@@ -342,7 +356,8 @@
      "releases": {
       "totalCount": 0
      },
-     "stargazerCount": 1
+     "stargazerCount": 1,
+     "week": 0
     },
     {
      "commits": 6,
@@ -359,7 +374,8 @@
      "releases": {
       "totalCount": 2
      },
-     "stargazerCount": 1
+     "stargazerCount": 1,
+     "week": 0
     },
     {
      "commits": 1,
@@ -376,7 +392,8 @@
      "releases": {
       "totalCount": 0
      },
-     "stargazerCount": 0
+     "stargazerCount": 0,
+     "week": 0
     },
     {
      "commits": 2,
@@ -393,7 +410,8 @@
      "releases": {
       "totalCount": 0
      },
-     "stargazerCount": 0
+     "stargazerCount": 0,
+     "week": 0
     },
     {
      "commits": 18,
@@ -410,7 +428,8 @@
      "releases": {
       "totalCount": 0
      },
-     "stargazerCount": 2
+     "stargazerCount": 2,
+     "week": 0
     },
     {
      "commits": 0,
@@ -427,7 +446,8 @@
      "releases": {
       "totalCount": 0
      },
-     "stargazerCount": 0
+     "stargazerCount": 0,
+     "week": 0
     },
     {
      "commits": 524,
@@ -444,7 +464,8 @@
      "releases": {
       "totalCount": 0
      },
-     "stargazerCount": 1
+     "stargazerCount": 1,
+     "week": 27
     },
     {
      "commits": 5,
@@ -461,7 +482,8 @@
      "releases": {
       "totalCount": 0
      },
-     "stargazerCount": 0
+     "stargazerCount": 0,
+     "week": 0
     },
     {
      "commits": 54,
@@ -478,7 +500,8 @@
      "releases": {
       "totalCount": 0
      },
-     "stargazerCount": 1
+     "stargazerCount": 1,
+     "week": 0
     },
     {
      "commits": 385,
@@ -495,7 +518,8 @@
      "releases": {
       "totalCount": 0
      },
-     "stargazerCount": 5
+     "stargazerCount": 5,
+     "week": 0
     },
     {
      "commits": 183,
@@ -512,7 +536,8 @@
      "releases": {
       "totalCount": 0
      },
-     "stargazerCount": 15
+     "stargazerCount": 15,
+     "week": 0
     },
     {
      "commits": 0,
@@ -529,7 +554,8 @@
      "releases": {
       "totalCount": 0
      },
-     "stargazerCount": 0
+     "stargazerCount": 0,
+     "week": 0
     },
     {
      "commits": 0,
@@ -546,7 +572,8 @@
      "releases": {
       "totalCount": 0
      },
-     "stargazerCount": 0
+     "stargazerCount": 0,
+     "week": 0
     },
     {
      "commits": 0,
@@ -563,7 +590,8 @@
      "releases": {
       "totalCount": 0
      },
-     "stargazerCount": 0
+     "stargazerCount": 0,
+     "week": 0
     },
     {
      "commits": 0,
@@ -580,7 +608,8 @@
      "releases": {
       "totalCount": 0
      },
-     "stargazerCount": 0
+     "stargazerCount": 0,
+     "week": 0
     },
     {
      "commits": 0,
@@ -597,7 +626,8 @@
      "releases": {
       "totalCount": 0
      },
-     "stargazerCount": 0
+     "stargazerCount": 0,
+     "week": 0
     },
     {
      "commits": 0,
@@ -614,7 +644,8 @@
      "releases": {
       "totalCount": 0
      },
-     "stargazerCount": 0
+     "stargazerCount": 0,
+     "week": 0
     },
     {
      "commits": 0,
@@ -631,7 +662,8 @@
      "releases": {
       "totalCount": 0
      },
-     "stargazerCount": 0
+     "stargazerCount": 0,
+     "week": 0
     },
     {
      "commits": 0,
@@ -648,7 +680,8 @@
      "releases": {
       "totalCount": 0
      },
-     "stargazerCount": 0
+     "stargazerCount": 0,
+     "week": 0
     },
     {
      "commits": 2,
@@ -665,7 +698,8 @@
      "releases": {
       "totalCount": 0
      },
-     "stargazerCount": 1
+     "stargazerCount": 1,
+     "week": 0
     },
     {
      "commits": 132,
@@ -682,7 +716,8 @@
      "releases": {
       "totalCount": 81
      },
-     "stargazerCount": 3
+     "stargazerCount": 3,
+     "week": 0
     },
     {
      "commits": 0,
@@ -699,7 +734,8 @@
      "releases": {
       "totalCount": 0
      },
-     "stargazerCount": 0
+     "stargazerCount": 0,
+     "week": 0
     },
     {
      "commits": 279,
@@ -716,7 +752,8 @@
      "releases": {
       "totalCount": 0
      },
-     "stargazerCount": 1
+     "stargazerCount": 1,
+     "week": 33
     },
     {
      "commits": 0,
@@ -733,7 +770,8 @@
      "releases": {
       "totalCount": 0
      },
-     "stargazerCount": 0
+     "stargazerCount": 0,
+     "week": 0
     },
     {
      "commits": 6,
@@ -750,7 +788,8 @@
      "releases": {
       "totalCount": 0
      },
-     "stargazerCount": 0
+     "stargazerCount": 0,
+     "week": 0
     },
     {
      "commits": 43,
@@ -767,7 +806,8 @@
      "releases": {
       "totalCount": 32
      },
-     "stargazerCount": 10
+     "stargazerCount": 10,
+     "week": 1
     },
     {
      "commits": 0,
@@ -784,7 +824,8 @@
      "releases": {
       "totalCount": 0
      },
-     "stargazerCount": 0
+     "stargazerCount": 0,
+     "week": 0
     },
     {
      "commits": 16,
@@ -801,7 +842,8 @@
      "releases": {
       "totalCount": 0
      },
-     "stargazerCount": 1
+     "stargazerCount": 1,
+     "week": 0
     },
     {
      "commits": 13,
@@ -818,7 +860,8 @@
      "releases": {
       "totalCount": 0
      },
-     "stargazerCount": 1
+     "stargazerCount": 1,
+     "week": 0
     },
     {
      "commits": 53,
@@ -835,7 +878,8 @@
      "releases": {
       "totalCount": 34
      },
-     "stargazerCount": 2
+     "stargazerCount": 2,
+     "week": 0
     },
     {
      "commits": 25,
@@ -852,7 +896,8 @@
      "releases": {
       "totalCount": 3
      },
-     "stargazerCount": 4
+     "stargazerCount": 4,
+     "week": 0
     },
     {
      "commits": 21,
@@ -869,7 +914,8 @@
      "releases": {
       "totalCount": 1
      },
-     "stargazerCount": 3
+     "stargazerCount": 3,
+     "week": 0
     },
     {
      "commits": 0,
@@ -886,7 +932,8 @@
      "releases": {
       "totalCount": 0
      },
-     "stargazerCount": 0
+     "stargazerCount": 0,
+     "week": 0
     },
     {
      "commits": 5,
@@ -903,7 +950,8 @@
      "releases": {
       "totalCount": 0
      },
-     "stargazerCount": 1
+     "stargazerCount": 1,
+     "week": 0
     },
     {
      "commits": 0,
@@ -920,7 +968,8 @@
      "releases": {
       "totalCount": 1
      },
-     "stargazerCount": 0
+     "stargazerCount": 0,
+     "week": 0
     },
     {
      "commits": 0,
@@ -937,7 +986,8 @@
      "releases": {
       "totalCount": 1
      },
-     "stargazerCount": 0
+     "stargazerCount": 0,
+     "week": 0
     },
     {
      "commits": 106,
@@ -954,7 +1004,8 @@
      "releases": {
       "totalCount": 0
      },
-     "stargazerCount": 1
+     "stargazerCount": 1,
+     "week": 0
     },
     {
      "commits": 0,
@@ -971,7 +1022,8 @@
      "releases": {
       "totalCount": 0
      },
-     "stargazerCount": 0
+     "stargazerCount": 0,
+     "week": 0
     },
     {
      "commits": 0,
@@ -988,7 +1040,8 @@
      "releases": {
       "totalCount": 0
      },
-     "stargazerCount": 0
+     "stargazerCount": 0,
+     "week": 0
     },
     {
      "commits": 0,
@@ -1005,7 +1058,8 @@
      "releases": {
       "totalCount": 0
      },
-     "stargazerCount": 0
+     "stargazerCount": 0,
+     "week": 0
     },
     {
      "commits": 0,
@@ -1022,7 +1076,8 @@
      "releases": {
       "totalCount": 0
      },
-     "stargazerCount": 0
+     "stargazerCount": 0,
+     "week": 0
     },
     {
      "commits": 28,
@@ -1039,7 +1094,8 @@
      "releases": {
       "totalCount": 0
      },
-     "stargazerCount": 1
+     "stargazerCount": 1,
+     "week": 0
     },
     {
      "commits": 25,
@@ -1056,7 +1112,8 @@
      "releases": {
       "totalCount": 1
      },
-     "stargazerCount": 1
+     "stargazerCount": 1,
+     "week": 0
     },
     {
      "commits": 18,
@@ -1073,7 +1130,8 @@
      "releases": {
       "totalCount": 0
      },
-     "stargazerCount": 0
+     "stargazerCount": 0,
+     "week": 0
     },
     {
      "commits": 22,
@@ -1090,7 +1148,8 @@
      "releases": {
       "totalCount": 0
      },
-     "stargazerCount": 1
+     "stargazerCount": 1,
+     "week": 0
     },
     {
      "commits": 10,
@@ -1107,7 +1166,8 @@
      "releases": {
       "totalCount": 0
      },
-     "stargazerCount": 1
+     "stargazerCount": 1,
+     "week": 0
     },
     {
      "commits": 0,
@@ -1124,7 +1184,8 @@
      "releases": {
       "totalCount": 0
      },
-     "stargazerCount": 0
+     "stargazerCount": 0,
+     "week": 0
     },
     {
      "commits": 0,
@@ -1141,7 +1202,8 @@
      "releases": {
       "totalCount": 0
      },
-     "stargazerCount": 0
+     "stargazerCount": 0,
+     "week": 0
     },
     {
      "commits": 0,
@@ -1158,7 +1220,8 @@
      "releases": {
       "totalCount": 0
      },
-     "stargazerCount": 0
+     "stargazerCount": 0,
+     "week": 0
     },
     {
      "commits": 1,
@@ -1175,7 +1238,8 @@
      "releases": {
       "totalCount": 0
      },
-     "stargazerCount": 0
+     "stargazerCount": 0,
+     "week": 0
     },
     {
      "commits": 1,
@@ -1192,7 +1256,8 @@
      "releases": {
       "totalCount": 0
      },
-     "stargazerCount": 1
+     "stargazerCount": 1,
+     "week": 0
     },
     {
      "commits": 186,
@@ -1209,7 +1274,8 @@
      "releases": {
       "totalCount": 0
      },
-     "stargazerCount": 1
+     "stargazerCount": 1,
+     "week": 0
     },
     {
      "commits": 373,
@@ -1226,7 +1292,8 @@
      "releases": {
       "totalCount": 0
      },
-     "stargazerCount": 1
+     "stargazerCount": 1,
+     "week": 5
     },
     {
      "commits": 2,
@@ -1243,7 +1310,8 @@
      "releases": {
       "totalCount": 0
      },
-     "stargazerCount": 0
+     "stargazerCount": 0,
+     "week": 0
     },
     {
      "commits": 3,
@@ -1260,7 +1328,8 @@
      "releases": {
       "totalCount": 0
      },
-     "stargazerCount": 1
+     "stargazerCount": 1,
+     "week": 0
     },
     {
      "commits": 59,
@@ -1277,7 +1346,8 @@
      "releases": {
       "totalCount": 0
      },
-     "stargazerCount": 1
+     "stargazerCount": 1,
+     "week": 0
     },
     {
      "commits": 10,
@@ -1294,7 +1364,8 @@
      "releases": {
       "totalCount": 0
      },
-     "stargazerCount": 1
+     "stargazerCount": 1,
+     "week": 0
     },
     {
      "commits": 2413,
@@ -1311,7 +1382,8 @@
      "releases": {
       "totalCount": 0
      },
-     "stargazerCount": 1
+     "stargazerCount": 1,
+     "week": 0
     },
     {
      "commits": 2498,
@@ -1328,7 +1400,8 @@
      "releases": {
       "totalCount": 0
      },
-     "stargazerCount": 0
+     "stargazerCount": 0,
+     "week": 0
     },
     {
      "commits": 11,
@@ -1345,7 +1418,8 @@
      "releases": {
       "totalCount": 2
      },
-     "stargazerCount": 1
+     "stargazerCount": 1,
+     "week": 0
     },
     {
      "commits": 28,
@@ -1362,24 +1436,26 @@
      "releases": {
       "totalCount": 0
      },
-     "stargazerCount": 1
+     "stargazerCount": 1,
+     "week": 0
     },
     {
-     "commits": 1976,
+     "commits": 1977,
      "createdAt": "2026-05-28T14:49:23Z",
      "databaseId": 1252467602,
      "description": "Deploy GitHub repos to your own VPS with GitHub Actions, with pull request previews",
      "homepageUrl": "https://kitshn.yarden-zamir.com",
      "isArchived": false,
      "isFork": false,
-     "last": "2026-12-26T09:28:56Z",
+     "last": "2026-12-26T09:43:51Z",
      "name": "kitshn",
      "nameWithOwner": "Yarden-zamir/kitshn",
-     "recent": 1931,
+     "recent": 1932,
      "releases": {
-      "totalCount": 636
+      "totalCount": 637
      },
-     "stargazerCount": 2
+     "stargazerCount": 2,
+     "week": 293
     },
     {
      "commits": 15,
@@ -1396,7 +1472,8 @@
      "releases": {
       "totalCount": 0
      },
-     "stargazerCount": 1
+     "stargazerCount": 1,
+     "week": 0
     },
     {
      "commits": 2,
@@ -1413,7 +1490,8 @@
      "releases": {
       "totalCount": 0
      },
-     "stargazerCount": 1
+     "stargazerCount": 1,
+     "week": 0
     },
     {
      "commits": 10,
@@ -1430,7 +1508,8 @@
      "releases": {
       "totalCount": 5
      },
-     "stargazerCount": 1
+     "stargazerCount": 1,
+     "week": 0
     },
     {
      "commits": 66,
@@ -1447,7 +1526,8 @@
      "releases": {
       "totalCount": 17
      },
-     "stargazerCount": 1
+     "stargazerCount": 1,
+     "week": 16
     },
     {
      "commits": 56,
@@ -1464,7 +1544,8 @@
      "releases": {
       "totalCount": 16
      },
-     "stargazerCount": 1
+     "stargazerCount": 1,
+     "week": 0
     },
     {
      "commits": 18,
@@ -1481,7 +1562,8 @@
      "releases": {
       "totalCount": 2
      },
-     "stargazerCount": 1
+     "stargazerCount": 1,
+     "week": 0
     },
     {
      "commits": 5,
@@ -1498,7 +1580,8 @@
      "releases": {
       "totalCount": 2
      },
-     "stargazerCount": 1
+     "stargazerCount": 1,
+     "week": 0
     },
     {
      "commits": 79,
@@ -1515,7 +1598,8 @@
      "releases": {
       "totalCount": 0
      },
-     "stargazerCount": 1
+     "stargazerCount": 1,
+     "week": 0
     },
     {
      "commits": 9,
@@ -1532,7 +1616,8 @@
      "releases": {
       "totalCount": 0
      },
-     "stargazerCount": 1
+     "stargazerCount": 1,
+     "week": 0
     },
     {
      "commits": 78,
@@ -1549,7 +1634,8 @@
      "releases": {
       "totalCount": 0
      },
-     "stargazerCount": 1
+     "stargazerCount": 1,
+     "week": 0
     },
     {
      "commits": 4,
@@ -1566,7 +1652,8 @@
      "releases": {
       "totalCount": 0
      },
-     "stargazerCount": 0
+     "stargazerCount": 0,
+     "week": 0
     },
     {
      "commits": 0,
@@ -1583,7 +1670,8 @@
      "releases": {
       "totalCount": 0
      },
-     "stargazerCount": 0
+     "stargazerCount": 0,
+     "week": 0
     },
     {
      "commits": 86,
@@ -1600,7 +1688,8 @@
      "releases": {
       "totalCount": 1
      },
-     "stargazerCount": 1
+     "stargazerCount": 1,
+     "week": 0
     },
     {
      "commits": 7,
@@ -1617,7 +1706,8 @@
      "releases": {
       "totalCount": 0
      },
-     "stargazerCount": 1
+     "stargazerCount": 1,
+     "week": 0
     },
     {
      "commits": 59,
@@ -1634,7 +1724,8 @@
      "releases": {
       "totalCount": 0
      },
-     "stargazerCount": 1
+     "stargazerCount": 1,
+     "week": 0
     },
     {
      "commits": 60,
@@ -1651,7 +1742,8 @@
      "releases": {
       "totalCount": 0
      },
-     "stargazerCount": 1
+     "stargazerCount": 1,
+     "week": 0
     },
     {
      "commits": 892,
@@ -1668,7 +1760,8 @@
      "releases": {
       "totalCount": 12
      },
-     "stargazerCount": 2
+     "stargazerCount": 2,
+     "week": 1
     },
     {
      "commits": 10,
@@ -1685,7 +1778,8 @@
      "releases": {
       "totalCount": 0
      },
-     "stargazerCount": 1
+     "stargazerCount": 1,
+     "week": 0
     },
     {
      "commits": 3275,
@@ -1702,7 +1796,8 @@
      "releases": {
       "totalCount": 820
      },
-     "stargazerCount": 1
+     "stargazerCount": 1,
+     "week": 181
     },
     {
      "commits": 51,
@@ -1719,7 +1814,8 @@
      "releases": {
       "totalCount": 0
      },
-     "stargazerCount": 1
+     "stargazerCount": 1,
+     "week": 5
     },
     {
      "commits": 16,
@@ -1736,7 +1832,8 @@
      "releases": {
       "totalCount": 0
      },
-     "stargazerCount": 1
+     "stargazerCount": 1,
+     "week": 0
     },
     {
      "commits": 76,
@@ -1753,7 +1850,8 @@
      "releases": {
       "totalCount": 2
      },
-     "stargazerCount": 0
+     "stargazerCount": 0,
+     "week": 0
     },
     {
      "commits": 13,
@@ -1770,7 +1868,8 @@
      "releases": {
       "totalCount": 0
      },
-     "stargazerCount": 0
+     "stargazerCount": 0,
+     "week": 0
     },
     {
      "commits": 0,
@@ -1787,7 +1886,8 @@
      "releases": {
       "totalCount": 1
      },
-     "stargazerCount": 0
+     "stargazerCount": 0,
+     "week": 0
     },
     {
      "commits": 36,
@@ -1804,7 +1904,8 @@
      "releases": {
       "totalCount": 9
      },
-     "stargazerCount": 1
+     "stargazerCount": 1,
+     "week": 9
     },
     {
      "commits": 0,
@@ -1821,7 +1922,8 @@
      "releases": {
       "totalCount": 0
      },
-     "stargazerCount": 0
+     "stargazerCount": 0,
+     "week": 0
     },
     {
      "commits": 11,
@@ -1838,7 +1940,8 @@
      "releases": {
       "totalCount": 0
      },
-     "stargazerCount": 1
+     "stargazerCount": 1,
+     "week": 0
     },
     {
      "commits": 8,
@@ -1855,7 +1958,8 @@
      "releases": {
       "totalCount": 0
      },
-     "stargazerCount": 1
+     "stargazerCount": 1,
+     "week": 0
     },
     {
      "commits": 40,
@@ -1872,7 +1976,8 @@
      "releases": {
       "totalCount": 7
      },
-     "stargazerCount": 1
+     "stargazerCount": 1,
+     "week": 17
     },
     {
      "commits": 7,
@@ -1889,7 +1994,8 @@
      "releases": {
       "totalCount": 4
      },
-     "stargazerCount": 1
+     "stargazerCount": 1,
+     "week": 0
     },
     {
      "commits": 12,
@@ -1906,7 +2012,8 @@
      "releases": {
       "totalCount": 0
      },
-     "stargazerCount": 1
+     "stargazerCount": 1,
+     "week": 0
     },
     {
      "commits": 44,
@@ -1923,7 +2030,8 @@
      "releases": {
       "totalCount": 11
      },
-     "stargazerCount": 0
+     "stargazerCount": 0,
+     "week": 29
     },
     {
      "commits": 23,
@@ -1940,7 +2048,8 @@
      "releases": {
       "totalCount": 0
      },
-     "stargazerCount": 1
+     "stargazerCount": 1,
+     "week": 10
     },
     {
      "commits": 27,
@@ -1957,7 +2066,8 @@
      "releases": {
       "totalCount": 0
      },
-     "stargazerCount": 1
+     "stargazerCount": 1,
+     "week": 11
     },
     {
      "commits": 16,
@@ -1974,7 +2084,8 @@
      "releases": {
       "totalCount": 0
      },
-     "stargazerCount": 1
+     "stargazerCount": 1,
+     "week": 10
     },
     {
      "commits": 13,
@@ -1991,7 +2102,8 @@
      "releases": {
       "totalCount": 0
      },
-     "stargazerCount": 1
+     "stargazerCount": 1,
+     "week": 10
     },
     {
      "commits": 10,
@@ -2008,7 +2120,8 @@
      "releases": {
       "totalCount": 1
      },
-     "stargazerCount": 1
+     "stargazerCount": 1,
+     "week": 0
     },
     {
      "commits": 5,
@@ -2025,7 +2138,8 @@
      "releases": {
       "totalCount": 0
      },
-     "stargazerCount": 1
+     "stargazerCount": 1,
+     "week": 5
     },
     {
      "commits": 85,
@@ -2042,7 +2156,8 @@
      "releases": {
       "totalCount": 0
      },
-     "stargazerCount": 0
+     "stargazerCount": 0,
+     "week": 85
     },
     {
      "commits": 4,
@@ -2059,7 +2174,8 @@
      "releases": {
       "totalCount": 0
      },
-     "stargazerCount": 0
+     "stargazerCount": 0,
+     "week": 4
     },
     {
      "commits": 2343,
@@ -2076,7 +2192,8 @@
      "releases": {
       "totalCount": 996
      },
-     "stargazerCount": 29
+     "stargazerCount": 29,
+     "week": 0
     },
     {
      "commits": 41,
@@ -2093,7 +2210,8 @@
      "releases": {
       "totalCount": 29
      },
-     "stargazerCount": 1
+     "stargazerCount": 1,
+     "week": 0
     },
     {
      "commits": 0,
@@ -2110,7 +2228,8 @@
      "releases": {
       "totalCount": 0
      },
-     "stargazerCount": 0
+     "stargazerCount": 0,
+     "week": 0
     },
     {
      "commits": 43,
@@ -2127,7 +2246,8 @@
      "releases": {
       "totalCount": 8
      },
-     "stargazerCount": 1
+     "stargazerCount": 1,
+     "week": 0
     },
     {
      "commits": 20,
@@ -2144,7 +2264,8 @@
      "releases": {
       "totalCount": 4
      },
-     "stargazerCount": 1
+     "stargazerCount": 1,
+     "week": 0
     },
     {
      "commits": 42,
@@ -2161,7 +2282,8 @@
      "releases": {
       "totalCount": 8
      },
-     "stargazerCount": 0
+     "stargazerCount": 0,
+     "week": 0
     },
     {
      "commits": 35,
@@ -2178,7 +2300,8 @@
      "releases": {
       "totalCount": 8
      },
-     "stargazerCount": 0
+     "stargazerCount": 0,
+     "week": 0
     },
     {
      "commits": 2662,
@@ -2195,7 +2318,8 @@
      "releases": {
       "totalCount": 89
      },
-     "stargazerCount": 3
+     "stargazerCount": 3,
+     "week": 0
     },
     {
      "commits": 2,
@@ -2212,7 +2336,8 @@
      "releases": {
       "totalCount": 0
      },
-     "stargazerCount": 0
+     "stargazerCount": 0,
+     "week": 0
     },
     {
      "commits": 62,
@@ -2229,7 +2354,8 @@
      "releases": {
       "totalCount": 11
      },
-     "stargazerCount": 0
+     "stargazerCount": 0,
+     "week": 0
     },
     {
      "commits": 19,
@@ -2246,7 +2372,8 @@
      "releases": {
       "totalCount": 0
      },
-     "stargazerCount": 0
+     "stargazerCount": 0,
+     "week": 0
     },
     {
      "commits": 2373,
@@ -2263,7 +2390,8 @@
      "releases": {
       "totalCount": 408
      },
-     "stargazerCount": 1
+     "stargazerCount": 1,
+     "week": 32
     },
     {
      "commits": 291,
@@ -2280,7 +2408,8 @@
      "releases": {
       "totalCount": 0
      },
-     "stargazerCount": 0
+     "stargazerCount": 0,
+     "week": 0
     }
    ],
    "risen": {},
@@ -2496,13 +2625,13 @@
     ],
     [
      "2026-12-20",
-     1395
+     1399
     ]
    ]
   }
  },
  "kitshn": {
-  "at": "2026-12-26T09:36:44Z",
+  "at": "2026-12-26T09:48:34Z",
   "data": {
    "off": [
     "3c22e83daee775d8",
@@ -2594,7 +2723,7 @@
   }
  },
  "modrinth": {
-  "at": "2026-12-26T09:36:44Z",
+  "at": "2026-12-26T09:48:34Z",
   "data": {
    "ae2-personal-me-system": {
     "description": "provides a wearable personal terminal that replaces your inventory key",
@@ -2614,7 +2743,7 @@
    },
    "create-prepare-to-dye": {
     "description": "An opinionated new take on automation based gameplay",
-    "downloads": 57547,
+    "downloads": 57550,
     "own": true,
     "project_type": "modpack",
     "source_url": "https://github.com/game-design-driven/Create-Prepare-to-Dye",
@@ -2622,7 +2751,7 @@
    },
    "create-prepare-to-dye-2": {
     "description": "complex and interesting automation",
-    "downloads": 2061,
+    "downloads": 2065,
     "own": true,
     "project_type": "modpack",
     "source_url": "https://github.com/game-design-driven/Create-Prepare-to-Dye-2",
@@ -2663,7 +2792,7 @@
   }
  },
  "releases": {
-  "at": "2026-12-26T09:36:44Z",
+  "at": "2026-12-26T09:48:34Z",
   "data": {
    "Yarden-zamir/ProjectGear": 1999,
    "Yarden-zamir/bookmarkctl": 7,
@@ -2688,7 +2817,7 @@
   }
  },
  "sites": {
-  "at": "2026-12-26T09:36:44Z",
+  "at": "2026-12-26T09:48:34Z",
   "data": {
    "3tees.yarden-zamir.com": {
     "changed": "",
@@ -2831,14 +2960,14 @@
     "title": "Hot Cargo Features"
    },
    "kitshn-site.yarden-zamir.com": {
-    "changed": "2026-12-26T09:28:56Z",
+    "changed": "2026-12-26T09:43:51Z",
     "kitshn": true,
     "live": false,
     "since": "2026-12-26",
     "title": "kitshn: put your projects online with a drag and drop"
    },
    "kitshn.com": {
-    "changed": "2026-12-26T09:28:56Z",
+    "changed": "2026-12-26T09:43:51Z",
     "kitshn": true,
     "live": true,
     "since": "2026-05-28",
@@ -3043,7 +3172,7 @@
   }
  },
  "tap": {
-  "at": "2026-12-26T09:36:44Z",
+  "at": "2026-12-26T09:48:34Z",
   "data": [
    {
     "desc": "Browse, search, and resume Claude Code and opencode sessions with fzf",
