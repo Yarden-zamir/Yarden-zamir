@@ -172,7 +172,7 @@ def build(data):
     mood = shop.mood(github["days"], github["joined"], bool(risen), day.date())
     scene = f"{shop.MOODS[mood]} It stands at the checkout. On the belt: the {len(week)} projects of this week, " + ", ".join(f"{r['name']} {r['week']}" for r in week)
     # Two halves: beside each other on a desktop, below each other on a phone.
-    checkout = "".join(picture(f"checkout-{i + 1}", shop.WIDE // 2, scene if i == 0 else "", lambda p: shop.checkout(p, week, mood), start=i * shop.WIDE // 2, full=shop.WIDE) for i in (0, 1))
+    checkout = "".join(picture(f"checkout-{i + 1}", shop.WIDE // 2, scene if i == 0 else "", lambda p: shop.checkout(p, week, mood, data.get("icons", {}).get("data", {})), start=i * shop.WIDE // 2, full=shop.WIDE) for i in (0, 1))
     everything = sorted((r for r in own if not r["name"].startswith(".")), key=lambda r: r["commits"], reverse=True)
     long = picture("everything", 440, f"All {len(everything)} public projects by commits: " + ", ".join(f"{r['name']} {r['commits']}" for r in everything), lambda p: shop.everything(p, everything))
     page = ["<!-- profile/render.py writes this file twice a day. Edit profile/intro.md or the script, not this file. -->",
