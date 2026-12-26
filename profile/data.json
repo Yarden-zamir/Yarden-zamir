@@ -15,7 +15,7 @@
   }
  },
  "curseforge": {
-  "at": "2026-12-26T09:46:38Z",
+  "at": "2026-12-26T09:48:34Z",
   "data": {
    "ae2-personal-me-system": 395,
    "columnquickswap": 146,
@@ -25,9 +25,9 @@
   }
  },
  "github": {
-  "at": "2026-12-26T09:46:38Z",
+  "at": "2026-12-26T09:48:34Z",
   "data": {
-   "contributions": 16533,
+   "contributions": 16536,
    "days": [
     [
      "2026-12-13",
@@ -43,11 +43,11 @@
     ],
     [
      "2026-12-16",
-     248
+     249
     ],
     [
      "2026-12-17",
-     104
+     103
     ],
     [
      "2026-12-18",
@@ -63,11 +63,11 @@
     ],
     [
      "2026-12-21",
-     101
+     102
     ],
     [
      "2026-12-22",
-     350
+     349
     ],
     [
      "2026-12-23",
@@ -83,7 +83,7 @@
     ],
     [
      "2026-12-26",
-     56
+     59
     ]
    ],
    "joined": "2014-07-16",
@@ -1452,7 +1452,7 @@
      "nameWithOwner": "Yarden-zamir/kitshn",
      "recent": 1932,
      "releases": {
-      "totalCount": 636
+      "totalCount": 637
      },
      "stargazerCount": 2,
      "week": 293
@@ -2388,7 +2388,7 @@
      "nameWithOwner": "game-design-driven/cosmoteer-hot-cargo",
      "recent": 2373,
      "releases": {
-      "totalCount": 409
+      "totalCount": 408
      },
      "stargazerCount": 1,
      "week": 32
@@ -2625,13 +2625,13 @@
     ],
     [
      "2026-12-20",
-     1396
+     1399
     ]
    ]
   }
  },
  "kitshn": {
-  "at": "2026-12-26T09:46:38Z",
+  "at": "2026-12-26T09:48:34Z",
   "data": {
    "off": [
     "3c22e83daee775d8",
@@ -2723,7 +2723,7 @@
   }
  },
  "modrinth": {
-  "at": "2026-12-26T09:46:38Z",
+  "at": "2026-12-26T09:48:34Z",
   "data": {
    "ae2-personal-me-system": {
     "description": "provides a wearable personal terminal that replaces your inventory key",
@@ -2792,14 +2792,14 @@
   }
  },
  "releases": {
-  "at": "2026-12-26T09:46:38Z",
+  "at": "2026-12-26T09:48:34Z",
   "data": {
    "Yarden-zamir/ProjectGear": 1999,
    "Yarden-zamir/bookmarkctl": 7,
    "Yarden-zamir/claude-proxy": 42,
    "Yarden-zamir/gr52": 64,
    "Yarden-zamir/issuegator": 1,
-   "Yarden-zamir/kitshn": 13250,
+   "Yarden-zamir/kitshn": 13232,
    "Yarden-zamir/navgator": 38,
    "Yarden-zamir/nz-south-island": 53,
    "Yarden-zamir/palindromeClient": 31,
@@ -2817,7 +2817,7 @@
   }
  },
  "sites": {
-  "at": "2026-12-26T09:46:38Z",
+  "at": "2026-12-26T09:48:34Z",
   "data": {
    "3tees.yarden-zamir.com": {
     "changed": "",
@@ -3172,7 +3172,7 @@
   }
  },
  "tap": {
-  "at": "2026-12-26T09:46:38Z",
+  "at": "2026-12-26T09:48:34Z",
   "data": [
    {
     "desc": "Browse, search, and resume Claude Code and opencode sessions with fzf",
