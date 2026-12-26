@@ -1,0 +1,12 @@
+name: Probe
+on: { push: { paths: [.github/workflows/probe.yml] } }
+permissions: {}
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      # Prints counts and the token's scopes and end date only: this log is public.
+      - env: { T: "${{ secrets.METRICS_TOKEN }}" }
+        run: |
+          curl -s -D h -o b -H "Authorization: bearer $T" https://api.github.com/graphql -d '{"query":"{viewer{login pullRequests{totalCount} issues{totalCount} repositoriesContributedTo(first:1,contributionTypes:[COMMIT,ISSUE,PULL_REQUEST,REPOSITORY]){totalCount}}}"}'
+          head -1 h; grep -iE '^(x-oauth-scopes|github-authentication-token-expiration)' h || true; jq -c '{message, viewer: .data.viewer}' b
