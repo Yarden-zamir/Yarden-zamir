@@ -15,19 +15,19 @@
   }
  },
  "curseforge": {
-  "at": "2026-12-26T09:50:21Z",
+  "at": "2026-12-26T12:23:21Z",
   "data": {
    "ae2-personal-me-system": 395,
    "columnquickswap": 146,
-   "create-prepare-to-dye": 56893,
+   "create-prepare-to-dye": 56894,
    "sim-chat": 233,
    "tooltipsreforgeddyed": 405
   }
  },
  "github": {
-  "at": "2026-12-26T09:50:21Z",
+  "at": "2026-12-26T12:23:21Z",
   "data": {
-   "contributions": 16538,
+   "contributions": 16617,
    "days": [
     [
      "2026-12-13",
@@ -83,7 +83,7 @@
     ],
     [
      "2026-12-26",
-     61
+     140
     ]
    ],
    "joined": "2014-07-16",
@@ -450,22 +450,22 @@
      "week": 0
     },
     {
-     "commits": 524,
+     "commits": 529,
      "createdAt": "2022-10-25T14:24:45Z",
      "databaseId": 557348716,
      "description": "Zsh, Ghostty and herdr configuration for macOS and a Linux VPS",
      "homepageUrl": "",
      "isArchived": false,
      "isFork": false,
-     "last": "2026-12-26T08:44:23Z",
+     "last": "2026-12-26T11:17:21Z",
      "name": "dotfiles",
      "nameWithOwner": "Yarden-zamir/dotfiles",
-     "recent": 183,
+     "recent": 188,
      "releases": {
       "totalCount": 0
      },
      "stargazerCount": 1,
-     "week": 27
+     "week": 32
     },
     {
      "commits": 5,
@@ -1440,22 +1440,22 @@
      "week": 0
     },
     {
-     "commits": 1978,
+     "commits": 1994,
      "createdAt": "2026-05-28T14:49:23Z",
      "databaseId": 1252467602,
      "description": "Deploy GitHub repos to your own VPS with GitHub Actions, with pull request previews",
      "homepageUrl": "https://kitshn.yarden-zamir.com",
      "isArchived": false,
      "isFork": false,
-     "last": "2026-12-26T09:50:10Z",
+     "last": "2026-12-26T12:09:14Z",
      "name": "kitshn",
      "nameWithOwner": "Yarden-zamir/kitshn",
-     "recent": 1933,
+     "recent": 1949,
      "releases": {
-      "totalCount": 637
+      "totalCount": 644
      },
      "stargazerCount": 2,
-     "week": 294
+     "week": 310
     },
     {
      "commits": 15,
@@ -1782,22 +1782,22 @@
      "week": 0
     },
     {
-     "commits": 3275,
+     "commits": 3293,
      "createdAt": "2026-10-10T14:12:43Z",
      "databaseId": 1413269743,
      "description": null,
      "homepageUrl": "https://t3.codes",
      "isArchived": false,
      "isFork": true,
-     "last": "2026-12-26T09:11:43Z",
+     "last": "2026-12-26T10:53:59Z",
      "name": "t3code",
      "nameWithOwner": "Yarden-zamir/t3code",
-     "recent": 3275,
+     "recent": 3293,
      "releases": {
-      "totalCount": 820
+      "totalCount": 823
      },
      "stargazerCount": 1,
-     "week": 181
+     "week": 199
     },
     {
      "commits": 51,
@@ -1895,7 +1895,7 @@
      "databaseId": 1440652944,
      "description": "Personal Claude proxy setup and Kitshn integration",
      "homepageUrl": null,
-     "isArchived": false,
+     "isArchived": true,
      "isFork": false,
      "last": "2026-12-24T13:59:57Z",
      "name": "claude-proxy",
@@ -2016,22 +2016,22 @@
      "week": 0
     },
     {
-     "commits": 44,
+     "commits": 47,
      "createdAt": "2026-12-16T23:08:31Z",
      "databaseId": 1499907627,
      "description": "A native macOS launcher built for productivity. Fast, lightweight, and open source.",
      "homepageUrl": "https://tinycast.dev",
      "isArchived": false,
      "isFork": true,
-     "last": "2026-12-25T22:14:46Z",
+     "last": "2026-12-26T10:38:59Z",
      "name": "biggercast",
      "nameWithOwner": "Yarden-zamir/biggercast",
-     "recent": 44,
+     "recent": 47,
      "releases": {
       "totalCount": 11
      },
      "stargazerCount": 0,
-     "week": 29
+     "week": 32
     },
     {
      "commits": 23,
@@ -2625,13 +2625,13 @@
     ],
     [
      "2026-12-20",
-     1401
+     1480
     ]
    ]
   }
  },
  "kitshn": {
-  "at": "2026-12-26T09:50:21Z",
+  "at": "2026-12-26T12:23:21Z",
   "data": {
    "off": [
     "3c22e83daee775d8",
@@ -2723,7 +2723,7 @@
   }
  },
  "modrinth": {
-  "at": "2026-12-26T09:50:21Z",
+  "at": "2026-12-26T12:23:21Z",
   "data": {
    "ae2-personal-me-system": {
     "description": "provides a wearable personal terminal that replaces your inventory key",
@@ -2743,7 +2743,7 @@
    },
    "create-prepare-to-dye": {
     "description": "An opinionated new take on automation based gameplay",
-    "downloads": 57554,
+    "downloads": 57609,
     "own": true,
     "project_type": "modpack",
     "source_url": "https://github.com/game-design-driven/Create-Prepare-to-Dye",
@@ -2751,7 +2751,7 @@
    },
    "create-prepare-to-dye-2": {
     "description": "complex and interesting automation",
-    "downloads": 2065,
+    "downloads": 2071,
     "own": true,
     "project_type": "modpack",
     "source_url": "https://github.com/game-design-driven/Create-Prepare-to-Dye-2",
@@ -2792,14 +2792,14 @@
   }
  },
  "releases": {
-  "at": "2026-12-26T09:50:21Z",
+  "at": "2026-12-26T12:23:21Z",
   "data": {
    "Yarden-zamir/ProjectGear": 1999,
    "Yarden-zamir/bookmarkctl": 7,
    "Yarden-zamir/claude-proxy": 42,
    "Yarden-zamir/gr52": 64,
    "Yarden-zamir/issuegator": 1,
-   "Yarden-zamir/kitshn": 13232,
+   "Yarden-zamir/kitshn": 13397,
    "Yarden-zamir/navgator": 38,
    "Yarden-zamir/nz-south-island": 53,
    "Yarden-zamir/palindromeClient": 31,
@@ -2817,7 +2817,7 @@
   }
  },
  "sites": {
-  "at": "2026-12-26T09:50:21Z",
+  "at": "2026-12-26T12:23:21Z",
   "data": {
    "3tees.yarden-zamir.com": {
     "changed": "",
@@ -2827,7 +2827,7 @@
     "title": "voice-quad-checkers-arena"
    },
    "apk.yarden-zamir.com": {
-    "changed": "2026-12-26T09:11:43Z",
+    "changed": "2026-12-26T10:53:59Z",
     "kitshn": true,
     "live": true,
     "since": "2026-12-26",
@@ -2960,14 +2960,14 @@
     "title": "Hot Cargo Features"
    },
    "kitshn-site.yarden-zamir.com": {
-    "changed": "2026-12-26T09:50:10Z",
+    "changed": "2026-12-26T12:09:14Z",
     "kitshn": true,
     "live": false,
     "since": "2026-12-26",
     "title": "kitshn: put your projects online with a drag and drop"
    },
    "kitshn.com": {
-    "changed": "2026-12-26T09:50:10Z",
+    "changed": "2026-12-26T12:09:14Z",
     "kitshn": true,
     "live": true,
     "since": "2026-05-28",
@@ -3172,7 +3172,7 @@
   }
  },
  "tap": {
-  "at": "2026-12-26T09:50:21Z",
+  "at": "2026-12-26T12:23:21Z",
   "data": [
    {
     "desc": "Browse, search, and resume Claude Code and opencode sessions with fzf",
