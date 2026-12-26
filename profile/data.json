@@ -15,7 +15,7 @@
   }
  },
  "curseforge": {
-  "at": "2026-12-26T08:24:11Z",
+  "at": "2026-12-26T09:02:53Z",
   "data": {
    "ae2-personal-me-system": 395,
    "columnquickswap": 146,
@@ -25,9 +25,9 @@
   }
  },
  "github": {
-  "at": "2026-12-26T08:24:11Z",
+  "at": "2026-12-26T09:02:53Z",
   "data": {
-   "contributions": 16492,
+   "contributions": 16517,
    "name": "Yarden zamir",
    "repos": [
     {
@@ -351,13 +351,13 @@
      "stargazerCount": 0
     },
     {
-     "commits": 523,
+     "commits": 524,
      "createdAt": "2022-10-25T14:24:45Z",
      "description": "Zsh, Ghostty and herdr configuration for macOS and a Linux VPS",
      "homepageUrl": "",
      "isArchived": false,
      "isFork": false,
-     "last": "2026-12-25T15:38:31Z",
+     "last": "2026-12-26T08:44:23Z",
      "name": "dotfiles",
      "nameWithOwner": "Yarden-zamir/dotfiles",
      "recent": 183,
@@ -607,16 +607,16 @@
      "stargazerCount": 0
     },
     {
-     "commits": 277,
+     "commits": 279,
      "createdAt": "2023-02-25T13:33:07Z",
      "description": "🥑",
      "homepageUrl": "https://brew.yarden-zamir.com",
      "isArchived": false,
      "isFork": false,
-     "last": "2026-12-25T17:01:17Z",
+     "last": "2026-12-26T08:27:32Z",
      "name": "homebrew-tap",
      "nameWithOwner": "Yarden-zamir/homebrew-tap",
-     "recent": 86,
+     "recent": 88,
      "releases": {
       "totalCount": 0
      },
@@ -1231,16 +1231,16 @@
      "stargazerCount": 1
     },
     {
-     "commits": 1973,
+     "commits": 1974,
      "createdAt": "2026-05-28T14:49:23Z",
      "description": "Deploy GitHub repos to your own VPS with GitHub Actions, with pull request previews",
      "homepageUrl": "https://kitshn.yarden-zamir.com",
      "isArchived": false,
      "isFork": false,
-     "last": "2026-12-26T08:23:27Z",
+     "last": "2026-12-26T08:51:33Z",
      "name": "kitshn",
      "nameWithOwner": "Yarden-zamir/kitshn",
-     "recent": 1928,
+     "recent": 1929,
      "releases": {
       "totalCount": 636
      },
@@ -1535,32 +1535,32 @@
      "stargazerCount": 1
     },
     {
-     "commits": 3256,
+     "commits": 3272,
      "createdAt": "2026-10-10T14:12:43Z",
      "description": null,
      "homepageUrl": "https://t3.codes",
      "isArchived": false,
      "isFork": true,
-     "last": "2026-12-26T07:54:12Z",
+     "last": "2026-12-26T08:56:57Z",
      "name": "t3code",
      "nameWithOwner": "Yarden-zamir/t3code",
-     "recent": 3256,
+     "recent": 3272,
      "releases": {
       "totalCount": 818
      },
      "stargazerCount": 1
     },
     {
-     "commits": 50,
+     "commits": 51,
      "createdAt": "2026-10-15T09:58:49Z",
      "description": "The changelorg Gazette: a weekly newspaper built by an agent from changelorg feeds. Renderer, agent skill and site for news.yarden-zamir.com.",
      "homepageUrl": "https://news.yarden-zamir.com",
      "isArchived": false,
      "isFork": false,
-     "last": "2026-12-20T08:57:00Z",
+     "last": "2026-12-26T08:54:32Z",
      "name": "news",
      "nameWithOwner": "Yarden-zamir/news",
-     "recent": 50,
+     "recent": 51,
      "releases": {
       "totalCount": 0
      },
@@ -2307,13 +2307,13 @@
     ],
     [
      "2026-12-20",
-     1355
+     1380
     ]
    ]
   }
  },
  "kitshn": {
-  "at": "2026-12-26T08:24:11Z",
+  "at": "2026-12-26T09:02:53Z",
   "data": [
    "apk.yarden-zamir.com",
    "books.yarden-zamir.com",
@@ -2363,7 +2363,7 @@
   ]
  },
  "modrinth": {
-  "at": "2026-12-26T08:24:11Z",
+  "at": "2026-12-26T09:02:53Z",
   "data": {
    "ae2-personal-me-system": {
     "description": "provides a wearable personal terminal that replaces your inventory key",
@@ -2383,7 +2383,7 @@
    },
    "create-prepare-to-dye": {
     "description": "An opinionated new take on automation based gameplay",
-    "downloads": 57498,
+    "downloads": 57526,
     "own": true,
     "project_type": "modpack",
     "source_url": "https://github.com/game-design-driven/Create-Prepare-to-Dye",
@@ -2391,7 +2391,7 @@
    },
    "create-prepare-to-dye-2": {
     "description": "complex and interesting automation",
-    "downloads": 2058,
+    "downloads": 2060,
     "own": true,
     "project_type": "modpack",
     "source_url": "https://github.com/game-design-driven/Create-Prepare-to-Dye-2",
@@ -2399,7 +2399,7 @@
    },
    "item-converter": {
     "description": "A key to convert the items to another one",
-    "downloads": 8951,
+    "downloads": 8952,
     "own": false,
     "project_type": "mod",
     "source_url": "https://github.com/game-design-driven/ItemConverter",
@@ -2432,14 +2432,14 @@
   }
  },
  "releases": {
-  "at": "2026-12-26T08:24:11Z",
+  "at": "2026-12-26T09:02:53Z",
   "data": {
    "Yarden-zamir/ProjectGear": 1999,
    "Yarden-zamir/bookmarkctl": 7,
    "Yarden-zamir/claude-proxy": 42,
    "Yarden-zamir/gr52": 64,
    "Yarden-zamir/issuegator": 1,
-   "Yarden-zamir/kitshn": 13218,
+   "Yarden-zamir/kitshn": 13229,
    "Yarden-zamir/navgator": 38,
    "Yarden-zamir/nz-south-island": 53,
    "Yarden-zamir/palindromeClient": 31,
@@ -2457,7 +2457,7 @@
   }
  },
  "sites": {
-  "at": "2026-12-26T08:24:11Z",
+  "at": "2026-12-26T09:02:53Z",
   "data": {
    "3tees.yarden-zamir.com": {
     "live": true,
@@ -2712,7 +2712,7 @@
   }
  },
  "tap": {
-  "at": "2026-12-26T08:24:11Z",
+  "at": "2026-12-26T09:02:53Z",
   "data": [
    {
     "desc": "Browse, search, and resume Claude Code and opencode sessions with fzf",
@@ -2783,8 +2783,8 @@
    {
     "desc": "Launcher with native per-keyboard remapping",
     "name": "tinycast-fork",
-    "updatedAt": "2026-12-25T18:45:47+02:00",
-    "version": "0.19.1,35.3,5770433"
+    "updatedAt": "2026-12-26T10:20:46+02:00",
+    "version": "0.19.1,43.2,1394973"
    }
   ]
  }

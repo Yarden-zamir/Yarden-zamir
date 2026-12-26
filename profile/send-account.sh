@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # Sends the totals that only Yarden's own GitHub login can see to the repository variable ACCOUNT_NUMBERS.
-# Runs once a day from cron on a machine where `gh` is signed in. It sends numbers and never a name,
+# Runs twice a day from cron on a machine where `gh` is signed in. It sends numbers and never a name,
 # and the login never leaves that machine. If it stops, the page shows "old numbers" after 3 days.
 set -euo pipefail
 since=$(date -u -d '365 days ago' +%FT%TZ)
