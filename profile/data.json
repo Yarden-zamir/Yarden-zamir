@@ -1,0 +1,2791 @@
+{
+ "account": {
+  "at": "2026-12-26T08:20:11Z",
+  "data": {
+   "commits": 7751,
+   "contributed_to": 94,
+   "followers": 17,
+   "issues": 1073,
+   "private_grave": 6,
+   "private_new": 15,
+   "private_releases": 2,
+   "private_stars": 12,
+   "pull_requests": 4833,
+   "reviews": 16
+  }
+ },
+ "curseforge": {
+  "at": "2026-12-26T08:22:16Z",
+  "data": {
+   "ae2-personal-me-system": 395,
+   "columnquickswap": 146,
+   "create-prepare-to-dye": 56893,
+   "sim-chat": 233,
+   "tooltipsreforgeddyed": 405
+  }
+ },
+ "github": {
+  "at": "2026-12-26T08:22:16Z",
+  "data": {
+   "contributions": 16489,
+   "name": "Yarden zamir",
+   "repos": [
+    {
+     "commits": 376,
+     "createdAt": "2018-03-26T16:00:24Z",
+     "description": "Project gear development",
+     "homepageUrl": "",
+     "isArchived": false,
+     "isFork": false,
+     "last": "2023-06-04T10:17:24Z",
+     "name": "ProjectGear",
+     "nameWithOwner": "Yarden-zamir/ProjectGear",
+     "recent": 0,
+     "releases": {
+      "totalCount": 52
+     },
+     "stargazerCount": 20
+    },
+    {
+     "commits": 30,
+     "createdAt": "2018-05-07T18:32:38Z",
+     "description": "A bot that I wrote to help develop Project Gear",
+     "homepageUrl": "",
+     "isArchived": false,
+     "isFork": false,
+     "last": "2023-10-15T07:03:57Z",
+     "name": "General-purpose-modular-bot",
+     "nameWithOwner": "Yarden-zamir/General-purpose-modular-bot",
+     "recent": 0,
+     "releases": {
+      "totalCount": 0
+     },
+     "stargazerCount": 3
+    },
+    {
+     "commits": 1,
+     "createdAt": "2018-09-26T14:10:28Z",
+     "description": "Java project for an alternate reality game",
+     "homepageUrl": null,
+     "isArchived": false,
+     "isFork": false,
+     "last": "",
+     "name": "ARGcontroller",
+     "nameWithOwner": "Yarden-zamir/ARGcontroller",
+     "recent": 1,
+     "releases": {
+      "totalCount": 0
+     },
+     "stargazerCount": 1
+    },
+    {
+     "commits": 2,
+     "createdAt": "2019-11-25T13:02:49Z",
+     "description": "Minecraft modpack about rebuilding a dead Earth for a space company",
+     "homepageUrl": null,
+     "isArchived": false,
+     "isFork": false,
+     "last": "2022-01-18T09:27:14Z",
+     "name": "CapitalisticSpaceCompany",
+     "nameWithOwner": "Yarden-zamir/CapitalisticSpaceCompany",
+     "recent": 1,
+     "releases": {
+      "totalCount": 0
+     },
+     "stargazerCount": 2
+    },
+    {
+     "commits": 1,
+     "createdAt": "2020-02-21T13:48:53Z",
+     "description": "Discord utility bot in Java",
+     "homepageUrl": null,
+     "isArchived": false,
+     "isFork": false,
+     "last": "",
+     "name": "utilityBot",
+     "nameWithOwner": "Yarden-zamir/utilityBot",
+     "recent": 1,
+     "releases": {
+      "totalCount": 0
+     },
+     "stargazerCount": 1
+    },
+    {
+     "commits": 1,
+     "createdAt": "2020-12-22T06:24:22Z",
+     "description": "Economy simulation in Java",
+     "homepageUrl": null,
+     "isArchived": false,
+     "isFork": false,
+     "last": "",
+     "name": "EconomySym",
+     "nameWithOwner": "Yarden-zamir/EconomySym",
+     "recent": 1,
+     "releases": {
+      "totalCount": 0
+     },
+     "stargazerCount": 1
+    },
+    {
+     "commits": 0,
+     "createdAt": "2021-10-09T17:42:26Z",
+     "description": "Fork of KubeJS, the Minecraft scripting mod",
+     "homepageUrl": "https://kubejs.com",
+     "isArchived": false,
+     "isFork": true,
+     "last": "",
+     "name": "KubeJS",
+     "nameWithOwner": "Yarden-zamir/KubeJS",
+     "recent": 0,
+     "releases": {
+      "totalCount": 0
+     },
+     "stargazerCount": 0
+    },
+    {
+     "commits": 0,
+     "createdAt": "2021-10-24T11:17:22Z",
+     "description": "SevTech: Ages is a massive Minecraft modpack packed with content and progression.",
+     "homepageUrl": "https://minecraft.curseforge.com/projects/sevtech-ages",
+     "isArchived": false,
+     "isFork": true,
+     "last": "",
+     "name": "SevTech-Ages",
+     "nameWithOwner": "Yarden-zamir/SevTech-Ages",
+     "recent": 0,
+     "releases": {
+      "totalCount": 0
+     },
+     "stargazerCount": 0
+    },
+    {
+     "commits": 3,
+     "createdAt": "2021-10-31T00:01:45Z",
+     "description": "A bot I made to bridge the annoying gap between discord comunity and github development.",
+     "homepageUrl": null,
+     "isArchived": false,
+     "isFork": false,
+     "last": "2021-11-04T14:45:03Z",
+     "name": "githubDiscord-bridge.Kt",
+     "nameWithOwner": "Yarden-zamir/githubDiscord-bridge.Kt",
+     "recent": 1,
+     "releases": {
+      "totalCount": 0
+     },
+     "stargazerCount": 2
+    },
+    {
+     "commits": 0,
+     "createdAt": "2021-11-12T09:14:59Z",
+     "description": "A plugin for the note taking app Obsidian to add better external file links to your notes.",
+     "homepageUrl": "https://www.marc-julian.de",
+     "isArchived": false,
+     "isFork": true,
+     "last": "",
+     "name": "obsidian-file-link",
+     "nameWithOwner": "Yarden-zamir/obsidian-file-link",
+     "recent": 0,
+     "releases": {
+      "totalCount": 0
+     },
+     "stargazerCount": 0
+    },
+    {
+     "commits": 4,
+     "createdAt": "2022-01-08T07:14:52Z",
+     "description": "Published note: Alignment of interest",
+     "homepageUrl": null,
+     "isArchived": false,
+     "isFork": false,
+     "last": "2022-02-19T22:39:09Z",
+     "name": "charcoal.publish",
+     "nameWithOwner": "Yarden-zamir/charcoal.publish",
+     "recent": 1,
+     "releases": {
+      "totalCount": 0
+     },
+     "stargazerCount": 1
+    },
+    {
+     "commits": 41,
+     "createdAt": "2022-01-18T09:03:46Z",
+     "description": "My GitHub profile README",
+     "homepageUrl": null,
+     "isArchived": false,
+     "isFork": false,
+     "last": "2026-10-02T18:05:35Z",
+     "name": "Yarden-zamir",
+     "nameWithOwner": "Yarden-zamir/Yarden-zamir",
+     "recent": 6,
+     "releases": {
+      "totalCount": 0
+     },
+     "stargazerCount": 1
+    },
+    {
+     "commits": 2,
+     "createdAt": "2022-01-18T09:16:31Z",
+     "description": "A battle tracker for role playing games",
+     "homepageUrl": null,
+     "isArchived": false,
+     "isFork": false,
+     "last": "2022-01-18T09:15:52Z",
+     "name": "battletrack",
+     "nameWithOwner": "Yarden-zamir/battletrack",
+     "recent": 1,
+     "releases": {
+      "totalCount": 0
+     },
+     "stargazerCount": 1
+    },
+    {
+     "commits": 10,
+     "createdAt": "2022-01-18T11:02:07Z",
+     "description": "A game I wrote years ago while learning java",
+     "homepageUrl": null,
+     "isArchived": false,
+     "isFork": false,
+     "last": "2022-02-20T02:02:15Z",
+     "name": "Old-projects",
+     "nameWithOwner": "Yarden-zamir/Old-projects",
+     "recent": 1,
+     "releases": {
+      "totalCount": 0
+     },
+     "stargazerCount": 1
+    },
+    {
+     "commits": 106,
+     "createdAt": "2022-03-20T18:23:07Z",
+     "description": "An application that manages messages and preforms basic checks on them",
+     "homepageUrl": null,
+     "isArchived": false,
+     "isFork": false,
+     "last": "2023-03-19T13:16:06Z",
+     "name": "palindromeRestApi",
+     "nameWithOwner": "Yarden-zamir/palindromeRestApi",
+     "recent": 0,
+     "releases": {
+      "totalCount": 0
+     },
+     "stargazerCount": 1
+    },
+    {
+     "commits": 6,
+     "createdAt": "2022-03-24T06:38:54Z",
+     "description": "A palindrome client that uses palindromeRESTapi for managing messages",
+     "homepageUrl": null,
+     "isArchived": false,
+     "isFork": false,
+     "last": "2022-03-24T10:43:40Z",
+     "name": "palindromeClient",
+     "nameWithOwner": "Yarden-zamir/palindromeClient",
+     "recent": 0,
+     "releases": {
+      "totalCount": 2
+     },
+     "stargazerCount": 1
+    },
+    {
+     "commits": 1,
+     "createdAt": "2022-06-01T08:28:36Z",
+     "description": "Fig adds autocomplete to your terminal.",
+     "homepageUrl": "https://fig.io",
+     "isArchived": false,
+     "isFork": true,
+     "last": "2022-06-01T09:13:52Z",
+     "name": "autocomplete",
+     "nameWithOwner": "Yarden-zamir/autocomplete",
+     "recent": 0,
+     "releases": {
+      "totalCount": 0
+     },
+     "stargazerCount": 0
+    },
+    {
+     "commits": 2,
+     "createdAt": "2022-07-08T07:31:00Z",
+     "description": "Discord.py bot from the Railway starter template",
+     "homepageUrl": null,
+     "isArchived": false,
+     "isFork": false,
+     "last": "2022-07-08T07:37:09Z",
+     "name": "Rail.discord-py",
+     "nameWithOwner": "Yarden-zamir/Rail.discord-py",
+     "recent": 0,
+     "releases": {
+      "totalCount": 0
+     },
+     "stargazerCount": 0
+    },
+    {
+     "commits": 18,
+     "createdAt": "2022-09-18T09:08:12Z",
+     "description": "24-hour challenge project in Rust",
+     "homepageUrl": null,
+     "isArchived": false,
+     "isFork": false,
+     "last": "2025-05-26T12:15:09Z",
+     "name": "rusty-umbrella",
+     "nameWithOwner": "Yarden-zamir/rusty-umbrella",
+     "recent": 1,
+     "releases": {
+      "totalCount": 0
+     },
+     "stargazerCount": 2
+    },
+    {
+     "commits": 0,
+     "createdAt": "2022-09-18T19:01:20Z",
+     "description": "OpenVSCode Server example setup",
+     "homepageUrl": null,
+     "isArchived": false,
+     "isFork": false,
+     "last": "",
+     "name": "openvscode-test",
+     "nameWithOwner": "Yarden-zamir/openvscode-test",
+     "recent": 0,
+     "releases": {
+      "totalCount": 0
+     },
+     "stargazerCount": 0
+    },
+    {
+     "commits": 523,
+     "createdAt": "2022-10-25T14:24:45Z",
+     "description": "Zsh, Ghostty and herdr configuration for macOS and a Linux VPS",
+     "homepageUrl": "",
+     "isArchived": false,
+     "isFork": false,
+     "last": "2026-12-25T15:38:31Z",
+     "name": "dotfiles",
+     "nameWithOwner": "Yarden-zamir/dotfiles",
+     "recent": 183,
+     "releases": {
+      "totalCount": 0
+     },
+     "stargazerCount": 1
+    },
+    {
+     "commits": 5,
+     "createdAt": "2022-11-08T17:11:24Z",
+     "description": "Devcontainer experiments",
+     "homepageUrl": null,
+     "isArchived": false,
+     "isFork": false,
+     "last": "2022-11-08T18:27:02Z",
+     "name": "Testing-devcontainer-stuff",
+     "nameWithOwner": "Yarden-zamir/Testing-devcontainer-stuff",
+     "recent": 1,
+     "releases": {
+      "totalCount": 0
+     },
+     "stargazerCount": 0
+    },
+    {
+     "commits": 54,
+     "createdAt": "2022-11-20T08:17:07Z",
+     "description": "Earlier version of my notes site, built with Next.js",
+     "homepageUrl": null,
+     "isArchived": false,
+     "isFork": false,
+     "last": "2022-11-21T13:09:13Z",
+     "name": "me-Mind-Stone",
+     "nameWithOwner": "Yarden-zamir/me-Mind-Stone",
+     "recent": 0,
+     "releases": {
+      "totalCount": 0
+     },
+     "stargazerCount": 1
+    },
+    {
+     "commits": 385,
+     "createdAt": "2022-11-21T13:38:48Z",
+     "description": "Using Yarden-zamir/obsidian-zola-plus to create Yarden-zamir.com",
+     "homepageUrl": "https://yarden-zamir.com",
+     "isArchived": false,
+     "isFork": false,
+     "last": "2026-12-15T23:05:45Z",
+     "name": "me",
+     "nameWithOwner": "Yarden-zamir/me",
+     "recent": 20,
+     "releases": {
+      "totalCount": 0
+     },
+     "stargazerCount": 5
+    },
+    {
+     "commits": 183,
+     "createdAt": "2022-11-21T15:49:02Z",
+     "description": "A no-brainer solution to turning your Obsidian PKM into a Zola site. Forked and continued by Yarden",
+     "homepageUrl": "https://www.yarden-zamir.com",
+     "isArchived": false,
+     "isFork": true,
+     "last": "2024-12-11T07:09:50Z",
+     "name": "obsidian-zola-plus",
+     "nameWithOwner": "Yarden-zamir/obsidian-zola-plus",
+     "recent": 0,
+     "releases": {
+      "totalCount": 0
+     },
+     "stargazerCount": 15
+    },
+    {
+     "commits": 0,
+     "createdAt": "2022-11-26T09:54:48Z",
+     "description": "Fork of the Obsidian Rich Links plugin",
+     "homepageUrl": null,
+     "isArchived": false,
+     "isFork": true,
+     "last": "",
+     "name": "obsidian-rich-links",
+     "nameWithOwner": "Yarden-zamir/obsidian-rich-links",
+     "recent": 0,
+     "releases": {
+      "totalCount": 0
+     },
+     "stargazerCount": 0
+    },
+    {
+     "commits": 0,
+     "createdAt": "2022-11-27T21:42:09Z",
+     "description": "An Obsidian plugin that formats and styles your notes with a focus on configurability and extensibility.",
+     "homepageUrl": "",
+     "isArchived": false,
+     "isFork": true,
+     "last": "",
+     "name": "obsidian-linter",
+     "nameWithOwner": "Yarden-zamir/obsidian-linter",
+     "recent": 0,
+     "releases": {
+      "totalCount": 0
+     },
+     "stargazerCount": 0
+    },
+    {
+     "commits": 0,
+     "createdAt": "2022-11-28T07:58:31Z",
+     "description": "Fork of TomCohenDev/kroniker",
+     "homepageUrl": null,
+     "isArchived": false,
+     "isFork": true,
+     "last": "",
+     "name": "kroniker",
+     "nameWithOwner": "Yarden-zamir/kroniker",
+     "recent": 0,
+     "releases": {
+      "totalCount": 0
+     },
+     "stargazerCount": 0
+    },
+    {
+     "commits": 0,
+     "createdAt": "2022-11-28T08:27:54Z",
+     "description": "Effortlessly transmitting Morse Code of chess moves to your butthole 💝",
+     "homepageUrl": "",
+     "isArchived": false,
+     "isFork": true,
+     "last": "",
+     "name": "ButtFish",
+     "nameWithOwner": "Yarden-zamir/ButtFish",
+     "recent": 0,
+     "releases": {
+      "totalCount": 0
+     },
+     "stargazerCount": 0
+    },
+    {
+     "commits": 0,
+     "createdAt": "2022-11-28T08:34:25Z",
+     "description": "Library with a IModelBinder which will rebind route input into a model",
+     "homepageUrl": null,
+     "isArchived": false,
+     "isFork": true,
+     "last": "",
+     "name": "RonSijm.ModelRebindingFromRoute",
+     "nameWithOwner": "Yarden-zamir/RonSijm.ModelRebindingFromRoute",
+     "recent": 0,
+     "releases": {
+      "totalCount": 0
+     },
+     "stargazerCount": 0
+    },
+    {
+     "commits": 0,
+     "createdAt": "2022-11-28T08:35:31Z",
+     "description": "Simple way to serialize and deserialize polymorphic types for Json.NET with a custom name resolver",
+     "homepageUrl": "",
+     "isArchived": false,
+     "isFork": true,
+     "last": "",
+     "name": "JsonKnownTypes-custom-name-resolver",
+     "nameWithOwner": "Yarden-zamir/JsonKnownTypes-custom-name-resolver",
+     "recent": 0,
+     "releases": {
+      "totalCount": 0
+     },
+     "stargazerCount": 0
+    },
+    {
+     "commits": 0,
+     "createdAt": "2022-11-28T08:51:28Z",
+     "description": "A list of all the algorithmic questions i solved",
+     "homepageUrl": null,
+     "isArchived": false,
+     "isFork": true,
+     "last": "",
+     "name": "Algorithemic-Questions",
+     "nameWithOwner": "Yarden-zamir/Algorithemic-Questions",
+     "recent": 0,
+     "releases": {
+      "totalCount": 0
+     },
+     "stargazerCount": 0
+    },
+    {
+     "commits": 0,
+     "createdAt": "2022-12-27T13:19:36Z",
+     "description": "The open-source repo for docs.github.com",
+     "homepageUrl": "https://docs.github.com",
+     "isArchived": false,
+     "isFork": true,
+     "last": "",
+     "name": "docs",
+     "nameWithOwner": "Yarden-zamir/docs",
+     "recent": 0,
+     "releases": {
+      "totalCount": 0
+     },
+     "stargazerCount": 0
+    },
+    {
+     "commits": 2,
+     "createdAt": "2022-12-27T13:36:13Z",
+     "description": "A simple github action to generate runners on any ssh-able machine",
+     "homepageUrl": null,
+     "isArchived": false,
+     "isFork": false,
+     "last": "2022-12-27T13:43:31Z",
+     "name": "github-runner-generator",
+     "nameWithOwner": "Yarden-zamir/github-runner-generator",
+     "recent": 0,
+     "releases": {
+      "totalCount": 0
+     },
+     "stargazerCount": 1
+    },
+    {
+     "commits": 132,
+     "createdAt": "2023-01-11T13:11:00Z",
+     "description": "Generates 'wraps' for functions in any language using 'processors'",
+     "homepageUrl": "",
+     "isArchived": false,
+     "isFork": false,
+     "last": "2026-07-16T15:39:18Z",
+     "name": "WRAP",
+     "nameWithOwner": "Yarden-zamir/WRAP",
+     "recent": 0,
+     "releases": {
+      "totalCount": 81
+     },
+     "stargazerCount": 3
+    },
+    {
+     "commits": 0,
+     "createdAt": "2023-01-12T08:45:14Z",
+     "description": "Ranked list of awesome digital gardens / second brains",
+     "homepageUrl": null,
+     "isArchived": false,
+     "isFork": true,
+     "last": "",
+     "name": "best-of-digital-gardens",
+     "nameWithOwner": "Yarden-zamir/best-of-digital-gardens",
+     "recent": 0,
+     "releases": {
+      "totalCount": 0
+     },
+     "stargazerCount": 0
+    },
+    {
+     "commits": 277,
+     "createdAt": "2023-02-25T13:33:07Z",
+     "description": "🥑",
+     "homepageUrl": "https://brew.yarden-zamir.com",
+     "isArchived": false,
+     "isFork": false,
+     "last": "2026-12-25T17:01:17Z",
+     "name": "homebrew-tap",
+     "nameWithOwner": "Yarden-zamir/homebrew-tap",
+     "recent": 86,
+     "releases": {
+      "totalCount": 0
+     },
+     "stargazerCount": 1
+    },
+    {
+     "commits": 0,
+     "createdAt": "2023-02-26T19:22:20Z",
+     "description": "Datasette formula for Homebrew",
+     "homepageUrl": null,
+     "isArchived": false,
+     "isFork": true,
+     "last": "",
+     "name": "homebrew-datasette",
+     "nameWithOwner": "Yarden-zamir/homebrew-datasette",
+     "recent": 0,
+     "releases": {
+      "totalCount": 0
+     },
+     "stargazerCount": 0
+    },
+    {
+     "commits": 6,
+     "createdAt": "2023-03-13T15:08:24Z",
+     "description": "a figma-like vscode infinite workspace",
+     "homepageUrl": "https://twitter.com/anas_araid/status/1635255061088735232",
+     "isArchived": false,
+     "isFork": true,
+     "last": "2023-03-13T15:29:19Z",
+     "name": "vscode-infinite-workspace",
+     "nameWithOwner": "Yarden-zamir/vscode-infinite-workspace",
+     "recent": 0,
+     "releases": {
+      "totalCount": 0
+     },
+     "stargazerCount": 0
+    },
+    {
+     "commits": 43,
+     "createdAt": "2023-03-25T10:13:42Z",
+     "description": "A plugin manager for people who don't like plugin managers",
+     "homepageUrl": "",
+     "isArchived": false,
+     "isFork": false,
+     "last": "2026-12-20T08:41:07Z",
+     "name": "gh-source",
+     "nameWithOwner": "Yarden-zamir/gh-source",
+     "recent": 1,
+     "releases": {
+      "totalCount": 32
+     },
+     "stargazerCount": 10
+    },
+    {
+     "commits": 0,
+     "createdAt": "2023-03-26T14:28:32Z",
+     "description": "bash and zsh key bindings for Git objects, powered by fzf, forked by yarden",
+     "homepageUrl": "",
+     "isArchived": false,
+     "isFork": true,
+     "last": "",
+     "name": "fzf-git",
+     "nameWithOwner": "Yarden-zamir/fzf-git",
+     "recent": 0,
+     "releases": {
+      "totalCount": 0
+     },
+     "stargazerCount": 0
+    },
+    {
+     "commits": 16,
+     "createdAt": "2023-03-30T17:29:06Z",
+     "description": "a collection of fzf-tab completion sources. Forked by yarden",
+     "homepageUrl": "",
+     "isArchived": false,
+     "isFork": true,
+     "last": "2026-06-29T15:32:37Z",
+     "name": "fzf-tab-source",
+     "nameWithOwner": "Yarden-zamir/fzf-tab-source",
+     "recent": 0,
+     "releases": {
+      "totalCount": 0
+     },
+     "stargazerCount": 1
+    },
+    {
+     "commits": 13,
+     "createdAt": "2023-04-19T22:17:51Z",
+     "description": "Make eldritch horror endless",
+     "homepageUrl": null,
+     "isArchived": false,
+     "isFork": false,
+     "last": "2023-06-13T19:59:54Z",
+     "name": "eldritch-gpt",
+     "nameWithOwner": "Yarden-zamir/eldritch-gpt",
+     "recent": 1,
+     "releases": {
+      "totalCount": 0
+     },
+     "stargazerCount": 1
+    },
+    {
+     "commits": 53,
+     "createdAt": "2023-05-02T16:21:50Z",
+     "description": "Completion for act (github actions local runner) using generation directly from docs",
+     "homepageUrl": null,
+     "isArchived": false,
+     "isFork": false,
+     "last": "2026-07-16T15:39:22Z",
+     "name": "zsh-act-completion",
+     "nameWithOwner": "Yarden-zamir/zsh-act-completion",
+     "recent": 0,
+     "releases": {
+      "totalCount": 34
+     },
+     "stargazerCount": 2
+    },
+    {
+     "commits": 25,
+     "createdAt": "2023-05-09T10:24:30Z",
+     "description": "Action for installing odbc drivers for mssql",
+     "homepageUrl": "",
+     "isArchived": false,
+     "isFork": false,
+     "last": "2026-12-14T08:04:49Z",
+     "name": "install-mssql-odbc",
+     "nameWithOwner": "Yarden-zamir/install-mssql-odbc",
+     "recent": 2,
+     "releases": {
+      "totalCount": 3
+     },
+     "stargazerCount": 4
+    },
+    {
+     "commits": 21,
+     "createdAt": "2023-05-17T10:24:27Z",
+     "description": "Github action to launch a workflow and follow it",
+     "homepageUrl": "",
+     "isArchived": false,
+     "isFork": false,
+     "last": "2024-07-23T13:44:39Z",
+     "name": "launch-and-follow-workflow",
+     "nameWithOwner": "Yarden-zamir/launch-and-follow-workflow",
+     "recent": 0,
+     "releases": {
+      "totalCount": 1
+     },
+     "stargazerCount": 3
+    },
+    {
+     "commits": 0,
+     "createdAt": "2023-11-14T11:45:56Z",
+     "description": "[Forge Mod] Building Tools and Aesthetic Technology",
+     "homepageUrl": "",
+     "isArchived": false,
+     "isFork": true,
+     "last": "",
+     "name": "Create",
+     "nameWithOwner": "Yarden-zamir/Create",
+     "recent": 0,
+     "releases": {
+      "totalCount": 0
+     },
+     "stargazerCount": 0
+    },
+    {
+     "commits": 5,
+     "createdAt": "2023-11-16T14:42:28Z",
+     "description": "Redirect to the Create: Prepare to Dye modpack on Modrinth",
+     "homepageUrl": null,
+     "isArchived": false,
+     "isFork": false,
+     "last": "2023-11-16T14:49:22Z",
+     "name": "redirect.dye",
+     "nameWithOwner": "Yarden-zamir/redirect.dye",
+     "recent": 1,
+     "releases": {
+      "totalCount": 0
+     },
+     "stargazerCount": 1
+    },
+    {
+     "commits": 0,
+     "createdAt": "2023-12-02T14:43:02Z",
+     "description": "Forked for distribution until we get a modrinth release",
+     "homepageUrl": null,
+     "isArchived": false,
+     "isFork": true,
+     "last": "",
+     "name": "AccurateBlockPlacementReforged",
+     "nameWithOwner": "Yarden-zamir/AccurateBlockPlacementReforged",
+     "recent": 0,
+     "releases": {
+      "totalCount": 1
+     },
+     "stargazerCount": 0
+    },
+    {
+     "commits": 0,
+     "createdAt": "2023-12-04T09:50:41Z",
+     "description": "Forge mod to find your way in the world. Forked by Yarden for distribution purposes, abiding with license",
+     "homepageUrl": null,
+     "isArchived": false,
+     "isFork": true,
+     "last": "",
+     "name": "HudCompass",
+     "nameWithOwner": "Yarden-zamir/HudCompass",
+     "recent": 0,
+     "releases": {
+      "totalCount": 1
+     },
+     "stargazerCount": 0
+    },
+    {
+     "commits": 106,
+     "createdAt": "2023-12-05T14:40:14Z",
+     "description": "Discord bot that syncs GitHub issues with Discord",
+     "homepageUrl": null,
+     "isArchived": false,
+     "isFork": false,
+     "last": "2026-01-16T17:05:11Z",
+     "name": "Discord-Github-Bridge",
+     "nameWithOwner": "Yarden-zamir/Discord-Github-Bridge",
+     "recent": 0,
+     "releases": {
+      "totalCount": 0
+     },
+     "stargazerCount": 1
+    },
+    {
+     "commits": 0,
+     "createdAt": "2023-12-20T10:36:57Z",
+     "description": "Source code of Create Diesel Generators mod",
+     "homepageUrl": "https://www.curseforge.com/minecraft/mc-mods/create-diesel-generators",
+     "isArchived": false,
+     "isFork": true,
+     "last": "",
+     "name": "Create-Diesel-Generators",
+     "nameWithOwner": "Yarden-zamir/Create-Diesel-Generators",
+     "recent": 0,
+     "releases": {
+      "totalCount": 0
+     },
+     "stargazerCount": 0
+    },
+    {
+     "commits": 0,
+     "createdAt": "2023-12-26T13:46:55Z",
+     "description": "Dapr user documentation, used to build docs.dapr.io",
+     "homepageUrl": "https://docs.dapr.io",
+     "isArchived": false,
+     "isFork": true,
+     "last": "",
+     "name": "docs-1",
+     "nameWithOwner": "Yarden-zamir/docs-1",
+     "recent": 0,
+     "releases": {
+      "totalCount": 0
+     },
+     "stargazerCount": 0
+    },
+    {
+     "commits": 0,
+     "createdAt": "2023-12-31T08:39:48Z",
+     "description": "Our game launcher which can be used as a CLI, GUI, and a library for creating and playing Modrinth projects.",
+     "homepageUrl": "",
+     "isArchived": false,
+     "isFork": true,
+     "last": "",
+     "name": "theseus",
+     "nameWithOwner": "Yarden-zamir/theseus",
+     "recent": 0,
+     "releases": {
+      "totalCount": 0
+     },
+     "stargazerCount": 0
+    },
+    {
+     "commits": 0,
+     "createdAt": "2024-01-22T18:35:43Z",
+     "description": "A recreation of my very first mod - Building Gadgets. This time with less DireCode. Or more, depending on how you look at it....",
+     "homepageUrl": null,
+     "isArchived": false,
+     "isFork": true,
+     "last": "",
+     "name": "BuildingGadgets2-dist-for-modrinth",
+     "nameWithOwner": "Yarden-zamir/BuildingGadgets2-dist-for-modrinth",
+     "recent": 0,
+     "releases": {
+      "totalCount": 0
+     },
+     "stargazerCount": 0
+    },
+    {
+     "commits": 28,
+     "createdAt": "2024-03-17T08:48:35Z",
+     "description": "Word frequency analysis script",
+     "homepageUrl": null,
+     "isArchived": false,
+     "isFork": false,
+     "last": "2024-03-29T09:11:36Z",
+     "name": "word-freq-for-rubin",
+     "nameWithOwner": "Yarden-zamir/word-freq-for-rubin",
+     "recent": 0,
+     "releases": {
+      "totalCount": 0
+     },
+     "stargazerCount": 1
+    },
+    {
+     "commits": 25,
+     "createdAt": "2024-03-18T20:01:50Z",
+     "description": "Demoing docker, automated testing, promotion to envs, etc",
+     "homepageUrl": null,
+     "isArchived": false,
+     "isFork": false,
+     "last": "2024-03-28T19:32:57Z",
+     "name": "demo-for-tom",
+     "nameWithOwner": "Yarden-zamir/demo-for-tom",
+     "recent": 1,
+     "releases": {
+      "totalCount": 1
+     },
+     "stargazerCount": 1
+    },
+    {
+     "commits": 18,
+     "createdAt": "2024-05-21T07:29:22Z",
+     "description": "NiceGUI app that invents waffle characters with OpenAI",
+     "homepageUrl": null,
+     "isArchived": false,
+     "isFork": false,
+     "last": "2024-05-26T18:10:34Z",
+     "name": "waffle-deck",
+     "nameWithOwner": "Yarden-zamir/waffle-deck",
+     "recent": 1,
+     "releases": {
+      "totalCount": 0
+     },
+     "stargazerCount": 0
+    },
+    {
+     "commits": 22,
+     "createdAt": "2024-05-22T11:20:25Z",
+     "description": "Docker Compose setup for Jellyfin, SABnzbd and n8n",
+     "homepageUrl": null,
+     "isArchived": false,
+     "isFork": false,
+     "last": "2025-05-27T08:05:11Z",
+     "name": "Media-server",
+     "nameWithOwner": "Yarden-zamir/Media-server",
+     "recent": 1,
+     "releases": {
+      "totalCount": 0
+     },
+     "stargazerCount": 1
+    },
+    {
+     "commits": 10,
+     "createdAt": "2024-08-31T08:50:13Z",
+     "description": "My NixOS configuration",
+     "homepageUrl": null,
+     "isArchived": false,
+     "isFork": false,
+     "last": "2024-09-01T21:43:43Z",
+     "name": "nixos",
+     "nameWithOwner": "Yarden-zamir/nixos",
+     "recent": 1,
+     "releases": {
+      "totalCount": 0
+     },
+     "stargazerCount": 1
+    },
+    {
+     "commits": 0,
+     "createdAt": "2024-11-20T12:21:19Z",
+     "description": "Python pathlib-style classes for cloud storage services such as Amazon S3, Azure Blob Storage, and Google Cloud Storage.",
+     "homepageUrl": "https://cloudpathlib.drivendata.org",
+     "isArchived": false,
+     "isFork": true,
+     "last": "",
+     "name": "cloudpathlib",
+     "nameWithOwner": "Yarden-zamir/cloudpathlib",
+     "recent": 0,
+     "releases": {
+      "totalCount": 0
+     },
+     "stargazerCount": 0
+    },
+    {
+     "commits": 0,
+     "createdAt": "2025-01-06T17:44:46Z",
+     "description": "The project where literally anything* goes.",
+     "homepageUrl": "",
+     "isArchived": false,
+     "isFork": true,
+     "last": "",
+     "name": "illacceptanything",
+     "nameWithOwner": "Yarden-zamir/illacceptanything",
+     "recent": 0,
+     "releases": {
+      "totalCount": 0
+     },
+     "stargazerCount": 0
+    },
+    {
+     "commits": 0,
+     "createdAt": "2025-04-27T10:12:19Z",
+     "description": "Generate modern Python clients from OpenAPI",
+     "homepageUrl": "",
+     "isArchived": false,
+     "isFork": true,
+     "last": "",
+     "name": "openapi-python-client",
+     "nameWithOwner": "Yarden-zamir/openapi-python-client",
+     "recent": 0,
+     "releases": {
+      "totalCount": 0
+     },
+     "stargazerCount": 0
+    },
+    {
+     "commits": 1,
+     "createdAt": "2025-04-28T07:56:10Z",
+     "description": "Web UI that builds fzf commands. Made to test Lovable.",
+     "homepageUrl": null,
+     "isArchived": false,
+     "isFork": false,
+     "last": "2026-10-01T09:02:02Z",
+     "name": "fuzzy-finder-vision",
+     "nameWithOwner": "Yarden-zamir/fuzzy-finder-vision",
+     "recent": 1,
+     "releases": {
+      "totalCount": 0
+     },
+     "stargazerCount": 0
+    },
+    {
+     "commits": 1,
+     "createdAt": "2025-04-28T08:12:46Z",
+     "description": "Four-player checkers game made with Lovable",
+     "homepageUrl": null,
+     "isArchived": false,
+     "isFork": false,
+     "last": "",
+     "name": "voice-quad-checkers-arena",
+     "nameWithOwner": "Yarden-zamir/voice-quad-checkers-arena",
+     "recent": 1,
+     "releases": {
+      "totalCount": 0
+     },
+     "stargazerCount": 1
+    },
+    {
+     "commits": 186,
+     "createdAt": "2025-05-26T12:10:02Z",
+     "description": "Daily summaries of popular Hacker News discussions",
+     "homepageUrl": null,
+     "isArchived": false,
+     "isFork": false,
+     "last": "2025-07-22T05:00:13Z",
+     "name": "hn-news",
+     "nameWithOwner": "Yarden-zamir/hn-news",
+     "recent": 1,
+     "releases": {
+      "totalCount": 0
+     },
+     "stargazerCount": 1
+    },
+    {
+     "commits": 373,
+     "createdAt": "2025-06-10T10:35:49Z",
+     "description": "Web app for climbing albums, crew and memes",
+     "homepageUrl": null,
+     "isArchived": false,
+     "isFork": false,
+     "last": "2026-12-23T08:12:14Z",
+     "name": "climbing",
+     "nameWithOwner": "Yarden-zamir/climbing",
+     "recent": 57,
+     "releases": {
+      "totalCount": 0
+     },
+     "stargazerCount": 1
+    },
+    {
+     "commits": 2,
+     "createdAt": "2025-06-10T13:55:32Z",
+     "description": "YARP demo showing how tunneling can be implemented over websockets",
+     "homepageUrl": null,
+     "isArchived": false,
+     "isFork": true,
+     "last": "2025-06-10T14:01:30Z",
+     "name": "YarpTunnelDemo",
+     "nameWithOwner": "Yarden-zamir/YarpTunnelDemo",
+     "recent": 0,
+     "releases": {
+      "totalCount": 0
+     },
+     "stargazerCount": 0
+    },
+    {
+     "commits": 3,
+     "createdAt": "2025-08-13T09:50:45Z",
+     "description": "Script that fills a D&D character sheet PDF",
+     "homepageUrl": null,
+     "isArchived": false,
+     "isFork": false,
+     "last": "2025-08-13T09:50:36Z",
+     "name": "fogged-town-cale",
+     "nameWithOwner": "Yarden-zamir/fogged-town-cale",
+     "recent": 1,
+     "releases": {
+      "totalCount": 0
+     },
+     "stargazerCount": 1
+    },
+    {
+     "commits": 59,
+     "createdAt": "2025-08-18T09:50:55Z",
+     "description": "Toolkit to deploy web services on a VPS with systemd, Caddy and GitHub Actions",
+     "homepageUrl": null,
+     "isArchived": false,
+     "isFork": false,
+     "last": "2026-12-08T23:41:45Z",
+     "name": "vps-manager",
+     "nameWithOwner": "Yarden-zamir/vps-manager",
+     "recent": 2,
+     "releases": {
+      "totalCount": 0
+     },
+     "stargazerCount": 1
+    },
+    {
+     "commits": 10,
+     "createdAt": "2025-10-29T07:14:05Z",
+     "description": "Combat timeline calculator for Arc Raiders shields and healing",
+     "homepageUrl": null,
+     "isArchived": false,
+     "isFork": false,
+     "last": "2025-10-29T08:15:45Z",
+     "name": "arc-raiders-heal-shield-calculator",
+     "nameWithOwner": "Yarden-zamir/arc-raiders-heal-shield-calculator",
+     "recent": 0,
+     "releases": {
+      "totalCount": 0
+     },
+     "stargazerCount": 1
+    },
+    {
+     "commits": 2413,
+     "createdAt": "2025-12-24T12:26:11Z",
+     "description": "Create: Prepare to Dye 2, an automation-focused Minecraft modpack",
+     "homepageUrl": null,
+     "isArchived": false,
+     "isFork": false,
+     "last": "2025-12-24T11:56:46Z",
+     "name": "ptdye2",
+     "nameWithOwner": "Yarden-zamir/ptdye2",
+     "recent": 0,
+     "releases": {
+      "totalCount": 0
+     },
+     "stargazerCount": 1
+    },
+    {
+     "commits": 2498,
+     "createdAt": "2026-01-02T16:57:04Z",
+     "description": "Create: Prepare to Dye an opinionated, minimalistic modpack centered around complex and interesting automation.",
+     "homepageUrl": "",
+     "isArchived": false,
+     "isFork": true,
+     "last": "2026-01-02T16:48:36Z",
+     "name": "Create-Prepare-to-Dye-2",
+     "nameWithOwner": "Yarden-zamir/Create-Prepare-to-Dye-2",
+     "recent": 0,
+     "releases": {
+      "totalCount": 0
+     },
+     "stargazerCount": 0
+    },
+    {
+     "commits": 11,
+     "createdAt": "2026-01-27T16:05:48Z",
+     "description": "Shared Rust TUI and tooling primitives for the gator app family",
+     "homepageUrl": null,
+     "isArchived": false,
+     "isFork": false,
+     "last": "2026-07-27T07:16:52Z",
+     "name": "gator",
+     "nameWithOwner": "Yarden-zamir/gator",
+     "recent": 0,
+     "releases": {
+      "totalCount": 2
+     },
+     "stargazerCount": 1
+    },
+    {
+     "commits": 28,
+     "createdAt": "2026-04-26T11:38:41Z",
+     "description": "OpenCode mobile client via Telegram: run and monitor AI coding tasks from your phone while everything runs locally on your machine. Scheduled tasks support. Can be used as lightweight OpenClaw alternative.",
+     "homepageUrl": "",
+     "isArchived": true,
+     "isFork": true,
+     "last": "2026-10-12T13:20:16Z",
+     "name": "opencode-telegram-bot",
+     "nameWithOwner": "Yarden-zamir/opencode-telegram-bot",
+     "recent": 2,
+     "releases": {
+      "totalCount": 0
+     },
+     "stargazerCount": 1
+    },
+    {
+     "commits": 1972,
+     "createdAt": "2026-05-28T14:49:23Z",
+     "description": "Deploy GitHub repos to your own VPS with GitHub Actions, with pull request previews",
+     "homepageUrl": "https://kitshn.yarden-zamir.com",
+     "isArchived": false,
+     "isFork": false,
+     "last": "2026-12-26T08:17:10Z",
+     "name": "kitshn",
+     "nameWithOwner": "Yarden-zamir/kitshn",
+     "recent": 1927,
+     "releases": {
+      "totalCount": 636
+     },
+     "stargazerCount": 2
+    },
+    {
+     "commits": 15,
+     "createdAt": "2026-05-28T17:16:13Z",
+     "description": "KitSHn recipe that runs opencode serve behind Caddy",
+     "homepageUrl": null,
+     "isArchived": true,
+     "isFork": false,
+     "last": "2026-10-12T13:20:23Z",
+     "name": "opencode-serve",
+     "nameWithOwner": "Yarden-zamir/opencode-serve",
+     "recent": 6,
+     "releases": {
+      "totalCount": 0
+     },
+     "stargazerCount": 1
+    },
+    {
+     "commits": 2,
+     "createdAt": "2026-06-17T14:30:28Z",
+     "description": "Design documents",
+     "homepageUrl": null,
+     "isArchived": false,
+     "isFork": false,
+     "last": "2026-06-17T14:30:18Z",
+     "name": "design-docs",
+     "nameWithOwner": "Yarden-zamir/design-docs",
+     "recent": 1,
+     "releases": {
+      "totalCount": 0
+     },
+     "stargazerCount": 1
+    },
+    {
+     "commits": 10,
+     "createdAt": "2026-07-01T17:06:23Z",
+     "description": "Browse, search, and resume Claude Code and opencode sessions with fzf",
+     "homepageUrl": null,
+     "isArchived": false,
+     "isFork": false,
+     "last": "2026-07-16T15:39:18Z",
+     "name": "aism",
+     "nameWithOwner": "Yarden-zamir/aism",
+     "recent": 0,
+     "releases": {
+      "totalCount": 5
+     },
+     "stargazerCount": 1
+    },
+    {
+     "commits": 66,
+     "createdAt": "2026-07-02T17:14:37Z",
+     "description": "Rust TUI project navigator with Git worktree and preview support",
+     "homepageUrl": null,
+     "isArchived": false,
+     "isFork": false,
+     "last": "2026-12-25T07:13:33Z",
+     "name": "navgator",
+     "nameWithOwner": "Yarden-zamir/navgator",
+     "recent": 33,
+     "releases": {
+      "totalCount": 17
+     },
+     "stargazerCount": 1
+    },
+    {
+     "commits": 56,
+     "createdAt": "2026-07-02T17:14:52Z",
+     "description": "Rust TUI browser for Claude Code and opencode sessions",
+     "homepageUrl": null,
+     "isArchived": false,
+     "isFork": false,
+     "last": "2026-11-08T17:48:05Z",
+     "name": "sessiongator",
+     "nameWithOwner": "Yarden-zamir/sessiongator",
+     "recent": 20,
+     "releases": {
+      "totalCount": 16
+     },
+     "stargazerCount": 1
+    },
+    {
+     "commits": 18,
+     "createdAt": "2026-07-02T17:14:52Z",
+     "description": "Rust TUI GitHub issue explorer for the current repository",
+     "homepageUrl": null,
+     "isArchived": false,
+     "isFork": false,
+     "last": "2026-07-27T07:23:58Z",
+     "name": "issuegator",
+     "nameWithOwner": "Yarden-zamir/issuegator",
+     "recent": 0,
+     "releases": {
+      "totalCount": 2
+     },
+     "stargazerCount": 1
+    },
+    {
+     "commits": 5,
+     "createdAt": "2026-07-04T00:34:52Z",
+     "description": "Control Chrome bookmarks from a CLI through a local extension",
+     "homepageUrl": null,
+     "isArchived": false,
+     "isFork": false,
+     "last": "2026-07-06T14:37:44Z",
+     "name": "bookmarkctl",
+     "nameWithOwner": "Yarden-zamir/bookmarkctl",
+     "recent": 0,
+     "releases": {
+      "totalCount": 2
+     },
+     "stargazerCount": 1
+    },
+    {
+     "commits": 79,
+     "createdAt": "2026-07-08T06:26:16Z",
+     "description": "Riffle: a personal news and changelog reader for sources and social accounts",
+     "homepageUrl": "https://riffle.yarden-zamir.com",
+     "isArchived": false,
+     "isFork": false,
+     "last": "2026-12-15T23:05:45Z",
+     "name": "riffle",
+     "nameWithOwner": "Yarden-zamir/riffle",
+     "recent": 61,
+     "releases": {
+      "totalCount": 0
+     },
+     "stargazerCount": 1
+    },
+    {
+     "commits": 9,
+     "createdAt": "2026-07-08T12:25:39Z",
+     "description": "OpenAI-compatible bridge in front of a shared opencode serve instance (KitSHn recipe)",
+     "homepageUrl": null,
+     "isArchived": true,
+     "isFork": false,
+     "last": "2026-10-12T13:09:25Z",
+     "name": "opencode-openai-proxy",
+     "nameWithOwner": "Yarden-zamir/opencode-openai-proxy",
+     "recent": 5,
+     "releases": {
+      "totalCount": 0
+     },
+     "stargazerCount": 1
+    },
+    {
+     "commits": 78,
+     "createdAt": "2026-07-29T13:46:11Z",
+     "description": "Envelope budgeting and shared expenses from the same records",
+     "homepageUrl": null,
+     "isArchived": true,
+     "isFork": false,
+     "last": "2026-12-15T23:05:45Z",
+     "name": "money",
+     "nameWithOwner": "Yarden-zamir/money",
+     "recent": 26,
+     "releases": {
+      "totalCount": 0
+     },
+     "stargazerCount": 1
+    },
+    {
+     "commits": 4,
+     "createdAt": "2026-08-13T07:22:50Z",
+     "description": "Experiments with GitHub Actions features and performance",
+     "homepageUrl": null,
+     "isArchived": false,
+     "isFork": false,
+     "last": "2026-08-13T08:01:51Z",
+     "name": "gh-actions-experiments",
+     "nameWithOwner": "Yarden-zamir/gh-actions-experiments",
+     "recent": 0,
+     "releases": {
+      "totalCount": 0
+     },
+     "stargazerCount": 0
+    },
+    {
+     "commits": 0,
+     "createdAt": "2026-09-02T21:11:52Z",
+     "description": "the runtime your coding agents live on",
+     "homepageUrl": "https://herdr.dev",
+     "isArchived": false,
+     "isFork": true,
+     "last": "",
+     "name": "herdr",
+     "nameWithOwner": "Yarden-zamir/herdr",
+     "recent": 0,
+     "releases": {
+      "totalCount": 0
+     },
+     "stargazerCount": 0
+    },
+    {
+     "commits": 86,
+     "createdAt": "2026-09-04T15:35:39Z",
+     "description": "The GR52 across the Mercantour with a tent, September 2026: the trail story in Hebrew and English, and the plan as it was",
+     "homepageUrl": "https://gr52.yarden-zamir.com",
+     "isArchived": false,
+     "isFork": false,
+     "last": "2026-12-15T23:09:03Z",
+     "name": "gr52",
+     "nameWithOwner": "Yarden-zamir/gr52",
+     "recent": 57,
+     "releases": {
+      "totalCount": 1
+     },
+     "stargazerCount": 1
+    },
+    {
+     "commits": 7,
+     "createdAt": "2026-09-06T15:23:58Z",
+     "description": "KitSHn recipe for the GitHub login gate in front of Collie",
+     "homepageUrl": null,
+     "isArchived": false,
+     "isFork": false,
+     "last": "2026-10-12T13:25:50Z",
+     "name": "collie-gate",
+     "nameWithOwner": "Yarden-zamir/collie-gate",
+     "recent": 4,
+     "releases": {
+      "totalCount": 0
+     },
+     "stargazerCount": 1
+    },
+    {
+     "commits": 59,
+     "createdAt": "2026-09-07T09:11:44Z",
+     "description": "Template for a multi-day hike site: a plan with a live map from the GPX, weather and offline mode, then the trip as a story with pictures on the map and editing on the page. Deploys with KitSHn.",
+     "homepageUrl": "https://gr52.yarden-zamir.com",
+     "isArchived": false,
+     "isFork": false,
+     "last": "2026-12-15T23:08:59Z",
+     "name": "trek-site-template",
+     "nameWithOwner": "Yarden-zamir/trek-site-template",
+     "recent": 44,
+     "releases": {
+      "totalCount": 0
+     },
+     "stargazerCount": 1
+    },
+    {
+     "commits": 60,
+     "createdAt": "2026-09-07T09:49:22Z",
+     "description": "The Sea to Sea trail (Yam el Yam) across the Upper Galilee with a tent, 10-13 September 2026: the plan with map, weather and a day simulator",
+     "homepageUrl": "https://yam2yam.yarden-zamir.com",
+     "isArchived": false,
+     "isFork": false,
+     "last": "2026-12-15T23:09:04Z",
+     "name": "yam2yam",
+     "nameWithOwner": "Yarden-zamir/yam2yam",
+     "recent": 49,
+     "releases": {
+      "totalCount": 0
+     },
+     "stargazerCount": 1
+    },
+    {
+     "commits": 892,
+     "createdAt": "2026-10-04T11:52:26Z",
+     "description": "3D tic-tac-toe on a 4x4x4 cube: play a friend or the computer on three levels, with sound. Deploys with KitSHn.",
+     "homepageUrl": "https://tick3d.yarden-zamir.com",
+     "isArchived": false,
+     "isFork": false,
+     "last": "2026-12-21T10:45:33Z",
+     "name": "tick3d",
+     "nameWithOwner": "Yarden-zamir/tick3d",
+     "recent": 892,
+     "releases": {
+      "totalCount": 12
+     },
+     "stargazerCount": 2
+    },
+    {
+     "commits": 10,
+     "createdAt": "2026-10-04T15:37:49Z",
+     "description": "KitSHn landing page and deploy badge server",
+     "homepageUrl": null,
+     "isArchived": true,
+     "isFork": false,
+     "last": "2026-10-27T08:44:21Z",
+     "name": "kitshn-meta",
+     "nameWithOwner": "Yarden-zamir/kitshn-meta",
+     "recent": 10,
+     "releases": {
+      "totalCount": 0
+     },
+     "stargazerCount": 1
+    },
+    {
+     "commits": 3256,
+     "createdAt": "2026-10-10T14:12:43Z",
+     "description": null,
+     "homepageUrl": "https://t3.codes",
+     "isArchived": false,
+     "isFork": true,
+     "last": "2026-12-26T07:54:12Z",
+     "name": "t3code",
+     "nameWithOwner": "Yarden-zamir/t3code",
+     "recent": 3256,
+     "releases": {
+      "totalCount": 818
+     },
+     "stargazerCount": 1
+    },
+    {
+     "commits": 50,
+     "createdAt": "2026-10-15T09:58:49Z",
+     "description": "The changelorg Gazette: a weekly newspaper built by an agent from changelorg feeds. Renderer, agent skill and site for news.yarden-zamir.com.",
+     "homepageUrl": "https://news.yarden-zamir.com",
+     "isArchived": false,
+     "isFork": false,
+     "last": "2026-12-20T08:57:00Z",
+     "name": "news",
+     "nameWithOwner": "Yarden-zamir/news",
+     "recent": 50,
+     "releases": {
+      "totalCount": 0
+     },
+     "stargazerCount": 1
+    },
+    {
+     "commits": 16,
+     "createdAt": "2026-10-20T09:23:51Z",
+     "description": "Free 4-core, 24 GB RAM Oracle Cloud ARM server with cost guards: one uv script or one agent prompt.",
+     "homepageUrl": "https://free-oracle-vps.yarden-zamir.com",
+     "isArchived": false,
+     "isFork": false,
+     "last": "2026-12-15T23:05:46Z",
+     "name": "free-oracle-vps",
+     "nameWithOwner": "Yarden-zamir/free-oracle-vps",
+     "recent": 16,
+     "releases": {
+      "totalCount": 0
+     },
+     "stargazerCount": 1
+    },
+    {
+     "commits": 76,
+     "createdAt": "2026-10-26T23:26:49Z",
+     "description": "KitSHn 1: deploy GitHub repos to your own VPS with GitHub Actions, with pull request previews. Superseded by kitshn.",
+     "homepageUrl": null,
+     "isArchived": false,
+     "isFork": false,
+     "last": "2026-10-27T10:14:32Z",
+     "name": "kitshn-1",
+     "nameWithOwner": "Yarden-zamir/kitshn-1",
+     "recent": 31,
+     "releases": {
+      "totalCount": 2
+     },
+     "stargazerCount": 0
+    },
+    {
+     "commits": 13,
+     "createdAt": "2026-10-28T14:48:22Z",
+     "description": "A 1v1 quiz race for two devices (psychometric practice).",
+     "homepageUrl": null,
+     "isArchived": false,
+     "isFork": false,
+     "last": "2026-12-14T19:13:23Z",
+     "name": "psychometric",
+     "nameWithOwner": "Yarden-zamir/psychometric",
+     "recent": 13,
+     "releases": {
+      "totalCount": 0
+     },
+     "stargazerCount": 0
+    },
+    {
+     "commits": 0,
+     "createdAt": "2026-10-29T06:34:34Z",
+     "description": "✨ Making your shell magical",
+     "homepageUrl": "https://atuin.sh",
+     "isArchived": false,
+     "isFork": true,
+     "last": "",
+     "name": "atuin",
+     "nameWithOwner": "Yarden-zamir/atuin",
+     "recent": 0,
+     "releases": {
+      "totalCount": 1
+     },
+     "stargazerCount": 0
+    },
+    {
+     "commits": 36,
+     "createdAt": "2026-10-31T08:19:24Z",
+     "description": "Personal Claude proxy setup and Kitshn integration",
+     "homepageUrl": null,
+     "isArchived": false,
+     "isFork": false,
+     "last": "2026-12-24T13:59:57Z",
+     "name": "claude-proxy",
+     "nameWithOwner": "Yarden-zamir/claude-proxy",
+     "recent": 36,
+     "releases": {
+      "totalCount": 9
+     },
+     "stargazerCount": 1
+    },
+    {
+     "commits": 0,
+     "createdAt": "2026-11-01T18:14:18Z",
+     "description": "A free, open source, and extensible speech-to-text application that works completely offline.",
+     "homepageUrl": "https://handy.computer",
+     "isArchived": false,
+     "isFork": true,
+     "last": "",
+     "name": "Handy",
+     "nameWithOwner": "Yarden-zamir/Handy",
+     "recent": 0,
+     "releases": {
+      "totalCount": 0
+     },
+     "stargazerCount": 0
+    },
+    {
+     "commits": 11,
+     "createdAt": "2026-11-01T19:01:22Z",
+     "description": "Private Atuin sync server deployed with kitshn 2",
+     "homepageUrl": null,
+     "isArchived": false,
+     "isFork": false,
+     "last": "2026-12-15T23:05:45Z",
+     "name": "atuin-sync",
+     "nameWithOwner": "Yarden-zamir/atuin-sync",
+     "recent": 11,
+     "releases": {
+      "totalCount": 0
+     },
+     "stargazerCount": 1
+    },
+    {
+     "commits": 8,
+     "createdAt": "2026-11-11T20:53:29Z",
+     "description": "Stremio addon that translates the English subtitle Stremio would pick into any language (Google Translate, Claude, OpenAI-compatible, LibreTranslate)",
+     "homepageUrl": null,
+     "isArchived": false,
+     "isFork": false,
+     "last": "2026-12-15T23:05:45Z",
+     "name": "stremio-subtitle-translator",
+     "nameWithOwner": "Yarden-zamir/stremio-subtitle-translator",
+     "recent": 8,
+     "releases": {
+      "totalCount": 0
+     },
+     "stargazerCount": 1
+    },
+    {
+     "commits": 40,
+     "createdAt": "2026-11-25T16:44:52Z",
+     "description": "Call MCP tools and claude.ai connectors through Claude Code, with no model call and no tokens",
+     "homepageUrl": null,
+     "isArchived": false,
+     "isFork": false,
+     "last": "2026-12-24T16:37:01Z",
+     "name": "claude-mcp-call",
+     "nameWithOwner": "Yarden-zamir/claude-mcp-call",
+     "recent": 40,
+     "releases": {
+      "totalCount": 7
+     },
+     "stargazerCount": 1
+    },
+    {
+     "commits": 7,
+     "createdAt": "2026-12-04T21:28:48Z",
+     "description": "Wait for Slack replies, reactions, DMs and mentions with zero model calls. Wakes an agent or script only when a matching message arrives.",
+     "homepageUrl": null,
+     "isArchived": false,
+     "isFork": false,
+     "last": "2026-12-19T04:56:49Z",
+     "name": "watch-slack",
+     "nameWithOwner": "Yarden-zamir/watch-slack",
+     "recent": 7,
+     "releases": {
+      "totalCount": 4
+     },
+     "stargazerCount": 1
+    },
+    {
+     "commits": 12,
+     "createdAt": "2026-12-12T21:41:18Z",
+     "description": "A kitshn password manager with a native CLI, web app and Chrome extension",
+     "homepageUrl": null,
+     "isArchived": false,
+     "isFork": false,
+     "last": "2026-12-16T14:56:21Z",
+     "name": "kitpass",
+     "nameWithOwner": "Yarden-zamir/kitpass",
+     "recent": 12,
+     "releases": {
+      "totalCount": 0
+     },
+     "stargazerCount": 1
+    },
+    {
+     "commits": 44,
+     "createdAt": "2026-12-16T23:08:31Z",
+     "description": "A native macOS launcher built for productivity. Fast, lightweight, and open source.",
+     "homepageUrl": "https://tinycast.dev",
+     "isArchived": false,
+     "isFork": true,
+     "last": "2026-12-25T22:14:46Z",
+     "name": "biggercast",
+     "nameWithOwner": "Yarden-zamir/biggercast",
+     "recent": 44,
+     "releases": {
+      "totalCount": 11
+     },
+     "stargazerCount": 0
+    },
+    {
+     "commits": 23,
+     "createdAt": "2026-12-18T18:03:13Z",
+     "description": "Noam Zamir — handcrafted reclaimed wood furniture & homes (kitshn Active Site)",
+     "homepageUrl": null,
+     "isArchived": false,
+     "isFork": false,
+     "last": "2026-12-21T08:55:10Z",
+     "name": "noamzamir.com",
+     "nameWithOwner": "Yarden-zamir/noamzamir.com",
+     "recent": 23,
+     "releases": {
+      "totalCount": 0
+     },
+     "stargazerCount": 1
+    },
+    {
+     "commits": 27,
+     "createdAt": "2026-12-18T18:03:23Z",
+     "description": "Tal Raz — A Jewel of a Tour in Wadi Ara (kitshn Active Site)",
+     "homepageUrl": null,
+     "isArchived": false,
+     "isFork": false,
+     "last": "2026-12-21T09:01:04Z",
+     "name": "tal-raz.com",
+     "nameWithOwner": "Yarden-zamir/tal-raz.com",
+     "recent": 27,
+     "releases": {
+      "totalCount": 0
+     },
+     "stargazerCount": 1
+    },
+    {
+     "commits": 16,
+     "createdAt": "2026-12-18T18:27:22Z",
+     "description": "Zero-dependency schema-driven CMS core, widgets, and full-featured content editor for kitshn Active Sites",
+     "homepageUrl": null,
+     "isArchived": false,
+     "isFork": false,
+     "last": "2026-12-21T08:18:31Z",
+     "name": "kitshn-cms",
+     "nameWithOwner": "Yarden-zamir/kitshn-cms",
+     "recent": 16,
+     "releases": {
+      "totalCount": 0
+     },
+     "stargazerCount": 1
+    },
+    {
+     "commits": 13,
+     "createdAt": "2026-12-18T20:24:40Z",
+     "description": "מרבד ירוק ואדי עארה — Green Tapestry Wadi Ara tourism association site on kitshn",
+     "homepageUrl": null,
+     "isArchived": false,
+     "isFork": false,
+     "last": "2026-12-21T09:05:32Z",
+     "name": "wadiara.org.il",
+     "nameWithOwner": "Yarden-zamir/wadiara.org.il",
+     "recent": 13,
+     "releases": {
+      "totalCount": 0
+     },
+     "stargazerCount": 1
+    },
+    {
+     "commits": 10,
+     "createdAt": "2026-12-18T20:54:30Z",
+     "description": "South Island NZ trip plan: an installable app with offline Topo50 maps, DOC tracks and campsites",
+     "homepageUrl": "https://nz-south-island.yarden-zamir.com",
+     "isArchived": false,
+     "isFork": false,
+     "last": "2026-12-18T23:23:45Z",
+     "name": "nz-south-island",
+     "nameWithOwner": "Yarden-zamir/nz-south-island",
+     "recent": 10,
+     "releases": {
+      "totalCount": 1
+     },
+     "stargazerCount": 1
+    },
+    {
+     "commits": 5,
+     "createdAt": "2026-12-20T19:12:28Z",
+     "description": "Fast macOS Dock management CLI and Tinycast extension",
+     "homepageUrl": null,
+     "isArchived": false,
+     "isFork": false,
+     "last": "2026-12-24T13:14:22Z",
+     "name": "dockctl",
+     "nameWithOwner": "Yarden-zamir/dockctl",
+     "recent": 5,
+     "releases": {
+      "totalCount": 0
+     },
+     "stargazerCount": 1
+    },
+    {
+     "commits": 85,
+     "createdAt": "2026-12-24T20:28:59Z",
+     "description": "Two LLMs fight as 3D stickmen. Your prompt is the fighter. Winner gets the Big Cheese.",
+     "homepageUrl": "https://stickfight.yarden-zamir.com",
+     "isArchived": false,
+     "isFork": false,
+     "last": "2026-12-26T07:23:59Z",
+     "name": "stickfight",
+     "nameWithOwner": "Yarden-zamir/stickfight",
+     "recent": 85,
+     "releases": {
+      "totalCount": 0
+     },
+     "stargazerCount": 0
+    },
+    {
+     "commits": 4,
+     "createdAt": "2026-12-25T19:47:20Z",
+     "description": "An email starts an agent in T3 Code. Cloudflare Email Routing, one Worker, no polling.",
+     "homepageUrl": null,
+     "isArchived": false,
+     "isFork": false,
+     "last": "2026-12-25T19:54:54Z",
+     "name": "email-to-agent",
+     "nameWithOwner": "Yarden-zamir/email-to-agent",
+     "recent": 4,
+     "releases": {
+      "totalCount": 0
+     },
+     "stargazerCount": 0
+    },
+    {
+     "commits": 2343,
+     "createdAt": "2021-08-16T10:56:48Z",
+     "description": "Create: Prepare to Dye an opinionated, minimalistic modpack centered around complex and interesting automation.",
+     "homepageUrl": "",
+     "isArchived": false,
+     "isFork": false,
+     "last": "2026-03-05T19:07:59Z",
+     "name": "Create-Prepare-to-Dye",
+     "nameWithOwner": "game-design-driven/Create-Prepare-to-Dye",
+     "recent": 0,
+     "releases": {
+      "totalCount": 996
+     },
+     "stargazerCount": 29
+    },
+    {
+     "commits": 41,
+     "createdAt": "2023-12-27T00:54:10Z",
+     "description": "Create: Prepare to Dye Plus",
+     "homepageUrl": null,
+     "isArchived": false,
+     "isFork": false,
+     "last": "2024-02-03T13:07:13Z",
+     "name": "ptdye-plus",
+     "nameWithOwner": "game-design-driven/ptdye-plus",
+     "recent": 0,
+     "releases": {
+      "totalCount": 29
+     },
+     "stargazerCount": 1
+    },
+    {
+     "commits": 0,
+     "createdAt": "2024-01-03T11:51:24Z",
+     "description": "test repo to see if org is useful",
+     "homepageUrl": null,
+     "isArchived": false,
+     "isFork": false,
+     "last": "",
+     "name": "test",
+     "nameWithOwner": "game-design-driven/test",
+     "recent": 0,
+     "releases": {
+      "totalCount": 0
+     },
+     "stargazerCount": 0
+    },
+    {
+     "commits": 43,
+     "createdAt": "2024-11-18T15:10:45Z",
+     "description": null,
+     "homepageUrl": null,
+     "isArchived": false,
+     "isFork": false,
+     "last": "2026-02-18T19:05:17Z",
+     "name": "ItemConverter",
+     "nameWithOwner": "game-design-driven/ItemConverter",
+     "recent": 0,
+     "releases": {
+      "totalCount": 8
+     },
+     "stargazerCount": 1
+    },
+    {
+     "commits": 20,
+     "createdAt": "2025-12-22T06:22:33Z",
+     "description": "Hold a key to quickly change items in hotbar with items in inventory",
+     "homepageUrl": null,
+     "isArchived": false,
+     "isFork": false,
+     "last": "2026-01-29T08:03:52Z",
+     "name": "ColumnQuickSwap",
+     "nameWithOwner": "game-design-driven/ColumnQuickSwap",
+     "recent": 0,
+     "releases": {
+      "totalCount": 4
+     },
+     "stargazerCount": 1
+    },
+    {
+     "commits": 42,
+     "createdAt": "2025-12-22T15:49:48Z",
+     "description": "Addon to tooltipsreforged that adds support for showing tags and wares trade info",
+     "homepageUrl": "",
+     "isArchived": false,
+     "isFork": false,
+     "last": "2026-02-02T06:30:14Z",
+     "name": "TooltipsReforgedDyed",
+     "nameWithOwner": "game-design-driven/TooltipsReforgedDyed",
+     "recent": 0,
+     "releases": {
+      "totalCount": 8
+     },
+     "stargazerCount": 0
+    },
+    {
+     "commits": 35,
+     "createdAt": "2025-12-23T15:03:22Z",
+     "description": "Add a bauble to replace inventory with me system",
+     "homepageUrl": null,
+     "isArchived": false,
+     "isFork": false,
+     "last": "2026-01-29T08:30:02Z",
+     "name": "ae2-personal-me-system",
+     "nameWithOwner": "game-design-driven/ae2-personal-me-system",
+     "recent": 0,
+     "releases": {
+      "totalCount": 8
+     },
+     "stargazerCount": 0
+    },
+    {
+     "commits": 2662,
+     "createdAt": "2025-12-24T11:26:45Z",
+     "description": "Create: Prepare to Dye an opinionated modpack centered around complex and interesting automation",
+     "homepageUrl": "",
+     "isArchived": false,
+     "isFork": false,
+     "last": "2026-07-05T19:01:24Z",
+     "name": "Create-Prepare-to-Dye-2",
+     "nameWithOwner": "game-design-driven/Create-Prepare-to-Dye-2",
+     "recent": 0,
+     "releases": {
+      "totalCount": 89
+     },
+     "stargazerCount": 3
+    },
+    {
+     "commits": 2,
+     "createdAt": "2026-01-07T08:12:05Z",
+     "description": null,
+     "homepageUrl": null,
+     "isArchived": false,
+     "isFork": false,
+     "last": "2026-01-07T08:12:24Z",
+     "name": ".github",
+     "nameWithOwner": "game-design-driven/.github",
+     "recent": 0,
+     "releases": {
+      "totalCount": 0
+     },
+     "stargazerCount": 0
+    },
+    {
+     "commits": 62,
+     "createdAt": "2026-01-11T10:54:52Z",
+     "description": null,
+     "homepageUrl": null,
+     "isArchived": false,
+     "isFork": false,
+     "last": "2026-01-31T19:01:32Z",
+     "name": "sim-chat",
+     "nameWithOwner": "game-design-driven/sim-chat",
+     "recent": 0,
+     "releases": {
+      "totalCount": 11
+     },
+     "stargazerCount": 0
+    },
+    {
+     "commits": 19,
+     "createdAt": "2026-01-16T10:05:26Z",
+     "description": null,
+     "homepageUrl": null,
+     "isArchived": false,
+     "isFork": false,
+     "last": "2026-01-29T08:12:30Z",
+     "name": "mod-release-workflow",
+     "nameWithOwner": "game-design-driven/mod-release-workflow",
+     "recent": 0,
+     "releases": {
+      "totalCount": 0
+     },
+     "stargazerCount": 0
+    },
+    {
+     "commits": 2373,
+     "createdAt": "2026-11-11T15:55:37Z",
+     "description": "Cosmoteer career mod: stolen corporate tech, rising heat, FTL-length runs",
+     "homepageUrl": null,
+     "isArchived": false,
+     "isFork": false,
+     "last": "2026-12-22T12:22:59Z",
+     "name": "cosmoteer-hot-cargo",
+     "nameWithOwner": "game-design-driven/cosmoteer-hot-cargo",
+     "recent": 2373,
+     "releases": {
+      "totalCount": 408
+     },
+     "stargazerCount": 1
+    },
+    {
+     "commits": 291,
+     "createdAt": "2026-11-23T07:23:55Z",
+     "description": "Reflowable EPUB 3 and a continuous web edition built from it. Synthetic placeholder content.",
+     "homepageUrl": null,
+     "isArchived": false,
+     "isFork": false,
+     "last": "2026-12-11T11:49:40Z",
+     "name": "epub-web-edition",
+     "nameWithOwner": "game-design-driven/epub-web-edition",
+     "recent": 291,
+     "releases": {
+      "totalCount": 0
+     },
+     "stargazerCount": 0
+    }
+   ],
+   "website": "yarden-zamir.com",
+   "weeks": [
+    [
+     "2025-12-21",
+     214
+    ],
+    [
+     "2025-12-28",
+     113
+    ],
+    [
+     "2026-01-04",
+     70
+    ],
+    [
+     "2026-01-11",
+     209
+    ],
+    [
+     "2026-01-18",
+     32
+    ],
+    [
+     "2026-01-25",
+     51
+    ],
+    [
+     "2026-02-01",
+     26
+    ],
+    [
+     "2026-02-08",
+     33
+    ],
+    [
+     "2026-02-15",
+     65
+    ],
+    [
+     "2026-02-22",
+     31
+    ],
+    [
+     "2026-03-01",
+     19
+    ],
+    [
+     "2026-03-08",
+     8
+    ],
+    [
+     "2026-03-15",
+     39
+    ],
+    [
+     "2026-03-22",
+     6
+    ],
+    [
+     "2026-03-29",
+     8
+    ],
+    [
+     "2026-04-05",
+     25
+    ],
+    [
+     "2026-04-12",
+     42
+    ],
+    [
+     "2026-04-19",
+     15
+    ],
+    [
+     "2026-04-26",
+     3
+    ],
+    [
+     "2026-05-03",
+     510
+    ],
+    [
+     "2026-05-10",
+     31
+    ],
+    [
+     "2026-05-17",
+     18
+    ],
+    [
+     "2026-05-24",
+     68
+    ],
+    [
+     "2026-05-31",
+     38
+    ],
+    [
+     "2026-06-07",
+     57
+    ],
+    [
+     "2026-06-14",
+     41
+    ],
+    [
+     "2026-06-21",
+     76
+    ],
+    [
+     "2026-06-28",
+     261
+    ],
+    [
+     "2026-07-05",
+     95
+    ],
+    [
+     "2026-07-12",
+     81
+    ],
+    [
+     "2026-07-19",
+     79
+    ],
+    [
+     "2026-07-26",
+     144
+    ],
+    [
+     "2026-08-02",
+     266
+    ],
+    [
+     "2026-08-09",
+     102
+    ],
+    [
+     "2026-08-16",
+     132
+    ],
+    [
+     "2026-08-23",
+     95
+    ],
+    [
+     "2026-08-30",
+     72
+    ],
+    [
+     "2026-09-06",
+     120
+    ],
+    [
+     "2026-09-13",
+     3
+    ],
+    [
+     "2026-09-20",
+     0
+    ],
+    [
+     "2026-09-27",
+     247
+    ],
+    [
+     "2026-10-04",
+     844
+    ],
+    [
+     "2026-10-11",
+     600
+    ],
+    [
+     "2026-10-18",
+     591
+    ],
+    [
+     "2026-10-25",
+     1573
+    ],
+    [
+     "2026-11-01",
+     579
+    ],
+    [
+     "2026-11-08",
+     1881
+    ],
+    [
+     "2026-11-15",
+     766
+    ],
+    [
+     "2026-11-22",
+     1830
+    ],
+    [
+     "2026-11-29",
+     1405
+    ],
+    [
+     "2026-12-06",
+     702
+    ],
+    [
+     "2026-12-13",
+     821
+    ],
+    [
+     "2026-12-20",
+     1352
+    ]
+   ]
+  }
+ },
+ "kitshn": {
+  "at": "2026-12-26T08:22:16Z",
+  "data": [
+   "apk.yarden-zamir.com",
+   "books.yarden-zamir.com",
+   "brew.yarden-zamir.com",
+   "climbing-old.yarden-zamir.com",
+   "climbing.yarden-zamir.com",
+   "cv.yarden-zamir.com",
+   "degreesearch.yarden-zamir.com",
+   "dive.yarden-zamir.com",
+   "edgework.yarden-zamir.com",
+   "eli-raz.yarden-zamir.com",
+   "epub-web-edition.yarden-zamir.com",
+   "florb-packs.yarden-zamir.com",
+   "florb.yarden-zamir.com",
+   "free-oracle-vps.yarden-zamir.com",
+   "gr52.yarden-zamir.com",
+   "groceries.yarden-zamir.com",
+   "hanukkah.yarden-zamir.com",
+   "hot-cargo-features.yarden-zamir.com",
+   "kitshn-site.yarden-zamir.com",
+   "kitshn.com",
+   "knesset.yarden-zamir.com",
+   "media.yarden-zamir.com",
+   "model-orchestration.yarden-zamir.com",
+   "money.yarden-zamir.com",
+   "municipal-shekel.yarden-zamir.com",
+   "news.yarden-zamir.com",
+   "nimble-comet-55.yarden-zamir.com",
+   "noamzamir.com",
+   "noamzamir.yarden-zamir.com",
+   "nz-south-island.yarden-zamir.com",
+   "onion-climbers.com",
+   "posthog-duckdb.yarden-zamir.com",
+   "prints.yarden-zamir.com",
+   "psychometric-formulas.yarden-zamir.com",
+   "redcanyon.yarden-zamir.com",
+   "riffle.yarden-zamir.com",
+   "stickfight.yarden-zamir.com",
+   "stremio-subtitles.yarden-zamir.com",
+   "tal-raz.com",
+   "tal-raz.yarden-zamir.com",
+   "the-riffle.yarden-zamir.com",
+   "tick3d.yarden-zamir.com",
+   "wadiara.yarden-zamir.com",
+   "www.yarden-zamir.com",
+   "yam2yam.yarden-zamir.com"
+  ]
+ },
+ "modrinth": {
+  "at": "2026-12-26T08:22:16Z",
+  "data": {
+   "ae2-personal-me-system": {
+    "description": "provides a wearable personal terminal that replaces your inventory key",
+    "downloads": 824,
+    "own": true,
+    "project_type": "mod",
+    "source_url": null,
+    "title": "ae2-personal-me-system"
+   },
+   "column-quick-swap": {
+    "description": "Quickly swap items between your hotbar and the inventory column above it",
+    "downloads": 747,
+    "own": true,
+    "project_type": "mod",
+    "source_url": null,
+    "title": "Column-Quick-Swap"
+   },
+   "create-prepare-to-dye": {
+    "description": "An opinionated new take on automation based gameplay",
+    "downloads": 57498,
+    "own": true,
+    "project_type": "modpack",
+    "source_url": "https://github.com/game-design-driven/Create-Prepare-to-Dye",
+    "title": "Create Prepare to Dye"
+   },
+   "create-prepare-to-dye-2": {
+    "description": "complex and interesting automation",
+    "downloads": 2058,
+    "own": true,
+    "project_type": "modpack",
+    "source_url": "https://github.com/game-design-driven/Create-Prepare-to-Dye-2",
+    "title": "Create Prepare to Dye-2"
+   },
+   "item-converter": {
+    "description": "A key to convert the items to another one",
+    "downloads": 8951,
+    "own": false,
+    "project_type": "mod",
+    "source_url": "https://github.com/game-design-driven/ItemConverter",
+    "title": "Item Converter"
+   },
+   "ptdye-plus": {
+    "description": "A mod for the Create: Prepare to Dye modpack",
+    "downloads": 16300,
+    "own": false,
+    "project_type": "mod",
+    "source_url": "https://github.com/jasperalani/ptdye-plus",
+    "title": "Ptdye Plus"
+   },
+   "sim-chat": {
+    "description": "A chatclient inside minecraft with databack driven simulated conversations and dialog",
+    "downloads": 1257,
+    "own": true,
+    "project_type": "mod",
+    "source_url": null,
+    "title": "sim-chat"
+   },
+   "tooltipsreforgeddyed": {
+    "description": "Addon to tooltipsreforged that adds support for showing tags",
+    "downloads": 830,
+    "own": true,
+    "project_type": "mod",
+    "source_url": "https://github.com/game-design-driven/TooltipsReforgedDyed",
+    "title": "TooltipsReforgedDyed"
+   }
+  }
+ },
+ "releases": {
+  "at": "2026-12-26T08:22:16Z",
+  "data": {
+   "Yarden-zamir/ProjectGear": 1999,
+   "Yarden-zamir/bookmarkctl": 7,
+   "Yarden-zamir/claude-proxy": 42,
+   "Yarden-zamir/gr52": 64,
+   "Yarden-zamir/issuegator": 1,
+   "Yarden-zamir/kitshn": 13218,
+   "Yarden-zamir/navgator": 38,
+   "Yarden-zamir/nz-south-island": 53,
+   "Yarden-zamir/palindromeClient": 31,
+   "Yarden-zamir/sessiongator": 1,
+   "Yarden-zamir/tick3d": 55,
+   "game-design-driven/ColumnQuickSwap": 9,
+   "game-design-driven/Create-Prepare-to-Dye": 6938,
+   "game-design-driven/Create-Prepare-to-Dye-2": 173,
+   "game-design-driven/ItemConverter": 26,
+   "game-design-driven/TooltipsReforgedDyed": 38,
+   "game-design-driven/ae2-personal-me-system": 9,
+   "game-design-driven/cosmoteer-hot-cargo": 580,
+   "game-design-driven/ptdye-plus": 75,
+   "game-design-driven/sim-chat": 18
+  }
+ },
+ "sites": {
+  "at": "2026-12-26T08:22:16Z",
+  "data": {
+   "3tees.yarden-zamir.com": {
+    "live": true,
+    "since": "2025-04-28",
+    "title": "voice-quad-checkers-arena"
+   },
+   "apk.yarden-zamir.com": {
+    "live": true,
+    "since": "2026-12-26",
+    "title": "T3 Code fork Android builds"
+   },
+   "books.yarden-zamir.com": {
+    "live": true,
+    "since": "2026-12-26",
+    "title": "Institutions With Inertia"
+   },
+   "brew.yarden-zamir.com": {
+    "live": true,
+    "since": "2023-02-25",
+    "title": "Yarden's Homebrew tap"
+   },
+   "cale.yarden-zamir.com": {
+    "live": false,
+    "since": "2025-08-13",
+    "title": "cale.yarden-zamir.com"
+   },
+   "changelorg.yarden-zamir.com": {
+    "live": false,
+    "since": "2026-07-08",
+    "title": "changelorg.yarden-zamir.com"
+   },
+   "climbing.yarden-zamir.com": {
+    "live": false,
+    "since": "2025-06-10",
+    "title": "Onion Climbers"
+   },
+   "cv.yarden-zamir.com": {
+    "live": true,
+    "since": "2022-11-21",
+    "title": "cv.yarden-zamir.com"
+   },
+   "degreesearch.yarden-zamir.com": {
+    "live": true,
+    "since": "2026-10-04",
+    "title": "איזה תואר להנדסה"
+   },
+   "dive.yarden-zamir.com": {
+    "live": true,
+    "since": "2026-12-26",
+    "title": "נדיר · משחק טריוויה יומי בעברית"
+   },
+   "edgework.yarden-zamir.com": {
+    "live": true,
+    "since": "2026-12-26",
+    "title": "Character builder · Edgework"
+   },
+   "eli-raz.yarden-zamir.com": {
+    "live": true,
+    "since": "2026-12-26",
+    "title": "אלי רז חוקר הבולענים · אלי רז"
+   },
+   "florb-packs.yarden-zamir.com": {
+    "live": false,
+    "since": "2026-12-26",
+    "title": "florb-packs.yarden-zamir.com"
+   },
+   "florb.yarden-zamir.com": {
+    "live": true,
+    "since": "2026-12-26",
+    "title": "Florb Launcher 4.3"
+   },
+   "free-oracle-vps.yarden-zamir.com": {
+    "live": true,
+    "since": "2026-10-20",
+    "title": "Free Oracle VPS: 4 cores, 24 GB RAM, $0"
+   },
+   "fzf.yarden-zamir.com": {
+    "live": true,
+    "since": "2025-04-28",
+    "title": "fuzzy-finder-vision"
+   },
+   "gr52.yarden-zamir.com": {
+    "live": true,
+    "since": "2026-09-04",
+    "title": "GR52 + אוהל"
+   },
+   "groceries.yarden-zamir.com": {
+    "live": true,
+    "since": "2026-12-26",
+    "title": "הסל השבועי"
+   },
+   "hanukkah.yarden-zamir.com": {
+    "live": true,
+    "since": "2026-12-26",
+    "title": "חידון חנוכה"
+   },
+   "hot-cargo-features.yarden-zamir.com": {
+    "live": true,
+    "since": "2026-12-26",
+    "title": "Hot Cargo Features"
+   },
+   "kitshn-site.yarden-zamir.com": {
+    "live": false,
+    "since": "2026-12-26",
+    "title": "kitshn: put your projects online with a drag and drop"
+   },
+   "kitshn.com": {
+    "live": true,
+    "since": "2026-05-28",
+    "title": "kitshn: put your projects online with a drag and drop"
+   },
+   "knesset.yarden-zamir.com": {
+    "live": true,
+    "since": "2026-12-26",
+    "title": "הכנסת שלא רואים · נתוני כנסת פתוחה 2003–2026"
+   },
+   "media.yarden-zamir.com": {
+    "live": true,
+    "since": "2026-12-26",
+    "title": "Films by Yarden Zamir"
+   },
+   "model-orchestration.yarden-zamir.com": {
+    "live": true,
+    "since": "2026-12-26",
+    "title": "Modern AI model orchestration · Yarden Zamir"
+   },
+   "money.yarden-zamir.com": {
+    "live": true,
+    "since": "2026-07-29",
+    "title": "money — budget"
+   },
+   "municipal-shekel.yarden-zamir.com": {
+    "live": false,
+    "since": "2026-12-26",
+    "title": "municipal-shekel.yarden-zamir.com"
+   },
+   "n8n.yarden-zamir.com": {
+    "live": false,
+    "since": "2024-05-22",
+    "title": "n8n.yarden-zamir.com"
+   },
+   "news.yarden-zamir.com": {
+    "live": true,
+    "since": "2026-10-13",
+    "title": "The Riffle · Vol. 1 · No. 11 · 19 December 2026"
+   },
+   "noamzamir.com": {
+    "live": true,
+    "since": "2026-12-18",
+    "title": "נועם זמיר — להפוך את הבית שלכם לבית אמיתי"
+   },
+   "noamzamir.yarden-zamir.com": {
+    "live": false,
+    "since": "2026-12-26",
+    "title": "נועם זמיר — להפוך את הבית שלכם לבית אמיתי"
+   },
+   "nz-south-island.yarden-zamir.com": {
+    "live": true,
+    "since": "2026-12-18",
+    "title": "האי הדרומי: טרקים וריצות"
+   },
+   "onion-climbers.com": {
+    "live": true,
+    "since": "2025-06-10",
+    "title": "Onion Climbers"
+   },
+   "posthog-duckdb.yarden-zamir.com": {
+    "live": true,
+    "since": "2026-12-26",
+    "title": "PostHog Leaves DuckDB"
+   },
+   "prepare-to-dye.yarden-zamir.com": {
+    "live": false,
+    "since": "2025-12-24",
+    "title": "prepare-to-dye.yarden-zamir.com"
+   },
+   "prints.yarden-zamir.com": {
+    "live": true,
+    "since": "2026-12-26",
+    "title": "Print Lab · Yarden Zamir"
+   },
+   "psychometric-formulas.yarden-zamir.com": {
+    "live": true,
+    "since": "2026-12-26",
+    "title": "דף נוסחאות פסיכומטרי"
+   },
+   "psychometric.yarden-zamir.com": {
+    "live": true,
+    "since": "2026-10-17",
+    "title": "פסיכו־דו־קרב"
+   },
+   "redcanyon.yarden-zamir.com": {
+    "live": true,
+    "since": "2026-12-26",
+    "title": "הקניון האדום: גיאולוגיה"
+   },
+   "riffle.yarden-zamir.com": {
+    "live": true,
+    "since": "2026-07-08",
+    "title": "Riffle"
+   },
+   "stickfight.yarden-zamir.com": {
+    "live": true,
+    "since": "2026-12-24",
+    "title": "The Big Cheese"
+   },
+   "stremio-subtitles.yarden-zamir.com": {
+    "live": true,
+    "since": "2026-11-11",
+    "title": "Subtitle Translator"
+   },
+   "tal-raz.com": {
+    "live": true,
+    "since": "2026-12-18",
+    "title": "טל רז — תכשיט של טיול | ואדי עארה מזוית אחרת — מפגש בין נוף, אומנויות ותרבויות"
+   },
+   "tal-raz.yarden-zamir.com": {
+    "live": false,
+    "since": "2026-12-26",
+    "title": "טל רז — תכשיט של טיול | ואדי עארה מזוית אחרת — מפגש בין נוף, אומנויות ותרבויות"
+   },
+   "the-riffle.yarden-zamir.com": {
+    "live": false,
+    "since": "2026-10-16",
+    "title": "The Riffle · Vol. 1 · No. 11 · 19 December 2026"
+   },
+   "tick3d.yarden-zamir.com": {
+    "live": true,
+    "since": "2026-10-04",
+    "title": "tick3d · 3D tic-tac-toe"
+   },
+   "wadiara.yarden-zamir.com": {
+    "live": true,
+    "since": "2026-12-26",
+    "title": "מרבד ירוק — ואדי עארה | מארג של אנשים, תרבויות ונופים"
+   },
+   "www.onion-climbers.com": {
+    "live": false,
+    "since": "2026-09-29",
+    "title": "www.onion-climbers.com"
+   },
+   "www.yarden-zamir.com": {
+    "live": true,
+    "since": "2022-11-21",
+    "title": "an open sourced mind🧠"
+   },
+   "yam2yam.yarden-zamir.com": {
+    "live": true,
+    "since": "2026-09-07",
+    "title": "Sea to Sea Dossier"
+   }
+  }
+ },
+ "tap": {
+  "at": "2026-12-26T08:22:16Z",
+  "data": [
+   {
+    "desc": "Browse, search, and resume Claude Code and opencode sessions with fzf",
+    "name": "aism",
+    "updatedAt": "2026-07-03T18:36:49Z",
+    "version": "v0.1.4"
+   },
+   {
+    "desc": "Control Chrome bookmarks through a local FastAPI queue and CLI",
+    "name": "bookmarkctl",
+    "updatedAt": "2026-07-06T17:37:45+03:00",
+    "version": "v0.2.0"
+   },
+   {
+    "desc": "Call and watch MCP tools through Claude Code, with no model call",
+    "name": "claude-mcp-call",
+    "updatedAt": "2026-12-24T16:45:28Z",
+    "version": "v1.2.1"
+   },
+   {
+    "desc": "Plugin manager for people who don't like plugin managers",
+    "name": "gh-source",
+    "updatedAt": "2026-12-20T08:48:35Z",
+    "version": "v2.1.0"
+   },
+   {
+    "desc": "Rust TUI GitHub issue explorer for the current repository",
+    "name": "issuegator",
+    "updatedAt": "2026-07-27T07:26:50Z",
+    "version": "v0.2.0"
+   },
+   {
+    "desc": "Small VPS deployment system for GitHub repos",
+    "name": "kitshn1",
+    "updatedAt": "2026-10-27T10:03:40Z",
+    "version": "v0.10.1"
+   },
+   {
+    "desc": "Rust TUI project navigator with Git worktree and preview support",
+    "name": "navgator",
+    "updatedAt": "2026-12-25T09:38:33Z",
+    "version": "v0.13.1"
+   },
+   {
+    "desc": "Rust TUI browser for AI coding sessions",
+    "name": "sessiongator",
+    "updatedAt": "2026-10-15T17:23:32Z",
+    "version": "v2.0.0"
+   },
+   {
+    "desc": "Wait for Slack replies, reactions, DMs and mentions with no model calls",
+    "name": "watch-slack",
+    "updatedAt": "2026-12-08T09:17:15+02:00",
+    "version": "v0.2.1"
+   },
+   {
+    "desc": "Generates 'wraps' for functions in any language using 'processors'",
+    "name": "wrap",
+    "updatedAt": "2026-07-03T18:36:43Z",
+    "version": "v0.2.95"
+   },
+   {
+    "desc": "Zsh completions for act (for github)",
+    "name": "zsh-act-completion",
+    "updatedAt": "2026-07-03T18:16:03Z",
+    "version": "v0.0.34"
+   },
+   {
+    "desc": "Launcher with native per-keyboard remapping",
+    "name": "tinycast-fork",
+    "updatedAt": "2026-12-25T18:45:47+02:00",
+    "version": "0.19.1,35.3,5770433"
+   }
+  ]
+ }
+}
