@@ -11,6 +11,7 @@ permissions:
   contents: write # commits the page
   issues: write # reports old numbers
   actions: write # keeps the schedule on
+  id-token: write # proves to kitshn which repository asks, so kitshn needs no key
 
 concurrency: { group: "profile-${{ github.ref }}" }
 

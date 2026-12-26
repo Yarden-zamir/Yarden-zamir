@@ -1,18 +1,27 @@
 {
  "curseforge": {
-  "at": "2026-12-25T17:01:36Z",
+  "at": "2026-12-26T08:08:50Z",
   "data": {
    "ae2-personal-me-system": 395,
    "columnquickswap": 146,
-   "create-prepare-to-dye": 56888,
+   "create-prepare-to-dye": 56893,
    "sim-chat": 233,
    "tooltipsreforgeddyed": 405
   }
  },
  "github": {
-  "at": "2026-12-25T17:01:36Z",
+  "at": "2026-12-26T08:08:50Z",
   "data": {
-   "contributions": 16405,
+   "contributions": 16483,
+   "name": "Yarden zamir",
+   "numbers": {
+    "commits": 7750,
+    "contributed_to": 94,
+    "followers": 17,
+    "issues": 1073,
+    "pull_requests": 4831,
+    "reviews": 16
+   },
    "repos": [
     {
      "commits": 376,
@@ -24,13 +33,11 @@
      "last": "2023-06-04T10:17:24Z",
      "name": "ProjectGear",
      "nameWithOwner": "Yarden-zamir/ProjectGear",
-     "primaryLanguage": {
-      "name": "ZenScript"
-     },
      "recent": 0,
      "releases": {
       "totalCount": 52
-     }
+     },
+     "stargazerCount": 20
     },
     {
      "commits": 30,
@@ -42,13 +49,11 @@
      "last": "2023-10-15T07:03:57Z",
      "name": "General-purpose-modular-bot",
      "nameWithOwner": "Yarden-zamir/General-purpose-modular-bot",
-     "primaryLanguage": {
-      "name": "Java"
-     },
      "recent": 0,
      "releases": {
       "totalCount": 0
-     }
+     },
+     "stargazerCount": 3
     },
     {
      "commits": 1,
@@ -60,11 +65,11 @@
      "last": "",
      "name": "ARGcontroller",
      "nameWithOwner": "Yarden-zamir/ARGcontroller",
-     "primaryLanguage": null,
      "recent": 1,
      "releases": {
       "totalCount": 0
-     }
+     },
+     "stargazerCount": 1
     },
     {
      "commits": 2,
@@ -76,13 +81,11 @@
      "last": "2022-01-18T09:27:14Z",
      "name": "CapitalisticSpaceCompany",
      "nameWithOwner": "Yarden-zamir/CapitalisticSpaceCompany",
-     "primaryLanguage": {
-      "name": "ZenScript"
-     },
      "recent": 1,
      "releases": {
       "totalCount": 0
-     }
+     },
+     "stargazerCount": 2
     },
     {
      "commits": 1,
@@ -94,13 +97,11 @@
      "last": "",
      "name": "utilityBot",
      "nameWithOwner": "Yarden-zamir/utilityBot",
-     "primaryLanguage": {
-      "name": "Java"
-     },
      "recent": 1,
      "releases": {
       "totalCount": 0
-     }
+     },
+     "stargazerCount": 1
     },
     {
      "commits": 1,
@@ -112,13 +113,11 @@
      "last": "",
      "name": "EconomySym",
      "nameWithOwner": "Yarden-zamir/EconomySym",
-     "primaryLanguage": {
-      "name": "Java"
-     },
      "recent": 1,
      "releases": {
       "totalCount": 0
-     }
+     },
+     "stargazerCount": 1
     },
     {
      "commits": 0,
@@ -130,13 +129,11 @@
      "last": "",
      "name": "KubeJS",
      "nameWithOwner": "Yarden-zamir/KubeJS",
-     "primaryLanguage": {
-      "name": "Java"
-     },
      "recent": 0,
      "releases": {
       "totalCount": 0
-     }
+     },
+     "stargazerCount": 0
     },
     {
      "commits": 0,
@@ -148,13 +145,11 @@
      "last": "",
      "name": "SevTech-Ages",
      "nameWithOwner": "Yarden-zamir/SevTech-Ages",
-     "primaryLanguage": {
-      "name": "ZenScript"
-     },
      "recent": 0,
      "releases": {
       "totalCount": 0
-     }
+     },
+     "stargazerCount": 0
     },
     {
      "commits": 3,
@@ -166,13 +161,11 @@
      "last": "2021-11-04T14:45:03Z",
      "name": "githubDiscord-bridge.Kt",
      "nameWithOwner": "Yarden-zamir/githubDiscord-bridge.Kt",
-     "primaryLanguage": {
-      "name": "Kotlin"
-     },
      "recent": 1,
      "releases": {
       "totalCount": 0
-     }
+     },
+     "stargazerCount": 2
     },
     {
      "commits": 0,
@@ -184,13 +177,11 @@
      "last": "",
      "name": "obsidian-file-link",
      "nameWithOwner": "Yarden-zamir/obsidian-file-link",
-     "primaryLanguage": {
-      "name": "TypeScript"
-     },
      "recent": 0,
      "releases": {
       "totalCount": 0
-     }
+     },
+     "stargazerCount": 0
     },
     {
      "commits": 4,
@@ -202,11 +193,11 @@
      "last": "2022-02-19T22:39:09Z",
      "name": "charcoal.publish",
      "nameWithOwner": "Yarden-zamir/charcoal.publish",
-     "primaryLanguage": null,
      "recent": 1,
      "releases": {
       "totalCount": 0
-     }
+     },
+     "stargazerCount": 1
     },
     {
      "commits": 41,
@@ -218,13 +209,11 @@
      "last": "2026-10-02T18:05:35Z",
      "name": "Yarden-zamir",
      "nameWithOwner": "Yarden-zamir/Yarden-zamir",
-     "primaryLanguage": {
-      "name": "JavaScript"
-     },
      "recent": 6,
      "releases": {
       "totalCount": 0
-     }
+     },
+     "stargazerCount": 1
     },
     {
      "commits": 2,
@@ -236,13 +225,11 @@
      "last": "2022-01-18T09:15:52Z",
      "name": "battletrack",
      "nameWithOwner": "Yarden-zamir/battletrack",
-     "primaryLanguage": {
-      "name": "Kotlin"
-     },
      "recent": 1,
      "releases": {
       "totalCount": 0
-     }
+     },
+     "stargazerCount": 1
     },
     {
      "commits": 10,
@@ -254,13 +241,11 @@
      "last": "2022-02-20T02:02:15Z",
      "name": "Old-projects",
      "nameWithOwner": "Yarden-zamir/Old-projects",
-     "primaryLanguage": {
-      "name": "Java"
-     },
      "recent": 1,
      "releases": {
       "totalCount": 0
-     }
+     },
+     "stargazerCount": 1
     },
     {
      "commits": 106,
@@ -272,13 +257,11 @@
      "last": "2023-03-19T13:16:06Z",
      "name": "palindromeRestApi",
      "nameWithOwner": "Yarden-zamir/palindromeRestApi",
-     "primaryLanguage": {
-      "name": "Shell"
-     },
      "recent": 0,
      "releases": {
       "totalCount": 0
-     }
+     },
+     "stargazerCount": 1
     },
     {
      "commits": 6,
@@ -290,13 +273,11 @@
      "last": "2022-03-24T10:43:40Z",
      "name": "palindromeClient",
      "nameWithOwner": "Yarden-zamir/palindromeClient",
-     "primaryLanguage": {
-      "name": "Kotlin"
-     },
      "recent": 0,
      "releases": {
       "totalCount": 2
-     }
+     },
+     "stargazerCount": 1
     },
     {
      "commits": 1,
@@ -308,13 +289,11 @@
      "last": "2022-06-01T09:13:52Z",
      "name": "autocomplete",
      "nameWithOwner": "Yarden-zamir/autocomplete",
-     "primaryLanguage": {
-      "name": "TypeScript"
-     },
      "recent": 0,
      "releases": {
       "totalCount": 0
-     }
+     },
+     "stargazerCount": 0
     },
     {
      "commits": 2,
@@ -326,13 +305,11 @@
      "last": "2022-07-08T07:37:09Z",
      "name": "Rail.discord-py",
      "nameWithOwner": "Yarden-zamir/Rail.discord-py",
-     "primaryLanguage": {
-      "name": "Python"
-     },
      "recent": 0,
      "releases": {
       "totalCount": 0
-     }
+     },
+     "stargazerCount": 0
     },
     {
      "commits": 18,
@@ -344,13 +321,11 @@
      "last": "2025-05-26T12:15:09Z",
      "name": "rusty-umbrella",
      "nameWithOwner": "Yarden-zamir/rusty-umbrella",
-     "primaryLanguage": {
-      "name": "Rust"
-     },
      "recent": 1,
      "releases": {
       "totalCount": 0
-     }
+     },
+     "stargazerCount": 2
     },
     {
      "commits": 0,
@@ -362,13 +337,11 @@
      "last": "",
      "name": "openvscode-test",
      "nameWithOwner": "Yarden-zamir/openvscode-test",
-     "primaryLanguage": {
-      "name": "Dockerfile"
-     },
      "recent": 0,
      "releases": {
       "totalCount": 0
-     }
+     },
+     "stargazerCount": 0
     },
     {
      "commits": 523,
@@ -380,13 +353,11 @@
      "last": "2026-12-25T15:38:31Z",
      "name": "dotfiles",
      "nameWithOwner": "Yarden-zamir/dotfiles",
-     "primaryLanguage": {
-      "name": "Shell"
-     },
-     "recent": 190,
+     "recent": 183,
      "releases": {
       "totalCount": 0
-     }
+     },
+     "stargazerCount": 1
     },
     {
      "commits": 5,
@@ -398,13 +369,11 @@
      "last": "2022-11-08T18:27:02Z",
      "name": "Testing-devcontainer-stuff",
      "nameWithOwner": "Yarden-zamir/Testing-devcontainer-stuff",
-     "primaryLanguage": {
-      "name": "Dockerfile"
-     },
      "recent": 1,
      "releases": {
       "totalCount": 0
-     }
+     },
+     "stargazerCount": 0
     },
     {
      "commits": 54,
@@ -416,13 +385,11 @@
      "last": "2022-11-21T13:09:13Z",
      "name": "me-Mind-Stone",
      "nameWithOwner": "Yarden-zamir/me-Mind-Stone",
-     "primaryLanguage": {
-      "name": "JavaScript"
-     },
      "recent": 0,
      "releases": {
       "totalCount": 0
-     }
+     },
+     "stargazerCount": 1
     },
     {
      "commits": 385,
@@ -434,13 +401,11 @@
      "last": "2026-12-15T23:05:45Z",
      "name": "me",
      "nameWithOwner": "Yarden-zamir/me",
-     "primaryLanguage": {
-      "name": "TypeScript"
-     },
      "recent": 20,
      "releases": {
       "totalCount": 0
-     }
+     },
+     "stargazerCount": 5
     },
     {
      "commits": 183,
@@ -452,13 +417,11 @@
      "last": "2024-12-11T07:09:50Z",
      "name": "obsidian-zola-plus",
      "nameWithOwner": "Yarden-zamir/obsidian-zola-plus",
-     "primaryLanguage": {
-      "name": "SCSS"
-     },
      "recent": 0,
      "releases": {
       "totalCount": 0
-     }
+     },
+     "stargazerCount": 15
     },
     {
      "commits": 0,
@@ -470,13 +433,11 @@
      "last": "",
      "name": "obsidian-rich-links",
      "nameWithOwner": "Yarden-zamir/obsidian-rich-links",
-     "primaryLanguage": {
-      "name": "TypeScript"
-     },
      "recent": 0,
      "releases": {
       "totalCount": 0
-     }
+     },
+     "stargazerCount": 0
     },
     {
      "commits": 0,
@@ -488,13 +449,11 @@
      "last": "",
      "name": "obsidian-linter",
      "nameWithOwner": "Yarden-zamir/obsidian-linter",
-     "primaryLanguage": {
-      "name": "TypeScript"
-     },
      "recent": 0,
      "releases": {
       "totalCount": 0
-     }
+     },
+     "stargazerCount": 0
     },
     {
      "commits": 0,
@@ -506,13 +465,11 @@
      "last": "",
      "name": "kroniker",
      "nameWithOwner": "Yarden-zamir/kroniker",
-     "primaryLanguage": {
-      "name": "JavaScript"
-     },
      "recent": 0,
      "releases": {
       "totalCount": 0
-     }
+     },
+     "stargazerCount": 0
     },
     {
      "commits": 0,
@@ -524,13 +481,11 @@
      "last": "",
      "name": "ButtFish",
      "nameWithOwner": "Yarden-zamir/ButtFish",
-     "primaryLanguage": {
-      "name": "C#"
-     },
      "recent": 0,
      "releases": {
       "totalCount": 0
-     }
+     },
+     "stargazerCount": 0
     },
     {
      "commits": 0,
@@ -542,13 +497,11 @@
      "last": "",
      "name": "RonSijm.ModelRebindingFromRoute",
      "nameWithOwner": "Yarden-zamir/RonSijm.ModelRebindingFromRoute",
-     "primaryLanguage": {
-      "name": "C#"
-     },
      "recent": 0,
      "releases": {
       "totalCount": 0
-     }
+     },
+     "stargazerCount": 0
     },
     {
      "commits": 0,
@@ -560,13 +513,11 @@
      "last": "",
      "name": "JsonKnownTypes-custom-name-resolver",
      "nameWithOwner": "Yarden-zamir/JsonKnownTypes-custom-name-resolver",
-     "primaryLanguage": {
-      "name": "C#"
-     },
      "recent": 0,
      "releases": {
       "totalCount": 0
-     }
+     },
+     "stargazerCount": 0
     },
     {
      "commits": 0,
@@ -578,13 +529,11 @@
      "last": "",
      "name": "Algorithemic-Questions",
      "nameWithOwner": "Yarden-zamir/Algorithemic-Questions",
-     "primaryLanguage": {
-      "name": "Python"
-     },
      "recent": 0,
      "releases": {
       "totalCount": 0
-     }
+     },
+     "stargazerCount": 0
     },
     {
      "commits": 0,
@@ -596,13 +545,11 @@
      "last": "",
      "name": "docs",
      "nameWithOwner": "Yarden-zamir/docs",
-     "primaryLanguage": {
-      "name": "JavaScript"
-     },
      "recent": 0,
      "releases": {
       "totalCount": 0
-     }
+     },
+     "stargazerCount": 0
     },
     {
      "commits": 2,
@@ -614,13 +561,11 @@
      "last": "2022-12-27T13:43:31Z",
      "name": "github-runner-generator",
      "nameWithOwner": "Yarden-zamir/github-runner-generator",
-     "primaryLanguage": {
-      "name": "JavaScript"
-     },
      "recent": 0,
      "releases": {
       "totalCount": 0
-     }
+     },
+     "stargazerCount": 1
     },
     {
      "commits": 132,
@@ -632,13 +577,11 @@
      "last": "2026-07-16T15:39:18Z",
      "name": "WRAP",
      "nameWithOwner": "Yarden-zamir/WRAP",
-     "primaryLanguage": {
-      "name": "Python"
-     },
      "recent": 0,
      "releases": {
       "totalCount": 81
-     }
+     },
+     "stargazerCount": 3
     },
     {
      "commits": 0,
@@ -650,13 +593,11 @@
      "last": "",
      "name": "best-of-digital-gardens",
      "nameWithOwner": "Yarden-zamir/best-of-digital-gardens",
-     "primaryLanguage": {
-      "name": "Shell"
-     },
      "recent": 0,
      "releases": {
       "totalCount": 0
-     }
+     },
+     "stargazerCount": 0
     },
     {
      "commits": 277,
@@ -668,13 +609,11 @@
      "last": "2026-12-25T17:01:17Z",
      "name": "homebrew-tap",
      "nameWithOwner": "Yarden-zamir/homebrew-tap",
-     "primaryLanguage": {
-      "name": "HTML"
-     },
      "recent": 86,
      "releases": {
       "totalCount": 0
-     }
+     },
+     "stargazerCount": 1
     },
     {
      "commits": 0,
@@ -686,13 +625,11 @@
      "last": "",
      "name": "homebrew-datasette",
      "nameWithOwner": "Yarden-zamir/homebrew-datasette",
-     "primaryLanguage": {
-      "name": "Ruby"
-     },
      "recent": 0,
      "releases": {
       "totalCount": 0
-     }
+     },
+     "stargazerCount": 0
     },
     {
      "commits": 6,
@@ -704,13 +641,11 @@
      "last": "2023-03-13T15:29:19Z",
      "name": "vscode-infinite-workspace",
      "nameWithOwner": "Yarden-zamir/vscode-infinite-workspace",
-     "primaryLanguage": {
-      "name": "TypeScript"
-     },
      "recent": 0,
      "releases": {
       "totalCount": 0
-     }
+     },
+     "stargazerCount": 0
     },
     {
      "commits": 43,
@@ -722,13 +657,11 @@
      "last": "2026-12-20T08:41:07Z",
      "name": "gh-source",
      "nameWithOwner": "Yarden-zamir/gh-source",
-     "primaryLanguage": {
-      "name": "Python"
-     },
      "recent": 1,
      "releases": {
       "totalCount": 32
-     }
+     },
+     "stargazerCount": 10
     },
     {
      "commits": 0,
@@ -740,13 +673,11 @@
      "last": "",
      "name": "fzf-git",
      "nameWithOwner": "Yarden-zamir/fzf-git",
-     "primaryLanguage": {
-      "name": "Shell"
-     },
      "recent": 0,
      "releases": {
       "totalCount": 0
-     }
+     },
+     "stargazerCount": 0
     },
     {
      "commits": 16,
@@ -758,13 +689,11 @@
      "last": "2026-06-29T15:32:37Z",
      "name": "fzf-tab-source",
      "nameWithOwner": "Yarden-zamir/fzf-tab-source",
-     "primaryLanguage": {
-      "name": "Shell"
-     },
      "recent": 0,
      "releases": {
       "totalCount": 0
-     }
+     },
+     "stargazerCount": 1
     },
     {
      "commits": 13,
@@ -776,13 +705,11 @@
      "last": "2023-06-13T19:59:54Z",
      "name": "eldritch-gpt",
      "nameWithOwner": "Yarden-zamir/eldritch-gpt",
-     "primaryLanguage": {
-      "name": "Python"
-     },
      "recent": 1,
      "releases": {
       "totalCount": 0
-     }
+     },
+     "stargazerCount": 1
     },
     {
      "commits": 53,
@@ -794,13 +721,11 @@
      "last": "2026-07-16T15:39:22Z",
      "name": "zsh-act-completion",
      "nameWithOwner": "Yarden-zamir/zsh-act-completion",
-     "primaryLanguage": {
-      "name": "Python"
-     },
      "recent": 0,
      "releases": {
       "totalCount": 34
-     }
+     },
+     "stargazerCount": 2
     },
     {
      "commits": 25,
@@ -812,13 +737,11 @@
      "last": "2026-12-14T08:04:49Z",
      "name": "install-mssql-odbc",
      "nameWithOwner": "Yarden-zamir/install-mssql-odbc",
-     "primaryLanguage": {
-      "name": "Python"
-     },
      "recent": 2,
      "releases": {
       "totalCount": 3
-     }
+     },
+     "stargazerCount": 4
     },
     {
      "commits": 21,
@@ -830,11 +753,11 @@
      "last": "2024-07-23T13:44:39Z",
      "name": "launch-and-follow-workflow",
      "nameWithOwner": "Yarden-zamir/launch-and-follow-workflow",
-     "primaryLanguage": null,
      "recent": 0,
      "releases": {
       "totalCount": 1
-     }
+     },
+     "stargazerCount": 3
     },
     {
      "commits": 0,
@@ -846,13 +769,11 @@
      "last": "",
      "name": "Create",
      "nameWithOwner": "Yarden-zamir/Create",
-     "primaryLanguage": {
-      "name": "Java"
-     },
      "recent": 0,
      "releases": {
       "totalCount": 0
-     }
+     },
+     "stargazerCount": 0
     },
     {
      "commits": 5,
@@ -864,13 +785,11 @@
      "last": "2023-11-16T14:49:22Z",
      "name": "redirect.dye",
      "nameWithOwner": "Yarden-zamir/redirect.dye",
-     "primaryLanguage": {
-      "name": "HTML"
-     },
      "recent": 1,
      "releases": {
       "totalCount": 0
-     }
+     },
+     "stargazerCount": 1
     },
     {
      "commits": 0,
@@ -882,13 +801,11 @@
      "last": "",
      "name": "AccurateBlockPlacementReforged",
      "nameWithOwner": "Yarden-zamir/AccurateBlockPlacementReforged",
-     "primaryLanguage": {
-      "name": "Java"
-     },
      "recent": 0,
      "releases": {
       "totalCount": 1
-     }
+     },
+     "stargazerCount": 0
     },
     {
      "commits": 0,
@@ -900,13 +817,11 @@
      "last": "",
      "name": "HudCompass",
      "nameWithOwner": "Yarden-zamir/HudCompass",
-     "primaryLanguage": {
-      "name": "Java"
-     },
      "recent": 0,
      "releases": {
       "totalCount": 1
-     }
+     },
+     "stargazerCount": 0
     },
     {
      "commits": 106,
@@ -918,13 +833,11 @@
      "last": "2026-01-16T17:05:11Z",
      "name": "Discord-Github-Bridge",
      "nameWithOwner": "Yarden-zamir/Discord-Github-Bridge",
-     "primaryLanguage": {
-      "name": "JavaScript"
-     },
      "recent": 0,
      "releases": {
       "totalCount": 0
-     }
+     },
+     "stargazerCount": 1
     },
     {
      "commits": 0,
@@ -936,13 +849,11 @@
      "last": "",
      "name": "Create-Diesel-Generators",
      "nameWithOwner": "Yarden-zamir/Create-Diesel-Generators",
-     "primaryLanguage": {
-      "name": "Java"
-     },
      "recent": 0,
      "releases": {
       "totalCount": 0
-     }
+     },
+     "stargazerCount": 0
     },
     {
      "commits": 0,
@@ -954,13 +865,11 @@
      "last": "",
      "name": "docs-1",
      "nameWithOwner": "Yarden-zamir/docs-1",
-     "primaryLanguage": {
-      "name": "HTML"
-     },
      "recent": 0,
      "releases": {
       "totalCount": 0
-     }
+     },
+     "stargazerCount": 0
     },
     {
      "commits": 0,
@@ -972,13 +881,11 @@
      "last": "",
      "name": "theseus",
      "nameWithOwner": "Yarden-zamir/theseus",
-     "primaryLanguage": {
-      "name": "Rust"
-     },
      "recent": 0,
      "releases": {
       "totalCount": 0
-     }
+     },
+     "stargazerCount": 0
     },
     {
      "commits": 0,
@@ -990,13 +897,11 @@
      "last": "",
      "name": "BuildingGadgets2-dist-for-modrinth",
      "nameWithOwner": "Yarden-zamir/BuildingGadgets2-dist-for-modrinth",
-     "primaryLanguage": {
-      "name": "Java"
-     },
      "recent": 0,
      "releases": {
       "totalCount": 0
-     }
+     },
+     "stargazerCount": 0
     },
     {
      "commits": 28,
@@ -1008,13 +913,11 @@
      "last": "2024-03-29T09:11:36Z",
      "name": "word-freq-for-rubin",
      "nameWithOwner": "Yarden-zamir/word-freq-for-rubin",
-     "primaryLanguage": {
-      "name": "Python"
-     },
      "recent": 0,
      "releases": {
       "totalCount": 0
-     }
+     },
+     "stargazerCount": 1
     },
     {
      "commits": 25,
@@ -1026,13 +929,11 @@
      "last": "2024-03-28T19:32:57Z",
      "name": "demo-for-tom",
      "nameWithOwner": "Yarden-zamir/demo-for-tom",
-     "primaryLanguage": {
-      "name": "Python"
-     },
      "recent": 1,
      "releases": {
       "totalCount": 1
-     }
+     },
+     "stargazerCount": 1
     },
     {
      "commits": 18,
@@ -1044,13 +945,11 @@
      "last": "2024-05-26T18:10:34Z",
      "name": "waffle-deck",
      "nameWithOwner": "Yarden-zamir/waffle-deck",
-     "primaryLanguage": {
-      "name": "Python"
-     },
      "recent": 1,
      "releases": {
       "totalCount": 0
-     }
+     },
+     "stargazerCount": 0
     },
     {
      "commits": 22,
@@ -1062,13 +961,11 @@
      "last": "2025-05-27T08:05:11Z",
      "name": "Media-server",
      "nameWithOwner": "Yarden-zamir/Media-server",
-     "primaryLanguage": {
-      "name": "Shell"
-     },
      "recent": 1,
      "releases": {
       "totalCount": 0
-     }
+     },
+     "stargazerCount": 1
     },
     {
      "commits": 10,
@@ -1080,13 +977,11 @@
      "last": "2024-09-01T21:43:43Z",
      "name": "nixos",
      "nameWithOwner": "Yarden-zamir/nixos",
-     "primaryLanguage": {
-      "name": "Nix"
-     },
      "recent": 1,
      "releases": {
       "totalCount": 0
-     }
+     },
+     "stargazerCount": 1
     },
     {
      "commits": 0,
@@ -1098,13 +993,11 @@
      "last": "",
      "name": "cloudpathlib",
      "nameWithOwner": "Yarden-zamir/cloudpathlib",
-     "primaryLanguage": {
-      "name": "Python"
-     },
      "recent": 0,
      "releases": {
       "totalCount": 0
-     }
+     },
+     "stargazerCount": 0
     },
     {
      "commits": 0,
@@ -1116,13 +1009,11 @@
      "last": "",
      "name": "illacceptanything",
      "nameWithOwner": "Yarden-zamir/illacceptanything",
-     "primaryLanguage": {
-      "name": "Ruby"
-     },
      "recent": 0,
      "releases": {
       "totalCount": 0
-     }
+     },
+     "stargazerCount": 0
     },
     {
      "commits": 0,
@@ -1134,13 +1025,11 @@
      "last": "",
      "name": "openapi-python-client",
      "nameWithOwner": "Yarden-zamir/openapi-python-client",
-     "primaryLanguage": {
-      "name": "Python"
-     },
      "recent": 0,
      "releases": {
       "totalCount": 0
-     }
+     },
+     "stargazerCount": 0
     },
     {
      "commits": 1,
@@ -1152,13 +1041,11 @@
      "last": "2026-10-01T09:02:02Z",
      "name": "fuzzy-finder-vision",
      "nameWithOwner": "Yarden-zamir/fuzzy-finder-vision",
-     "primaryLanguage": {
-      "name": "TypeScript"
-     },
      "recent": 1,
      "releases": {
       "totalCount": 0
-     }
+     },
+     "stargazerCount": 0
     },
     {
      "commits": 1,
@@ -1170,13 +1057,11 @@
      "last": "",
      "name": "voice-quad-checkers-arena",
      "nameWithOwner": "Yarden-zamir/voice-quad-checkers-arena",
-     "primaryLanguage": {
-      "name": "TypeScript"
-     },
      "recent": 1,
      "releases": {
       "totalCount": 0
-     }
+     },
+     "stargazerCount": 1
     },
     {
      "commits": 186,
@@ -1188,11 +1073,11 @@
      "last": "2025-07-22T05:00:13Z",
      "name": "hn-news",
      "nameWithOwner": "Yarden-zamir/hn-news",
-     "primaryLanguage": null,
      "recent": 1,
      "releases": {
       "totalCount": 0
-     }
+     },
+     "stargazerCount": 1
     },
     {
      "commits": 373,
@@ -1204,13 +1089,11 @@
      "last": "2026-12-23T08:12:14Z",
      "name": "climbing",
      "nameWithOwner": "Yarden-zamir/climbing",
-     "primaryLanguage": {
-      "name": "JavaScript"
-     },
      "recent": 57,
      "releases": {
       "totalCount": 0
-     }
+     },
+     "stargazerCount": 1
     },
     {
      "commits": 2,
@@ -1222,13 +1105,11 @@
      "last": "2025-06-10T14:01:30Z",
      "name": "YarpTunnelDemo",
      "nameWithOwner": "Yarden-zamir/YarpTunnelDemo",
-     "primaryLanguage": {
-      "name": "C#"
-     },
      "recent": 0,
      "releases": {
       "totalCount": 0
-     }
+     },
+     "stargazerCount": 0
     },
     {
      "commits": 3,
@@ -1240,13 +1121,11 @@
      "last": "2025-08-13T09:50:36Z",
      "name": "fogged-town-cale",
      "nameWithOwner": "Yarden-zamir/fogged-town-cale",
-     "primaryLanguage": {
-      "name": "HTML"
-     },
      "recent": 1,
      "releases": {
       "totalCount": 0
-     }
+     },
+     "stargazerCount": 1
     },
     {
      "commits": 59,
@@ -1258,13 +1137,11 @@
      "last": "2026-12-08T23:41:45Z",
      "name": "vps-manager",
      "nameWithOwner": "Yarden-zamir/vps-manager",
-     "primaryLanguage": {
-      "name": "Python"
-     },
      "recent": 2,
      "releases": {
       "totalCount": 0
-     }
+     },
+     "stargazerCount": 1
     },
     {
      "commits": 10,
@@ -1276,13 +1153,11 @@
      "last": "2025-10-29T08:15:45Z",
      "name": "arc-raiders-heal-shield-calculator",
      "nameWithOwner": "Yarden-zamir/arc-raiders-heal-shield-calculator",
-     "primaryLanguage": {
-      "name": "JavaScript"
-     },
      "recent": 0,
      "releases": {
       "totalCount": 0
-     }
+     },
+     "stargazerCount": 1
     },
     {
      "commits": 2413,
@@ -1294,13 +1169,11 @@
      "last": "2025-12-24T11:56:46Z",
      "name": "ptdye2",
      "nameWithOwner": "Yarden-zamir/ptdye2",
-     "primaryLanguage": {
-      "name": "JavaScript"
-     },
      "recent": 0,
      "releases": {
       "totalCount": 0
-     }
+     },
+     "stargazerCount": 1
     },
     {
      "commits": 2498,
@@ -1312,13 +1185,11 @@
      "last": "2026-01-02T16:48:36Z",
      "name": "Create-Prepare-to-Dye-2",
      "nameWithOwner": "Yarden-zamir/Create-Prepare-to-Dye-2",
-     "primaryLanguage": {
-      "name": "JavaScript"
-     },
      "recent": 0,
      "releases": {
       "totalCount": 0
-     }
+     },
+     "stargazerCount": 0
     },
     {
      "commits": 11,
@@ -1330,13 +1201,11 @@
      "last": "2026-07-27T07:16:52Z",
      "name": "gator",
      "nameWithOwner": "Yarden-zamir/gator",
-     "primaryLanguage": {
-      "name": "Rust"
-     },
      "recent": 0,
      "releases": {
       "totalCount": 2
-     }
+     },
+     "stargazerCount": 1
     },
     {
      "commits": 28,
@@ -1348,31 +1217,27 @@
      "last": "2026-10-12T13:20:16Z",
      "name": "opencode-telegram-bot",
      "nameWithOwner": "Yarden-zamir/opencode-telegram-bot",
-     "primaryLanguage": {
-      "name": "TypeScript"
-     },
      "recent": 2,
      "releases": {
       "totalCount": 0
-     }
+     },
+     "stargazerCount": 1
     },
     {
-     "commits": 1952,
+     "commits": 1971,
      "createdAt": "2026-05-28T14:49:23Z",
      "description": "Deploy GitHub repos to your own VPS with GitHub Actions, with pull request previews",
      "homepageUrl": "https://kitshn.yarden-zamir.com",
      "isArchived": false,
      "isFork": false,
-     "last": "2026-12-25T17:01:21Z",
+     "last": "2026-12-26T07:54:04Z",
      "name": "kitshn",
      "nameWithOwner": "Yarden-zamir/kitshn",
-     "primaryLanguage": {
-      "name": "TypeScript"
-     },
-     "recent": 1907,
+     "recent": 1926,
      "releases": {
-      "totalCount": 620
-     }
+      "totalCount": 636
+     },
+     "stargazerCount": 2
     },
     {
      "commits": 15,
@@ -1384,13 +1249,11 @@
      "last": "2026-10-12T13:20:23Z",
      "name": "opencode-serve",
      "nameWithOwner": "Yarden-zamir/opencode-serve",
-     "primaryLanguage": {
-      "name": "Jinja"
-     },
      "recent": 6,
      "releases": {
       "totalCount": 0
-     }
+     },
+     "stargazerCount": 1
     },
     {
      "commits": 2,
@@ -1402,11 +1265,11 @@
      "last": "2026-06-17T14:30:18Z",
      "name": "design-docs",
      "nameWithOwner": "Yarden-zamir/design-docs",
-     "primaryLanguage": null,
      "recent": 1,
      "releases": {
       "totalCount": 0
-     }
+     },
+     "stargazerCount": 1
     },
     {
      "commits": 10,
@@ -1418,13 +1281,11 @@
      "last": "2026-07-16T15:39:18Z",
      "name": "aism",
      "nameWithOwner": "Yarden-zamir/aism",
-     "primaryLanguage": {
-      "name": "Python"
-     },
      "recent": 0,
      "releases": {
       "totalCount": 5
-     }
+     },
+     "stargazerCount": 1
     },
     {
      "commits": 66,
@@ -1436,13 +1297,11 @@
      "last": "2026-12-25T07:13:33Z",
      "name": "navgator",
      "nameWithOwner": "Yarden-zamir/navgator",
-     "primaryLanguage": {
-      "name": "Rust"
-     },
      "recent": 33,
      "releases": {
       "totalCount": 17
-     }
+     },
+     "stargazerCount": 1
     },
     {
      "commits": 56,
@@ -1454,13 +1313,11 @@
      "last": "2026-11-08T17:48:05Z",
      "name": "sessiongator",
      "nameWithOwner": "Yarden-zamir/sessiongator",
-     "primaryLanguage": {
-      "name": "Rust"
-     },
      "recent": 20,
      "releases": {
       "totalCount": 16
-     }
+     },
+     "stargazerCount": 1
     },
     {
      "commits": 18,
@@ -1472,13 +1329,11 @@
      "last": "2026-07-27T07:23:58Z",
      "name": "issuegator",
      "nameWithOwner": "Yarden-zamir/issuegator",
-     "primaryLanguage": {
-      "name": "Rust"
-     },
      "recent": 0,
      "releases": {
       "totalCount": 2
-     }
+     },
+     "stargazerCount": 1
     },
     {
      "commits": 5,
@@ -1490,13 +1345,11 @@
      "last": "2026-07-06T14:37:44Z",
      "name": "bookmarkctl",
      "nameWithOwner": "Yarden-zamir/bookmarkctl",
-     "primaryLanguage": {
-      "name": "Python"
-     },
      "recent": 0,
      "releases": {
       "totalCount": 2
-     }
+     },
+     "stargazerCount": 1
     },
     {
      "commits": 79,
@@ -1508,13 +1361,11 @@
      "last": "2026-12-15T23:05:45Z",
      "name": "riffle",
      "nameWithOwner": "Yarden-zamir/riffle",
-     "primaryLanguage": {
-      "name": "Python"
-     },
      "recent": 61,
      "releases": {
       "totalCount": 0
-     }
+     },
+     "stargazerCount": 1
     },
     {
      "commits": 9,
@@ -1526,13 +1377,11 @@
      "last": "2026-10-12T13:09:25Z",
      "name": "opencode-openai-proxy",
      "nameWithOwner": "Yarden-zamir/opencode-openai-proxy",
-     "primaryLanguage": {
-      "name": "Python"
-     },
      "recent": 5,
      "releases": {
       "totalCount": 0
-     }
+     },
+     "stargazerCount": 1
     },
     {
      "commits": 78,
@@ -1544,13 +1393,11 @@
      "last": "2026-12-15T23:05:45Z",
      "name": "money",
      "nameWithOwner": "Yarden-zamir/money",
-     "primaryLanguage": {
-      "name": "TypeScript"
-     },
      "recent": 26,
      "releases": {
       "totalCount": 0
-     }
+     },
+     "stargazerCount": 1
     },
     {
      "commits": 4,
@@ -1562,11 +1409,11 @@
      "last": "2026-08-13T08:01:51Z",
      "name": "gh-actions-experiments",
      "nameWithOwner": "Yarden-zamir/gh-actions-experiments",
-     "primaryLanguage": null,
      "recent": 0,
      "releases": {
       "totalCount": 0
-     }
+     },
+     "stargazerCount": 0
     },
     {
      "commits": 0,
@@ -1578,13 +1425,11 @@
      "last": "",
      "name": "herdr",
      "nameWithOwner": "Yarden-zamir/herdr",
-     "primaryLanguage": {
-      "name": "Rust"
-     },
      "recent": 0,
      "releases": {
       "totalCount": 0
-     }
+     },
+     "stargazerCount": 0
     },
     {
      "commits": 86,
@@ -1596,13 +1441,11 @@
      "last": "2026-12-15T23:09:03Z",
      "name": "gr52",
      "nameWithOwner": "Yarden-zamir/gr52",
-     "primaryLanguage": {
-      "name": "HTML"
-     },
      "recent": 57,
      "releases": {
       "totalCount": 1
-     }
+     },
+     "stargazerCount": 1
     },
     {
      "commits": 7,
@@ -1614,13 +1457,11 @@
      "last": "2026-10-12T13:25:50Z",
      "name": "collie-gate",
      "nameWithOwner": "Yarden-zamir/collie-gate",
-     "primaryLanguage": {
-      "name": "Jinja"
-     },
-     "recent": 5,
+     "recent": 4,
      "releases": {
       "totalCount": 0
-     }
+     },
+     "stargazerCount": 1
     },
     {
      "commits": 59,
@@ -1632,13 +1473,11 @@
      "last": "2026-12-15T23:08:59Z",
      "name": "trek-site-template",
      "nameWithOwner": "Yarden-zamir/trek-site-template",
-     "primaryLanguage": {
-      "name": "JavaScript"
-     },
      "recent": 44,
      "releases": {
       "totalCount": 0
-     }
+     },
+     "stargazerCount": 1
     },
     {
      "commits": 60,
@@ -1650,13 +1489,11 @@
      "last": "2026-12-15T23:09:04Z",
      "name": "yam2yam",
      "nameWithOwner": "Yarden-zamir/yam2yam",
-     "primaryLanguage": {
-      "name": "HTML"
-     },
      "recent": 49,
      "releases": {
       "totalCount": 0
-     }
+     },
+     "stargazerCount": 1
     },
     {
      "commits": 892,
@@ -1668,13 +1505,11 @@
      "last": "2026-12-21T10:45:33Z",
      "name": "tick3d",
      "nameWithOwner": "Yarden-zamir/tick3d",
-     "primaryLanguage": {
-      "name": "TypeScript"
-     },
      "recent": 892,
      "releases": {
       "totalCount": 12
-     }
+     },
+     "stargazerCount": 2
     },
     {
      "commits": 10,
@@ -1686,31 +1521,27 @@
      "last": "2026-10-27T08:44:21Z",
      "name": "kitshn-meta",
      "nameWithOwner": "Yarden-zamir/kitshn-meta",
-     "primaryLanguage": {
-      "name": "Python"
-     },
      "recent": 10,
      "releases": {
       "totalCount": 0
-     }
+     },
+     "stargazerCount": 1
     },
     {
-     "commits": 3242,
+     "commits": 3256,
      "createdAt": "2026-10-10T14:12:43Z",
      "description": null,
      "homepageUrl": "https://t3.codes",
      "isArchived": false,
      "isFork": true,
-     "last": "2026-12-25T09:58:39Z",
+     "last": "2026-12-26T07:54:12Z",
      "name": "t3code",
      "nameWithOwner": "Yarden-zamir/t3code",
-     "primaryLanguage": {
-      "name": "TypeScript"
-     },
-     "recent": 3242,
+     "recent": 3256,
      "releases": {
-      "totalCount": 815
-     }
+      "totalCount": 816
+     },
+     "stargazerCount": 1
     },
     {
      "commits": 50,
@@ -1722,13 +1553,11 @@
      "last": "2026-12-20T08:57:00Z",
      "name": "news",
      "nameWithOwner": "Yarden-zamir/news",
-     "primaryLanguage": {
-      "name": "HTML"
-     },
      "recent": 50,
      "releases": {
       "totalCount": 0
-     }
+     },
+     "stargazerCount": 1
     },
     {
      "commits": 16,
@@ -1740,13 +1569,11 @@
      "last": "2026-12-15T23:05:46Z",
      "name": "free-oracle-vps",
      "nameWithOwner": "Yarden-zamir/free-oracle-vps",
-     "primaryLanguage": {
-      "name": "HTML"
-     },
      "recent": 16,
      "releases": {
       "totalCount": 0
-     }
+     },
+     "stargazerCount": 1
     },
     {
      "commits": 76,
@@ -1758,13 +1585,11 @@
      "last": "2026-10-27T10:14:32Z",
      "name": "kitshn-1",
      "nameWithOwner": "Yarden-zamir/kitshn-1",
-     "primaryLanguage": {
-      "name": "Python"
-     },
      "recent": 31,
      "releases": {
       "totalCount": 2
-     }
+     },
+     "stargazerCount": 0
     },
     {
      "commits": 13,
@@ -1776,13 +1601,11 @@
      "last": "2026-12-14T19:13:23Z",
      "name": "psychometric",
      "nameWithOwner": "Yarden-zamir/psychometric",
-     "primaryLanguage": {
-      "name": "JavaScript"
-     },
      "recent": 13,
      "releases": {
       "totalCount": 0
-     }
+     },
+     "stargazerCount": 0
     },
     {
      "commits": 0,
@@ -1794,13 +1617,11 @@
      "last": "",
      "name": "atuin",
      "nameWithOwner": "Yarden-zamir/atuin",
-     "primaryLanguage": {
-      "name": "Rust"
-     },
      "recent": 0,
      "releases": {
       "totalCount": 1
-     }
+     },
+     "stargazerCount": 0
     },
     {
      "commits": 36,
@@ -1812,13 +1633,11 @@
      "last": "2026-12-24T13:59:57Z",
      "name": "claude-proxy",
      "nameWithOwner": "Yarden-zamir/claude-proxy",
-     "primaryLanguage": {
-      "name": "Go"
-     },
      "recent": 36,
      "releases": {
       "totalCount": 9
-     }
+     },
+     "stargazerCount": 1
     },
     {
      "commits": 0,
@@ -1830,13 +1649,11 @@
      "last": "",
      "name": "Handy",
      "nameWithOwner": "Yarden-zamir/Handy",
-     "primaryLanguage": {
-      "name": "Rust"
-     },
      "recent": 0,
      "releases": {
       "totalCount": 0
-     }
+     },
+     "stargazerCount": 0
     },
     {
      "commits": 11,
@@ -1848,13 +1665,11 @@
      "last": "2026-12-15T23:05:45Z",
      "name": "atuin-sync",
      "nameWithOwner": "Yarden-zamir/atuin-sync",
-     "primaryLanguage": {
-      "name": "JavaScript"
-     },
      "recent": 11,
      "releases": {
       "totalCount": 0
-     }
+     },
+     "stargazerCount": 1
     },
     {
      "commits": 8,
@@ -1866,13 +1681,11 @@
      "last": "2026-12-15T23:05:45Z",
      "name": "stremio-subtitle-translator",
      "nameWithOwner": "Yarden-zamir/stremio-subtitle-translator",
-     "primaryLanguage": {
-      "name": "TypeScript"
-     },
      "recent": 8,
      "releases": {
       "totalCount": 0
-     }
+     },
+     "stargazerCount": 1
     },
     {
      "commits": 40,
@@ -1884,13 +1697,11 @@
      "last": "2026-12-24T16:37:01Z",
      "name": "claude-mcp-call",
      "nameWithOwner": "Yarden-zamir/claude-mcp-call",
-     "primaryLanguage": {
-      "name": "Python"
-     },
      "recent": 40,
      "releases": {
       "totalCount": 7
-     }
+     },
+     "stargazerCount": 1
     },
     {
      "commits": 7,
@@ -1902,13 +1713,11 @@
      "last": "2026-12-19T04:56:49Z",
      "name": "watch-slack",
      "nameWithOwner": "Yarden-zamir/watch-slack",
-     "primaryLanguage": {
-      "name": "Python"
-     },
      "recent": 7,
      "releases": {
       "totalCount": 4
-     }
+     },
+     "stargazerCount": 1
     },
     {
      "commits": 12,
@@ -1920,31 +1729,27 @@
      "last": "2026-12-16T14:56:21Z",
      "name": "kitpass",
      "nameWithOwner": "Yarden-zamir/kitpass",
-     "primaryLanguage": {
-      "name": "TypeScript"
-     },
      "recent": 12,
      "releases": {
       "totalCount": 0
-     }
+     },
+     "stargazerCount": 1
     },
     {
-     "commits": 34,
+     "commits": 44,
      "createdAt": "2026-12-16T23:08:31Z",
      "description": "A native macOS launcher built for productivity. Fast, lightweight, and open source.",
      "homepageUrl": "https://tinycast.dev",
      "isArchived": false,
      "isFork": true,
-     "last": "2026-12-25T14:53:58Z",
+     "last": "2026-12-25T22:14:46Z",
      "name": "biggercast",
      "nameWithOwner": "Yarden-zamir/biggercast",
-     "primaryLanguage": {
-      "name": "Swift"
-     },
-     "recent": 34,
+     "recent": 44,
      "releases": {
       "totalCount": 10
-     }
+     },
+     "stargazerCount": 0
     },
     {
      "commits": 23,
@@ -1956,13 +1761,11 @@
      "last": "2026-12-21T08:55:10Z",
      "name": "noamzamir.com",
      "nameWithOwner": "Yarden-zamir/noamzamir.com",
-     "primaryLanguage": {
-      "name": "TypeScript"
-     },
      "recent": 23,
      "releases": {
       "totalCount": 0
-     }
+     },
+     "stargazerCount": 1
     },
     {
      "commits": 27,
@@ -1974,13 +1777,11 @@
      "last": "2026-12-21T09:01:04Z",
      "name": "tal-raz.com",
      "nameWithOwner": "Yarden-zamir/tal-raz.com",
-     "primaryLanguage": {
-      "name": "TypeScript"
-     },
      "recent": 27,
      "releases": {
       "totalCount": 0
-     }
+     },
+     "stargazerCount": 1
     },
     {
      "commits": 16,
@@ -1992,13 +1793,11 @@
      "last": "2026-12-21T08:18:31Z",
      "name": "kitshn-cms",
      "nameWithOwner": "Yarden-zamir/kitshn-cms",
-     "primaryLanguage": {
-      "name": "JavaScript"
-     },
      "recent": 16,
      "releases": {
       "totalCount": 0
-     }
+     },
+     "stargazerCount": 1
     },
     {
      "commits": 13,
@@ -2010,13 +1809,11 @@
      "last": "2026-12-21T09:05:32Z",
      "name": "wadiara.org.il",
      "nameWithOwner": "Yarden-zamir/wadiara.org.il",
-     "primaryLanguage": {
-      "name": "TypeScript"
-     },
      "recent": 13,
      "releases": {
       "totalCount": 0
-     }
+     },
+     "stargazerCount": 1
     },
     {
      "commits": 10,
@@ -2028,13 +1825,11 @@
      "last": "2026-12-18T23:23:45Z",
      "name": "nz-south-island",
      "nameWithOwner": "Yarden-zamir/nz-south-island",
-     "primaryLanguage": {
-      "name": "HTML"
-     },
      "recent": 10,
      "releases": {
       "totalCount": 1
-     }
+     },
+     "stargazerCount": 1
     },
     {
      "commits": 5,
@@ -2046,31 +1841,43 @@
      "last": "2026-12-24T13:14:22Z",
      "name": "dockctl",
      "nameWithOwner": "Yarden-zamir/dockctl",
-     "primaryLanguage": {
-      "name": "TypeScript"
-     },
      "recent": 5,
      "releases": {
       "totalCount": 0
-     }
+     },
+     "stargazerCount": 1
     },
     {
-     "commits": 65,
+     "commits": 85,
      "createdAt": "2026-12-24T20:28:59Z",
      "description": "Two LLMs fight as 3D stickmen. Your prompt is the fighter. Winner gets the Big Cheese.",
      "homepageUrl": "https://stickfight.yarden-zamir.com",
      "isArchived": false,
      "isFork": false,
-     "last": "2026-12-25T16:07:09Z",
+     "last": "2026-12-26T07:23:59Z",
      "name": "stickfight",
      "nameWithOwner": "Yarden-zamir/stickfight",
-     "primaryLanguage": {
-      "name": "Python"
-     },
-     "recent": 65,
+     "recent": 85,
      "releases": {
       "totalCount": 0
-     }
+     },
+     "stargazerCount": 0
+    },
+    {
+     "commits": 4,
+     "createdAt": "2026-12-25T19:47:20Z",
+     "description": "An email starts an agent in T3 Code. Cloudflare Email Routing, one Worker, no polling.",
+     "homepageUrl": null,
+     "isArchived": false,
+     "isFork": false,
+     "last": "2026-12-25T19:54:54Z",
+     "name": "email-to-agent",
+     "nameWithOwner": "Yarden-zamir/email-to-agent",
+     "recent": 4,
+     "releases": {
+      "totalCount": 0
+     },
+     "stargazerCount": 0
     },
     {
      "commits": 2343,
@@ -2082,13 +1889,11 @@
      "last": "2026-03-05T19:07:59Z",
      "name": "Create-Prepare-to-Dye",
      "nameWithOwner": "game-design-driven/Create-Prepare-to-Dye",
-     "primaryLanguage": {
-      "name": "JavaScript"
-     },
      "recent": 0,
      "releases": {
       "totalCount": 996
-     }
+     },
+     "stargazerCount": 29
     },
     {
      "commits": 41,
@@ -2100,13 +1905,11 @@
      "last": "2024-02-03T13:07:13Z",
      "name": "ptdye-plus",
      "nameWithOwner": "game-design-driven/ptdye-plus",
-     "primaryLanguage": {
-      "name": "Java"
-     },
      "recent": 0,
      "releases": {
       "totalCount": 29
-     }
+     },
+     "stargazerCount": 1
     },
     {
      "commits": 0,
@@ -2118,11 +1921,11 @@
      "last": "",
      "name": "test",
      "nameWithOwner": "game-design-driven/test",
-     "primaryLanguage": null,
      "recent": 0,
      "releases": {
       "totalCount": 0
-     }
+     },
+     "stargazerCount": 0
     },
     {
      "commits": 43,
@@ -2134,13 +1937,11 @@
      "last": "2026-02-18T19:05:17Z",
      "name": "ItemConverter",
      "nameWithOwner": "game-design-driven/ItemConverter",
-     "primaryLanguage": {
-      "name": "Kotlin"
-     },
      "recent": 0,
      "releases": {
       "totalCount": 8
-     }
+     },
+     "stargazerCount": 1
     },
     {
      "commits": 20,
@@ -2152,13 +1953,11 @@
      "last": "2026-01-29T08:03:52Z",
      "name": "ColumnQuickSwap",
      "nameWithOwner": "game-design-driven/ColumnQuickSwap",
-     "primaryLanguage": {
-      "name": "Kotlin"
-     },
      "recent": 0,
      "releases": {
       "totalCount": 4
-     }
+     },
+     "stargazerCount": 1
     },
     {
      "commits": 42,
@@ -2170,13 +1969,11 @@
      "last": "2026-02-02T06:30:14Z",
      "name": "TooltipsReforgedDyed",
      "nameWithOwner": "game-design-driven/TooltipsReforgedDyed",
-     "primaryLanguage": {
-      "name": "Java"
-     },
      "recent": 0,
      "releases": {
       "totalCount": 8
-     }
+     },
+     "stargazerCount": 0
     },
     {
      "commits": 35,
@@ -2188,13 +1985,11 @@
      "last": "2026-01-29T08:30:02Z",
      "name": "ae2-personal-me-system",
      "nameWithOwner": "game-design-driven/ae2-personal-me-system",
-     "primaryLanguage": {
-      "name": "Java"
-     },
      "recent": 0,
      "releases": {
       "totalCount": 8
-     }
+     },
+     "stargazerCount": 0
     },
     {
      "commits": 2662,
@@ -2206,13 +2001,11 @@
      "last": "2026-07-05T19:01:24Z",
      "name": "Create-Prepare-to-Dye-2",
      "nameWithOwner": "game-design-driven/Create-Prepare-to-Dye-2",
-     "primaryLanguage": {
-      "name": "JavaScript"
-     },
      "recent": 0,
      "releases": {
       "totalCount": 89
-     }
+     },
+     "stargazerCount": 3
     },
     {
      "commits": 2,
@@ -2224,11 +2017,11 @@
      "last": "2026-01-07T08:12:24Z",
      "name": ".github",
      "nameWithOwner": "game-design-driven/.github",
-     "primaryLanguage": null,
      "recent": 0,
      "releases": {
       "totalCount": 0
-     }
+     },
+     "stargazerCount": 0
     },
     {
      "commits": 62,
@@ -2240,13 +2033,11 @@
      "last": "2026-01-31T19:01:32Z",
      "name": "sim-chat",
      "nameWithOwner": "game-design-driven/sim-chat",
-     "primaryLanguage": {
-      "name": "Java"
-     },
      "recent": 0,
      "releases": {
       "totalCount": 11
-     }
+     },
+     "stargazerCount": 0
     },
     {
      "commits": 19,
@@ -2258,13 +2049,11 @@
      "last": "2026-01-29T08:12:30Z",
      "name": "mod-release-workflow",
      "nameWithOwner": "game-design-driven/mod-release-workflow",
-     "primaryLanguage": {
-      "name": "Python"
-     },
      "recent": 0,
      "releases": {
       "totalCount": 0
-     }
+     },
+     "stargazerCount": 0
     },
     {
      "commits": 2373,
@@ -2276,13 +2065,11 @@
      "last": "2026-12-22T12:22:59Z",
      "name": "cosmoteer-hot-cargo",
      "nameWithOwner": "game-design-driven/cosmoteer-hot-cargo",
-     "primaryLanguage": {
-      "name": "C#"
-     },
      "recent": 2373,
      "releases": {
-      "totalCount": 408
-     }
+      "totalCount": 409
+     },
+     "stargazerCount": 1
     },
     {
      "commits": 291,
@@ -2294,13 +2081,11 @@
      "last": "2026-12-11T11:49:40Z",
      "name": "epub-web-edition",
      "nameWithOwner": "game-design-driven/epub-web-edition",
-     "primaryLanguage": {
-      "name": "Python"
-     },
      "recent": 291,
      "releases": {
       "totalCount": 0
-     }
+     },
+     "stargazerCount": 0
     }
    ],
    "website": "yarden-zamir.com",
@@ -2515,13 +2300,54 @@
     ],
     [
      "2026-12-20",
-     1268
+     1346
     ]
    ]
   }
  },
+ "kitshn": {
+  "at": "2026-12-26T08:08:50Z",
+  "data": [
+   "apk.yarden-zamir.com",
+   "books.yarden-zamir.com",
+   "brew.yarden-zamir.com",
+   "climbing-old.yarden-zamir.com",
+   "climbing.yarden-zamir.com",
+   "cv.yarden-zamir.com",
+   "degreesearch.yarden-zamir.com",
+   "dive.yarden-zamir.com",
+   "edgework.yarden-zamir.com",
+   "eli-raz.yarden-zamir.com",
+   "epub-web-edition.yarden-zamir.com",
+   "florb-packs.yarden-zamir.com",
+   "florb.yarden-zamir.com",
+   "free-oracle-vps.yarden-zamir.com",
+   "gr52.yarden-zamir.com",
+   "groceries.yarden-zamir.com",
+   "hanukkah.yarden-zamir.com",
+   "kitshn-site.yarden-zamir.com",
+   "kitshn.com",
+   "knesset.yarden-zamir.com",
+   "media.yarden-zamir.com",
+   "municipal-shekel.yarden-zamir.com",
+   "news.yarden-zamir.com",
+   "nimble-comet-55.yarden-zamir.com",
+   "nz-south-island.yarden-zamir.com",
+   "onion-climbers.com",
+   "posthog-duckdb.yarden-zamir.com",
+   "psychometric-formulas.yarden-zamir.com",
+   "redcanyon.yarden-zamir.com",
+   "riffle.yarden-zamir.com",
+   "stickfight.yarden-zamir.com",
+   "stremio-subtitles.yarden-zamir.com",
+   "the-riffle.yarden-zamir.com",
+   "tick3d.yarden-zamir.com",
+   "www.yarden-zamir.com",
+   "yam2yam.yarden-zamir.com"
+  ]
+ },
  "modrinth": {
-  "at": "2026-12-25T17:01:36Z",
+  "at": "2026-12-26T08:08:50Z",
   "data": {
    "ae2-personal-me-system": {
     "description": "provides a wearable personal terminal that replaces your inventory key",
@@ -2541,7 +2367,7 @@
    },
    "create-prepare-to-dye": {
     "description": "An opinionated new take on automation based gameplay",
-    "downloads": 57276,
+    "downloads": 57494,
     "own": true,
     "project_type": "modpack",
     "source_url": "https://github.com/game-design-driven/Create-Prepare-to-Dye",
@@ -2549,7 +2375,7 @@
    },
    "create-prepare-to-dye-2": {
     "description": "complex and interesting automation",
-    "downloads": 2038,
+    "downloads": 2054,
     "own": true,
     "project_type": "modpack",
     "source_url": "https://github.com/game-design-driven/Create-Prepare-to-Dye-2",
@@ -2557,7 +2383,7 @@
    },
    "item-converter": {
     "description": "A key to convert the items to another one",
-    "downloads": 8948,
+    "downloads": 8951,
     "own": false,
     "project_type": "mod",
     "source_url": "https://github.com/game-design-driven/ItemConverter",
@@ -2565,7 +2391,7 @@
    },
    "ptdye-plus": {
     "description": "A mod for the Create: Prepare to Dye modpack",
-    "downloads": 16296,
+    "downloads": 16300,
     "own": false,
     "project_type": "mod",
     "source_url": "https://github.com/jasperalani/ptdye-plus",
@@ -2590,14 +2416,14 @@
   }
  },
  "releases": {
-  "at": "2026-12-25T17:01:36Z",
+  "at": "2026-12-26T08:08:50Z",
   "data": {
    "Yarden-zamir/ProjectGear": 1999,
    "Yarden-zamir/bookmarkctl": 7,
    "Yarden-zamir/claude-proxy": 42,
    "Yarden-zamir/gr52": 64,
    "Yarden-zamir/issuegator": 1,
-   "Yarden-zamir/kitshn": 12820,
+   "Yarden-zamir/kitshn": 13196,
    "Yarden-zamir/navgator": 38,
    "Yarden-zamir/nz-south-island": 53,
    "Yarden-zamir/palindromeClient": 31,
@@ -2615,25 +2441,217 @@
   }
  },
  "sites": {
-  "at": "2026-12-25T17:01:36Z",
+  "at": "2026-12-26T08:08:50Z",
   "data": {
-   "Yarden-zamir/climbing": "https://climbing.yarden-zamir.com",
-   "Yarden-zamir/free-oracle-vps": "https://free-oracle-vps.yarden-zamir.com",
-   "Yarden-zamir/gr52": "https://gr52.yarden-zamir.com",
-   "Yarden-zamir/homebrew-tap": "https://brew.yarden-zamir.com",
-   "Yarden-zamir/kitshn": "https://kitshn.com",
-   "Yarden-zamir/news": "https://news.yarden-zamir.com",
-   "Yarden-zamir/nz-south-island": "https://nz-south-island.yarden-zamir.com",
-   "Yarden-zamir/psychometric": "https://psychometric.yarden-zamir.com",
-   "Yarden-zamir/riffle": "https://riffle.yarden-zamir.com",
-   "Yarden-zamir/stickfight": "https://stickfight.yarden-zamir.com",
-   "Yarden-zamir/tick3d": "https://tick3d.yarden-zamir.com",
-   "Yarden-zamir/yam2yam": "https://yam2yam.yarden-zamir.com",
-   "game-design-driven/epub-web-edition": "https://epub-web-edition.yarden-zamir.com"
+   "3tees.yarden-zamir.com": {
+    "live": true,
+    "since": "2025-04-28",
+    "title": "voice-quad-checkers-arena"
+   },
+   "apk.yarden-zamir.com": {
+    "live": true,
+    "since": "2026-12-26",
+    "title": "T3 Code fork Android builds"
+   },
+   "books.yarden-zamir.com": {
+    "live": true,
+    "since": "2026-12-26",
+    "title": "Institutions With Inertia"
+   },
+   "brew.yarden-zamir.com": {
+    "live": true,
+    "since": "2023-02-25",
+    "title": "Yarden's Homebrew tap"
+   },
+   "cale.yarden-zamir.com": {
+    "live": false,
+    "since": "2025-08-13",
+    "title": "cale.yarden-zamir.com"
+   },
+   "changelorg.yarden-zamir.com": {
+    "live": false,
+    "since": "2026-07-08",
+    "title": "changelorg.yarden-zamir.com"
+   },
+   "climbing.yarden-zamir.com": {
+    "live": false,
+    "since": "2025-06-10",
+    "title": "Onion Climbers"
+   },
+   "cv.yarden-zamir.com": {
+    "live": true,
+    "since": "2022-11-21",
+    "title": "cv.yarden-zamir.com"
+   },
+   "degreesearch.yarden-zamir.com": {
+    "live": true,
+    "since": "2026-10-04",
+    "title": "איזה תואר להנדסה"
+   },
+   "dive.yarden-zamir.com": {
+    "live": true,
+    "since": "2026-12-26",
+    "title": "נדיר · משחק טריוויה יומי בעברית"
+   },
+   "edgework.yarden-zamir.com": {
+    "live": true,
+    "since": "2026-12-26",
+    "title": "Character builder · Edgework"
+   },
+   "eli-raz.yarden-zamir.com": {
+    "live": true,
+    "since": "2026-12-26",
+    "title": "אלי רז חוקר הבולענים · אלי רז"
+   },
+   "florb-packs.yarden-zamir.com": {
+    "live": false,
+    "since": "2026-12-26",
+    "title": "florb-packs.yarden-zamir.com"
+   },
+   "florb.yarden-zamir.com": {
+    "live": true,
+    "since": "2026-12-26",
+    "title": "Florb Launcher 4.3"
+   },
+   "free-oracle-vps.yarden-zamir.com": {
+    "live": true,
+    "since": "2026-10-20",
+    "title": "Free Oracle VPS: 4 cores, 24 GB RAM, $0"
+   },
+   "fzf.yarden-zamir.com": {
+    "live": true,
+    "since": "2025-04-28",
+    "title": "fuzzy-finder-vision"
+   },
+   "gr52.yarden-zamir.com": {
+    "live": true,
+    "since": "2026-09-04",
+    "title": "GR52 + אוהל"
+   },
+   "groceries.yarden-zamir.com": {
+    "live": true,
+    "since": "2026-12-26",
+    "title": "הסל השבועי"
+   },
+   "hanukkah.yarden-zamir.com": {
+    "live": true,
+    "since": "2026-12-26",
+    "title": "חידון חנוכה"
+   },
+   "kitshn-site.yarden-zamir.com": {
+    "live": false,
+    "since": "2026-12-26",
+    "title": "kitshn: put your projects online with a drag and drop"
+   },
+   "kitshn.com": {
+    "live": true,
+    "since": "2026-05-28",
+    "title": "kitshn: put your projects online with a drag and drop"
+   },
+   "knesset.yarden-zamir.com": {
+    "live": true,
+    "since": "2026-12-26",
+    "title": "הכנסת שלא רואים · נתוני כנסת פתוחה 2003–2026"
+   },
+   "media.yarden-zamir.com": {
+    "live": true,
+    "since": "2026-12-26",
+    "title": "Films by Yarden Zamir"
+   },
+   "municipal-shekel.yarden-zamir.com": {
+    "live": false,
+    "since": "2026-12-26",
+    "title": "municipal-shekel.yarden-zamir.com"
+   },
+   "n8n.yarden-zamir.com": {
+    "live": false,
+    "since": "2024-05-22",
+    "title": "n8n.yarden-zamir.com"
+   },
+   "news.yarden-zamir.com": {
+    "live": true,
+    "since": "2026-10-13",
+    "title": "The Riffle · Vol. 1 · No. 11 · 19 December 2026"
+   },
+   "nz-south-island.yarden-zamir.com": {
+    "live": true,
+    "since": "2026-12-18",
+    "title": "האי הדרומי: טרקים וריצות"
+   },
+   "onion-climbers.com": {
+    "live": true,
+    "since": "2025-06-10",
+    "title": "Onion Climbers"
+   },
+   "posthog-duckdb.yarden-zamir.com": {
+    "live": true,
+    "since": "2026-12-26",
+    "title": "PostHog Leaves DuckDB"
+   },
+   "prepare-to-dye.yarden-zamir.com": {
+    "live": false,
+    "since": "2025-12-24",
+    "title": "prepare-to-dye.yarden-zamir.com"
+   },
+   "psychometric-formulas.yarden-zamir.com": {
+    "live": true,
+    "since": "2026-12-26",
+    "title": "דף נוסחאות פסיכומטרי"
+   },
+   "psychometric.yarden-zamir.com": {
+    "live": true,
+    "since": "2026-10-17",
+    "title": "פסיכו־דו־קרב"
+   },
+   "redcanyon.yarden-zamir.com": {
+    "live": true,
+    "since": "2026-12-26",
+    "title": "הקניון האדום: גיאולוגיה"
+   },
+   "riffle.yarden-zamir.com": {
+    "live": true,
+    "since": "2026-07-08",
+    "title": "Riffle"
+   },
+   "stickfight.yarden-zamir.com": {
+    "live": true,
+    "since": "2026-12-24",
+    "title": "The Big Cheese"
+   },
+   "stremio-subtitles.yarden-zamir.com": {
+    "live": true,
+    "since": "2026-11-11",
+    "title": "Subtitle Translator"
+   },
+   "the-riffle.yarden-zamir.com": {
+    "live": false,
+    "since": "2026-10-16",
+    "title": "The Riffle · Vol. 1 · No. 11 · 19 December 2026"
+   },
+   "tick3d.yarden-zamir.com": {
+    "live": true,
+    "since": "2026-10-04",
+    "title": "tick3d · 3D tic-tac-toe"
+   },
+   "www.onion-climbers.com": {
+    "live": false,
+    "since": "2026-09-29",
+    "title": "www.onion-climbers.com"
+   },
+   "www.yarden-zamir.com": {
+    "live": true,
+    "since": "2022-11-21",
+    "title": "an open sourced mind🧠"
+   },
+   "yam2yam.yarden-zamir.com": {
+    "live": true,
+    "since": "2026-09-07",
+    "title": "Sea to Sea Dossier"
+   }
   }
  },
  "tap": {
-  "at": "2026-12-25T17:01:36Z",
+  "at": "2026-12-26T08:08:50Z",
   "data": [
    {
     "desc": "Browse, search, and resume Claude Code and opencode sessions with fzf",
@@ -2704,8 +2722,8 @@
    {
     "desc": "Launcher with native per-keyboard remapping",
     "name": "tinycast-fork",
-    "updatedAt": "2026-12-25T01:28:29+02:00",
-    "version": "0.19.1,31.4,8f13308"
+    "updatedAt": "2026-12-25T18:45:47+02:00",
+    "version": "0.19.1,35.3,5770433"
    }
   ]
  }

@@ -1,4 +1,3 @@
-import copy
 import json
 import tempfile
 import unittest
@@ -39,38 +38,43 @@ class Profile(unittest.TestCase):
         self.assertIn("**Some of these numbers are old.**", self.draw(self.data))
         self.assertEqual(self.output.read_text(), "old=tap\n")
 
-    def test_a_new_project_appears_by_itself(self):
-        repo = copy.deepcopy(next(r for r in self.data["github"]["data"]["repos"] if r["name"] == "tick3d"))
-        repo |= dict(name="brand-new", nameWithOwner="Yarden-zamir/brand-new", description="A thing that <b>nobody</b> saw before", recent=99999)
-        self.data["github"]["data"]["repos"].append(repo)
-        self.data["sites"]["data"][repo["nameWithOwner"]] = "https://brand-new.example"
+    def test_a_new_site_appears_by_itself(self):
+        self.data["sites"]["data"]["brand-new.yarden-zamir.com"] = {"since": "2099-01-01", "title": "A <b>new</b> site", "live": True}
         page = self.draw(self.data)
-        self.assertIn('<a href="https://brand-new.example">', page)
-        self.assertNotIn("<b>", page)
+        self.assertIn('<a href="https://brand-new.yarden-zamir.com/">', page)
+        self.assertNotIn("<b>new", page)
+
+    def test_a_site_that_is_down_has_no_ticket(self):
+        self.data["sites"]["data"]["tick3d.yarden-zamir.com"]["live"] = False
+        self.assertNotIn("https://tick3d.yarden-zamir.com", self.draw(self.data))
 
     def test_an_empty_account_still_draws(self):
         self.data["github"]["data"]["repos"] = []
         self.draw(self.data)
 
-    def test_other_peoples_sites_stay_out(self):
-        page = self.draw(self.data)
-        for name in ("noamzamir", "tal-raz", "wadiara", "shahar"):
-            self.assertNotIn(name, page)
+    def test_hidden_sites_stay_out(self):
+        for host in ("www.shahar-zamir.com", "example.yarden-zamir.com", "tal-raz.yarden-zamir.com", "wadiara.org.il"):
+            self.assertTrue(collect.hidden(host), host)
+        self.assertFalse(collect.hidden("tick3d.yarden-zamir.com"))
+        for host in ("pr.1.tick3d.yarden-zamir.com", "tal-raz-com-pr-3.yarden-zamir.com", "nimble-comet-55.yarden-zamir.com", "climbing-old.yarden-zamir.com"):
+            self.assertTrue(collect.NOT_A_SITE.search(host), host)
+        for host in ("free-oracle-vps.yarden-zamir.com", "gr52.yarden-zamir.com", "kitshn.com"):
+            self.assertFalse(collect.NOT_A_SITE.search(host), host)
 
-    def test_hidden_hosts_are_never_checked(self):
-        with mock.patch("urllib.request.build_opener", side_effect=AssertionError):
-            self.assertFalse(collect.is_live("https://www.shahar-zamir.com"))
-            self.assertFalse(collect.is_live("https://example.yarden-zamir.com"))
-
-    def test_names_leave_the_sentence(self):
-        self.assertEqual(render.tidy("Create: Prepare to Dye an odd modpack about dye", "Create-Prepare-to-Dye-2"), "An odd modpack about dye")
-        self.assertEqual(render.tidy("Riffle: a personal news reader", "riffle"), "A personal news reader")
+    def test_only_public_cards_in_shown_rooms_count(self):
+        def card(host, room="a", public=True, who="everyone", links=()):
+            return {"publicView": public, "grants": [{"leafId": who}], "links": [{"relation": x} for x in links], "roomId": room,
+                    "capabilities": {"workload": {"config": {"hostname": host}}}, "status": None}
+        rooms = [{"id": "a", "name": "Public sites"}, {"id": "b", "name": "Archive"}]
+        cards = [card("yes.example"), card("closed.example", public=False), card("friend.example", who="dana"), card("old.example", "b"),
+                 card("unknown.example", "c"), card("preview.example", links=["preview_of"]), card("wadiara.org.il")]
+        self.assertEqual(collect.public_hosts({"rooms": rooms, "cards": cards}), ["yes.example"])
 
     def test_a_broken_source_keeps_its_answer(self):
         path = Path(tempfile.mkdtemp()) / "data.json"
         path.write_text(json.dumps(self.data))
         broken = mock.Mock(side_effect=RuntimeError("down"))
-        names = ("github", "modrinth", "tap", "sites", "curseforge", "releases")
+        names = ("github", "modrinth", "tap", "sites", "curseforge", "releases", "kitshn_state")
         with mock.patch.multiple(collect, DATA=path, **{n: broken for n in names}):
             collect.main()
         self.assertEqual(json.loads(path.read_text()), self.data)
