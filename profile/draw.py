@@ -67,6 +67,19 @@ class Picture:
                 f'<title>{html.escape(self.title)}</title><defs>{letters}</defs>{"".join(self.parts)}</svg>\n')
 
 
+def icon(p, x, y, size, address, name, key):
+    """The icon of a site on a light tile, so a dark icon shows in the dark too. Without one, the first letter in a color."""
+    if address:
+        if p.theme is DARK:
+            p.rect(x, y, size, size, "ink", 4)
+        p.parts.append(f'<clipPath id="tile"><rect x="{x}" y="{y}" width="{size}" height="{size}" rx="4"/></clipPath>'
+                       f'<image href="{html.escape(address)}" x="{x}" y="{y}" width="{size}" height="{size}" clip-path="url(#tile)"/>')
+        return
+    p.rect(x, y, size, size, ("green", "accent", "info", "violet", "coral")[sum(map(ord, key)) % 5], 4, 1.2)
+    letter = next((c for c in name.upper() if c.isalnum()), "?")
+    p.text(x + size / 2 - width(letter, BOLD, 12.5) / 2, y + size / 2 + 4.5, letter, BOLD, 12.5, ON_COLOR)
+
+
 def picture(name, wide, alt, draw, link=None, left=False, start=0, full=None):
     """Saves a light and a dark picture, and returns the HTML that shows the right one. `draw` returns the height.
     `start` and `full` cut one part out of a wider drawing, so its parts can stand side by side or below each other."""

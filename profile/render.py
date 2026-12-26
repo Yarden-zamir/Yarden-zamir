@@ -9,7 +9,7 @@ from pathlib import Path
 import draw
 import shop
 from collect import DATA, LOGIN, NOW, SIGN_DAYS, ago, host_of, is_dead
-from draw import BOLD, LIGHT, MONO, SANS, Picture, boxes, drawable, line, middle, paper, picture, rule, things, width
+from draw import BOLD, LIGHT, MONO, SANS, Picture, boxes, drawable, icon, line, middle, paper, picture, rule, things, width
 
 HERE = Path(__file__).parent
 OLD_AFTER_DAYS = 3
@@ -148,13 +148,12 @@ def build(data):
                 p.text(14, h / 2 + 5.5, name, BOLD, size, "muted")
                 p.tag(w - 11, h / 2 - 8, "back soon", "coral", -7)
                 return 36
-            p.parts.append(f'<path d="M34 5V{h - 3}" stroke="{p.theme["muted"]}" stroke-width="1.3" stroke-dasharray="2.5 3"/>')
-            year = "’" + site["since"][2:4]
-            p.text(20 - width(year, MONO, 11.5) / 2, h / 2 + 4.5, year, MONO, 11.5, "muted")
+            p.parts.append(f'<path d="M36 5V{h - 3}" stroke="{p.theme["muted"]}" stroke-width="1.3" stroke-dasharray="2.5 3"/>')
+            icon(p, 11, h / 2 - 9, 19, site.get("icon"), name, host)
             size = 15.5
-            while width(name, BOLD, size) > w - 56:
+            while width(name, BOLD, size) > w - 57:
                 size -= 0.3
-            p.text(43, h / 2 + 5.5, name, BOLD, size)
+            p.text(44, h / 2 + 5.5, name, BOLD, size)
             return 36
         title = "back soon" if site.get("down") else site["title"] if site["title"] != host else ""
         return picture("ticket-" + re.sub(r"[^a-z0-9]+", "-", host), 187, f"{name}: {title}" if title else name, draw, f"https://{host}/")

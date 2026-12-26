@@ -77,13 +77,13 @@ class Profile(unittest.TestCase):
         self.assertIn(collect.mark("old.example"), found["off"])
         self.assertNotIn("old.example", json.dumps(found))
 
-    def check(self, known, answers, shown=(), off=()):
+    def check(self, known, answers, shown=(), off=(), icons={}):
         """Runs the site check with made-up answers, and returns the entries by host."""
         self.data["github"]["data"]["repos"] = []
         self.data["sites"] = {"data": known}
         self.data["kitshn"]["data"] = {"shown": ["up.yarden-zamir.com", *shown], "off": [collect.mark(h) for h in off]}
         answers = {"up.yarden-zamir.com": "Up"} | answers
-        with mock.patch.object(collect, "certificates", return_value=set()), mock.patch.object(collect, "look", side_effect=lambda h: (answers.get(h), "")):
+        with mock.patch.object(collect, "certificates", return_value=set()), mock.patch.object(collect, "look", side_effect=lambda h: (answers.get(h), "", icons.get(h, []))):
             return collect.sites(self.data)
 
     def test_a_site_that_is_down_says_back_soon_for_three_days(self):
@@ -124,6 +124,29 @@ class Profile(unittest.TestCase):
         self.assertNotIn("my-fork", self.page(self.data))
         fork["week"] = 7
         self.assertIn("my-fork 7", self.page(self.data))
+
+    def test_a_site_shows_its_own_icon(self):
+        png = lambda n: b"\x89PNG" + bytes([n])
+        files = {"a": png(1), "b": png(2), "c": png(2), "d": b"<html>no icon</html>"}
+        hosts = {name: f"{name}.yarden-zamir.com" for name in "abcde"}
+        icons = {hosts[n]: [n] for n in "abcd"} | {hosts["e"]: ["down"]}
+        was = {hosts["e"]: {"title": "E", "live": True, "since": "2026-01-01", "icon": "data:old"}}
+
+        def fetch(link, tries):
+            if link == "down":
+                raise TimeoutError
+            return files[link]
+        with mock.patch.object(collect, "fetch", side_effect=fetch):
+            found = self.check(was | {hosts[n]: {"title": n, "live": True, "since": "2026-01-01"} for n in "abcd"},
+                               {host: name.upper() for name, host in hosts.items()}, icons=icons)
+        self.assertEqual(found[hosts["a"]]["icon"], collect.as_picture(png(1)))
+        self.assertEqual([found[hosts[n]]["icon"] for n in "bcd"], ["", "", ""])  # Two share one, and one has none.
+        self.assertEqual(found[hosts["e"]]["icon"], "data:old")  # The icon did not answer today, so the last one stays.
+
+    def test_the_best_icon_comes_first(self):
+        page = """<link rel="apple-touch-icon" href="/big.png"><link rel=icon sizes="16x16" href=/16.png><link rel="icon" sizes="48x48" href="/48.png">
+                  <link rel="mask-icon" href="/mask.svg"><link rel="stylesheet" href="/x.css"><link rel="shortcut icon" type="image/svg+xml" href='/a.svg?x=1&amp;y=2'>"""
+        self.assertEqual(collect.icon_links(page), ["/a.svg?x=1&y=2", "/48.png", "/16.png", "/big.png"])
 
     def test_the_newest_commit_comes_first(self):
         sites = {f"{n}.yarden-zamir.com": {"title": n, "live": True, "since": "2026-12-26", "changed": day}
