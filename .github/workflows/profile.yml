@@ -47,7 +47,16 @@ jobs:
           git diff --cached --quiet && exit 0
           git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
             commit -q -m "chore: update the profile page"
-          git push || { git pull --rebase -q && git push; }
+          git push && exit 0
+          # Somebody pushed during this run. Keep their code and put the page of this run on top.
+          page=$(git rev-parse HEAD)
+          git fetch -q --depth 1 origin "$BRANCH"
+          git reset -q --hard FETCH_HEAD
+          git checkout -q "$page" -- README.md profile/data.json profile/img
+          git diff --cached --quiet && exit 0
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
+            commit -q -m "chore: update the profile page"
+          git push
       - name: Keep the schedule on # GitHub turns a schedule off after 60 quiet days. This starts the count again.
         if: ${{ !cancelled() && github.ref_name == github.event.repository.default_branch }}
         run: gh workflow enable profile.yml
