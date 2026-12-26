@@ -1,3 +1,4 @@
+import datetime as dt
 import json
 import tempfile
 import unittest
@@ -5,7 +6,9 @@ from pathlib import Path
 from unittest import mock
 
 import collect
+import draw
 import render
+import shop
 
 
 class Profile(unittest.TestCase):
@@ -16,8 +19,8 @@ class Profile(unittest.TestCase):
         root = Path(tempfile.mkdtemp())
         (root / "profile").mkdir()
         (root / "profile/intro.md").write_text("Hello")
-        for name, value in (("HERE", root / "profile"), ("IMG", root / "profile/img")):
-            patch = mock.patch.object(render, name, value)
+        for module, name, value in ((render, "HERE", root / "profile"), (draw, "IMG", root / "profile/img")):
+            patch = mock.patch.object(module, name, value)
             patch.start()
             self.addCleanup(patch.stop)
         self.readme = root / "README.md"
@@ -25,32 +28,32 @@ class Profile(unittest.TestCase):
         mock.patch.dict("os.environ", {"GITHUB_OUTPUT": str(root / "out"), "ACCOUNT_NUMBERS": ""}).start()
         self.output = root / "out"
 
-    def draw(self, data):
+    def page(self, data):
         render.build(data)
         return self.readme.read_text()
 
     def test_fresh_numbers_have_no_warning(self):
-        self.assertNotIn("are old", self.draw(self.data))
+        self.assertNotIn("are old", self.page(self.data))
         self.assertEqual(self.output.read_text(), "old=\n")
 
     def test_one_old_source_is_reported(self):
         self.data["tap"]["at"] = collect.ago(4)
-        self.assertIn("**Some of these numbers are old.**", self.draw(self.data))
+        self.assertIn("**Some of these numbers are old.**", self.page(self.data))
         self.assertEqual(self.output.read_text(), "old=tap\n")
 
     def test_a_new_site_appears_by_itself(self):
         self.data["sites"]["data"]["brand-new.yarden-zamir.com"] = {"since": "2099-01-01", "title": "A <b>new</b> site", "live": True}
-        page = self.draw(self.data)
+        page = self.page(self.data)
         self.assertIn('<a href="https://brand-new.yarden-zamir.com/">', page)
         self.assertNotIn("<b>new", page)
 
     def test_a_site_that_is_down_has_no_ticket(self):
         self.data["sites"]["data"]["tick3d.yarden-zamir.com"]["live"] = False
-        self.assertNotIn("https://tick3d.yarden-zamir.com", self.draw(self.data))
+        self.assertNotIn("https://tick3d.yarden-zamir.com", self.page(self.data))
 
     def test_an_empty_account_still_draws(self):
         self.data["github"]["data"]["repos"] = []
-        self.draw(self.data)
+        self.page(self.data)
 
     def test_hidden_sites_stay_out(self):
         for host in ("www.shahar-zamir.com", "example.yarden-zamir.com", "shahar-zamir.yarden-zamir.com"):
@@ -68,11 +71,65 @@ class Profile(unittest.TestCase):
         rooms = [{"id": "a", "name": "Public sites"}, {"id": "b", "name": "Archive"}]
         cards = [card("yes.example"), card("closed.example", public=False), card("friend.example", who="dana"), card("old.example", "b"),
                  card("unknown.example", "c"), card("preview.example", links=["preview_of"]), card("shahar-zamir.com"), card("money.yarden-zamir.com", "b")]
-        self.assertEqual(collect.public_hosts({"rooms": rooms, "cards": cards}), ["money.yarden-zamir.com", "yes.example"])
+        found = collect.public_hosts({"rooms": rooms, "cards": cards})
+        self.assertEqual(found["shown"], ["money.yarden-zamir.com", "yes.example"])
+        self.assertIn(collect.mark("old.example"), found["off"])
+        self.assertNotIn("old.example", json.dumps(found))
+
+    def check(self, known, answers, shown=(), off=()):
+        """Runs the site check with made-up answers, and returns the entries by host."""
+        self.data["github"]["data"]["repos"] = []
+        self.data["sites"] = {"data": known}
+        self.data["kitshn"]["data"] = {"shown": ["up.yarden-zamir.com", *shown], "off": [collect.mark(h) for h in off]}
+        answers = {"up.yarden-zamir.com": "Up"} | answers
+        with mock.patch.object(collect, "certificates", return_value=set()), mock.patch.object(collect, "look", side_effect=answers.get):
+            return collect.sites(self.data)
+
+    def test_a_site_that_is_down_says_back_soon_for_three_days(self):
+        host = "shop.yarden-zamir.com"
+        was = {host: {"title": "Shop", "live": True, "since": "2026-01-01", "kitshn": False}}
+        first = self.check(was, {host: None})[host]
+        self.assertEqual((first["live"], first["down"]), (False, collect.NOW.strftime("%Y-%m-%d")))
+        self.data = json.loads(collect.DATA.read_text())
+        for source in self.data.values():
+            source["at"] = collect.ago(0)
+        for days, ticket in ((0, True), (2, True), (3, False), (9, False)):
+            self.data["sites"]["data"][host] = first | {"down": collect.ago(days)[:10]}
+            self.assertEqual("back soon" in self.page(self.data), ticket, days)
+        again = self.check({host: first}, {host: "Shop"})[host]
+        self.assertTrue(again["live"])
+        self.assertNotIn("down", again)
+
+    def test_a_site_that_yarden_takes_off_the_map_gets_no_sign(self):
+        host = "shop.yarden-zamir.com"
+        was = {host: {"title": "Shop", "live": True, "since": "2026-01-01", "kitshn": True}}
+        self.assertNotIn(host, self.check(was, {host: "Shop"}, off=[host]))  # Moved to Archive, still open.
+        self.assertNotIn("down", self.check(was, {host: ""})[host])  # Made private, so a login answers.
+        self.assertIn("down", self.check(was, {host: None}, shown=[host])[host])  # Still on the map, but broken.
+
+    def test_a_dead_project_with_a_new_commit_rises_for_a_week(self):
+        repo = {"nameWithOwner": "Yarden-zamir/eldritch-gpt", "isFork": False, "createdAt": "2020-01-01", "last": "2023-06-13"}
+        alive = repo | {"last": collect.ago(0)}
+        now = collect.rise({"repos": [repo]}, {"repos": [alive]})
+        self.assertIn(repo["nameWithOwner"], now["risen"])
+        self.assertIn(repo["nameWithOwner"], collect.rise(now, {"repos": [alive]})["risen"])
+        now["risen"] = {repo["nameWithOwner"]: collect.ago(8)[:10]}
+        self.assertEqual(collect.rise(now, {"repos": [alive]})["risen"], {})
+        self.data["github"]["data"]["risen"] = {repo["nameWithOwner"]: collect.ago(0)[:10]}
+        self.page(self.data)
+
+    def test_the_cat_has_a_mood_for_every_day(self):
+        today = dt.date(2026, 12, 26)
+        days = lambda *counts: [[str(today - dt.timedelta(days=len(counts) - 1 - i)), n] for i, n in enumerate(counts)]
+        for counts, mood in (((5, 0, 0), "asleep"), ((5, 0, 0, 0, 0), "holiday"), ((0, 9, 0), "bored"), ((9, 10, 3), "working"),
+                             ((0, 2, 50), "focused"), ((0, 100, 0), "amazed"), ((0, 0, 300), "overclocked")):
+            self.assertEqual(shop.mood(days(*counts), "2014-07-16", False, today), mood)
+        self.assertEqual(shop.mood(days(0, 0), "2014-07-16", True, today), "spooked")
+        self.assertEqual(shop.mood(days(0, 0), "2014-12-26", True, today), "party")
 
     def test_old_account_numbers_are_reported(self):
         self.data["account"]["at"] = collect.ago(4)
-        self.draw(self.data)
+        self.page(self.data)
         self.assertEqual(self.output.read_text(), "old=account\n")
 
     def test_a_broken_source_keeps_its_answer(self):

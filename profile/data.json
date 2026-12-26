@@ -15,7 +15,7 @@
   }
  },
  "curseforge": {
-  "at": "2026-12-26T09:04:02Z",
+  "at": "2026-12-26T09:22:05Z",
   "data": {
    "ae2-personal-me-system": 395,
    "columnquickswap": 146,
@@ -25,9 +25,68 @@
   }
  },
  "github": {
-  "at": "2026-12-26T09:04:02Z",
+  "at": "2026-12-26T09:22:05Z",
   "data": {
-   "contributions": 16519,
+   "contributions": 16527,
+   "days": [
+    [
+     "2026-12-13",
+     99
+    ],
+    [
+     "2026-12-14",
+     84
+    ],
+    [
+     "2026-12-15",
+     179
+    ],
+    [
+     "2026-12-16",
+     248
+    ],
+    [
+     "2026-12-17",
+     104
+    ],
+    [
+     "2026-12-18",
+     67
+    ],
+    [
+     "2026-12-19",
+     40
+    ],
+    [
+     "2026-12-20",
+     174
+    ],
+    [
+     "2026-12-21",
+     101
+    ],
+    [
+     "2026-12-22",
+     350
+    ],
+    [
+     "2026-12-23",
+     94
+    ],
+    [
+     "2026-12-24",
+     364
+    ],
+    [
+     "2026-12-25",
+     257
+    ],
+    [
+     "2026-12-26",
+     50
+    ]
+   ],
+   "joined": "2014-07-16",
    "name": "Yarden zamir",
    "repos": [
     {
@@ -1535,18 +1594,18 @@
      "stargazerCount": 1
     },
     {
-     "commits": 3272,
+     "commits": 3275,
      "createdAt": "2026-10-10T14:12:43Z",
      "description": null,
      "homepageUrl": "https://t3.codes",
      "isArchived": false,
      "isFork": true,
-     "last": "2026-12-26T08:56:57Z",
+     "last": "2026-12-26T09:11:43Z",
      "name": "t3code",
      "nameWithOwner": "Yarden-zamir/t3code",
-     "recent": 3272,
+     "recent": 3275,
      "releases": {
-      "totalCount": 818
+      "totalCount": 819
      },
      "stargazerCount": 1
     },
@@ -2074,7 +2133,7 @@
      "nameWithOwner": "game-design-driven/cosmoteer-hot-cargo",
      "recent": 2373,
      "releases": {
-      "totalCount": 408
+      "totalCount": 409
      },
      "stargazerCount": 1
     },
@@ -2095,6 +2154,7 @@
      "stargazerCount": 0
     }
    ],
+   "risen": {},
    "website": "yarden-zamir.com",
    "weeks": [
     [
@@ -2307,63 +2367,74 @@
     ],
     [
      "2026-12-20",
-     1382
+     1390
     ]
    ]
   }
  },
  "kitshn": {
-  "at": "2026-12-26T09:04:02Z",
-  "data": [
-   "apk.yarden-zamir.com",
-   "books.yarden-zamir.com",
-   "brew.yarden-zamir.com",
-   "climbing-old.yarden-zamir.com",
-   "climbing.yarden-zamir.com",
-   "cv.yarden-zamir.com",
-   "degreesearch.yarden-zamir.com",
-   "dive.yarden-zamir.com",
-   "edgework.yarden-zamir.com",
-   "eli-raz.yarden-zamir.com",
-   "epub-web-edition.yarden-zamir.com",
-   "florb-packs.yarden-zamir.com",
-   "florb.yarden-zamir.com",
-   "free-oracle-vps.yarden-zamir.com",
-   "gr52.yarden-zamir.com",
-   "groceries.yarden-zamir.com",
-   "hanukkah.yarden-zamir.com",
-   "hot-cargo-features.yarden-zamir.com",
-   "kitshn-site.yarden-zamir.com",
-   "kitshn.com",
-   "knesset.yarden-zamir.com",
-   "media.yarden-zamir.com",
-   "model-orchestration.yarden-zamir.com",
-   "money.yarden-zamir.com",
-   "municipal-shekel.yarden-zamir.com",
-   "news.yarden-zamir.com",
-   "nimble-comet-55.yarden-zamir.com",
-   "noamzamir.com",
-   "noamzamir.yarden-zamir.com",
-   "nz-south-island.yarden-zamir.com",
-   "onion-climbers.com",
-   "posthog-duckdb.yarden-zamir.com",
-   "prints.yarden-zamir.com",
-   "psychometric-formulas.yarden-zamir.com",
-   "redcanyon.yarden-zamir.com",
-   "riffle.yarden-zamir.com",
-   "stickfight.yarden-zamir.com",
-   "stremio-subtitles.yarden-zamir.com",
-   "tal-raz.com",
-   "tal-raz.yarden-zamir.com",
-   "the-riffle.yarden-zamir.com",
-   "tick3d.yarden-zamir.com",
-   "wadiara.yarden-zamir.com",
-   "www.yarden-zamir.com",
-   "yam2yam.yarden-zamir.com"
-  ]
+  "at": "2026-12-26T09:22:05Z",
+  "data": {
+   "off": [
+    "3c22e83daee775d8",
+    "4cab9aab85009ff5",
+    "a9ae9242f99d055f",
+    "c950b2331c492d2f",
+    "cf6200c2929115fa",
+    "d68a60caaa1c8f9a",
+    "fdec14e7ef7b2053"
+   ],
+   "shown": [
+    "apk.yarden-zamir.com",
+    "books.yarden-zamir.com",
+    "brew.yarden-zamir.com",
+    "climbing-old.yarden-zamir.com",
+    "climbing.yarden-zamir.com",
+    "cv.yarden-zamir.com",
+    "degreesearch.yarden-zamir.com",
+    "dive.yarden-zamir.com",
+    "edgework.yarden-zamir.com",
+    "eli-raz.yarden-zamir.com",
+    "epub-web-edition.yarden-zamir.com",
+    "florb-packs.yarden-zamir.com",
+    "florb.yarden-zamir.com",
+    "free-oracle-vps.yarden-zamir.com",
+    "gr52.yarden-zamir.com",
+    "groceries.yarden-zamir.com",
+    "hanukkah.yarden-zamir.com",
+    "hot-cargo-features.yarden-zamir.com",
+    "kitshn-site.yarden-zamir.com",
+    "kitshn.com",
+    "knesset.yarden-zamir.com",
+    "media.yarden-zamir.com",
+    "model-orchestration.yarden-zamir.com",
+    "money.yarden-zamir.com",
+    "municipal-shekel.yarden-zamir.com",
+    "news.yarden-zamir.com",
+    "nimble-comet-55.yarden-zamir.com",
+    "noamzamir.com",
+    "noamzamir.yarden-zamir.com",
+    "nz-south-island.yarden-zamir.com",
+    "onion-climbers.com",
+    "posthog-duckdb.yarden-zamir.com",
+    "prints.yarden-zamir.com",
+    "psychometric-formulas.yarden-zamir.com",
+    "redcanyon.yarden-zamir.com",
+    "riffle.yarden-zamir.com",
+    "stickfight.yarden-zamir.com",
+    "stremio-subtitles.yarden-zamir.com",
+    "tal-raz.com",
+    "tal-raz.yarden-zamir.com",
+    "the-riffle.yarden-zamir.com",
+    "tick3d.yarden-zamir.com",
+    "wadiara.yarden-zamir.com",
+    "www.yarden-zamir.com",
+    "yam2yam.yarden-zamir.com"
+   ]
+  }
  },
  "modrinth": {
-  "at": "2026-12-26T09:04:02Z",
+  "at": "2026-12-26T09:22:05Z",
   "data": {
    "ae2-personal-me-system": {
     "description": "provides a wearable personal terminal that replaces your inventory key",
@@ -2383,7 +2454,7 @@
    },
    "create-prepare-to-dye": {
     "description": "An opinionated new take on automation based gameplay",
-    "downloads": 57526,
+    "downloads": 57540,
     "own": true,
     "project_type": "modpack",
     "source_url": "https://github.com/game-design-driven/Create-Prepare-to-Dye",
@@ -2391,7 +2462,7 @@
    },
    "create-prepare-to-dye-2": {
     "description": "complex and interesting automation",
-    "downloads": 2060,
+    "downloads": 2061,
     "own": true,
     "project_type": "modpack",
     "source_url": "https://github.com/game-design-driven/Create-Prepare-to-Dye-2",
@@ -2407,7 +2478,7 @@
    },
    "ptdye-plus": {
     "description": "A mod for the Create: Prepare to Dye modpack",
-    "downloads": 16300,
+    "downloads": 16301,
     "own": false,
     "project_type": "mod",
     "source_url": "https://github.com/jasperalani/ptdye-plus",
@@ -2432,14 +2503,14 @@
   }
  },
  "releases": {
-  "at": "2026-12-26T09:04:02Z",
+  "at": "2026-12-26T09:22:05Z",
   "data": {
    "Yarden-zamir/ProjectGear": 1999,
    "Yarden-zamir/bookmarkctl": 7,
    "Yarden-zamir/claude-proxy": 42,
    "Yarden-zamir/gr52": 64,
    "Yarden-zamir/issuegator": 1,
-   "Yarden-zamir/kitshn": 13229,
+   "Yarden-zamir/kitshn": 13231,
    "Yarden-zamir/navgator": 38,
    "Yarden-zamir/nz-south-island": 53,
    "Yarden-zamir/palindromeClient": 31,
@@ -2457,254 +2528,304 @@
   }
  },
  "sites": {
-  "at": "2026-12-26T09:04:02Z",
+  "at": "2026-12-26T09:22:05Z",
   "data": {
    "3tees.yarden-zamir.com": {
+    "kitshn": false,
     "live": true,
     "since": "2025-04-28",
     "title": "voice-quad-checkers-arena"
    },
    "apk.yarden-zamir.com": {
+    "kitshn": true,
     "live": true,
     "since": "2026-12-26",
     "title": "T3 Code fork Android builds"
    },
    "books.yarden-zamir.com": {
+    "kitshn": true,
     "live": true,
     "since": "2026-12-26",
     "title": "Institutions With Inertia"
    },
    "brew.yarden-zamir.com": {
+    "kitshn": true,
     "live": true,
     "since": "2023-02-25",
     "title": "Yarden's Homebrew tap"
    },
    "cale.yarden-zamir.com": {
+    "kitshn": false,
     "live": false,
     "since": "2025-08-13",
     "title": "cale.yarden-zamir.com"
    },
    "changelorg.yarden-zamir.com": {
+    "kitshn": false,
     "live": false,
     "since": "2026-07-08",
     "title": "changelorg.yarden-zamir.com"
    },
    "climbing.yarden-zamir.com": {
+    "kitshn": true,
     "live": false,
     "since": "2025-06-10",
     "title": "Onion Climbers"
    },
    "cv.yarden-zamir.com": {
+    "kitshn": true,
     "live": true,
     "since": "2022-11-21",
     "title": "cv.yarden-zamir.com"
    },
    "degreesearch.yarden-zamir.com": {
+    "kitshn": true,
     "live": true,
     "since": "2026-10-04",
     "title": "איזה תואר להנדסה"
    },
    "dive.yarden-zamir.com": {
+    "kitshn": true,
     "live": true,
     "since": "2026-12-26",
     "title": "נדיר · משחק טריוויה יומי בעברית"
    },
    "edgework.yarden-zamir.com": {
+    "kitshn": true,
     "live": true,
     "since": "2026-12-26",
     "title": "Character builder · Edgework"
    },
    "eli-raz.yarden-zamir.com": {
+    "kitshn": true,
     "live": true,
     "since": "2026-12-26",
     "title": "אלי רז חוקר הבולענים · אלי רז"
    },
    "florb-packs.yarden-zamir.com": {
+    "kitshn": true,
     "live": false,
     "since": "2026-12-26",
     "title": "florb-packs.yarden-zamir.com"
    },
    "florb.yarden-zamir.com": {
+    "kitshn": true,
     "live": true,
     "since": "2026-12-26",
     "title": "Florb Launcher 4.3"
    },
    "free-oracle-vps.yarden-zamir.com": {
+    "kitshn": true,
     "live": true,
     "since": "2026-10-20",
     "title": "Free Oracle VPS: 4 cores, 24 GB RAM, $0"
    },
    "fzf.yarden-zamir.com": {
+    "kitshn": false,
     "live": true,
     "since": "2025-04-28",
     "title": "fuzzy-finder-vision"
    },
    "gr52.yarden-zamir.com": {
+    "kitshn": true,
     "live": true,
     "since": "2026-09-04",
     "title": "GR52 + אוהל"
    },
    "groceries.yarden-zamir.com": {
+    "kitshn": true,
     "live": true,
     "since": "2026-12-26",
     "title": "הסל השבועי"
    },
    "hanukkah.yarden-zamir.com": {
+    "kitshn": true,
     "live": true,
     "since": "2026-12-26",
     "title": "חידון חנוכה"
    },
    "hot-cargo-features.yarden-zamir.com": {
+    "kitshn": true,
     "live": true,
     "since": "2026-12-26",
     "title": "Hot Cargo Features"
    },
    "kitshn-site.yarden-zamir.com": {
+    "kitshn": true,
     "live": false,
     "since": "2026-12-26",
     "title": "kitshn: put your projects online with a drag and drop"
    },
    "kitshn.com": {
+    "kitshn": true,
     "live": true,
     "since": "2026-05-28",
     "title": "kitshn: put your projects online with a drag and drop"
    },
    "knesset.yarden-zamir.com": {
+    "kitshn": true,
     "live": true,
     "since": "2026-12-26",
     "title": "הכנסת שלא רואים · נתוני כנסת פתוחה 2003–2026"
    },
    "media.yarden-zamir.com": {
+    "kitshn": true,
     "live": true,
     "since": "2026-12-26",
     "title": "Films by Yarden Zamir"
    },
    "model-orchestration.yarden-zamir.com": {
+    "kitshn": true,
     "live": true,
     "since": "2026-12-26",
     "title": "Modern AI model orchestration · Yarden Zamir"
    },
    "money.yarden-zamir.com": {
+    "kitshn": true,
     "live": true,
     "since": "2026-07-29",
     "title": "money — budget"
    },
    "municipal-shekel.yarden-zamir.com": {
+    "kitshn": true,
     "live": false,
     "since": "2026-12-26",
     "title": "municipal-shekel.yarden-zamir.com"
    },
    "n8n.yarden-zamir.com": {
+    "kitshn": false,
     "live": false,
     "since": "2024-05-22",
     "title": "n8n.yarden-zamir.com"
    },
    "news.yarden-zamir.com": {
+    "kitshn": true,
     "live": true,
     "since": "2026-10-13",
     "title": "The Riffle · Vol. 1 · No. 11 · 19 December 2026"
    },
    "noamzamir.com": {
+    "kitshn": true,
     "live": true,
     "since": "2026-12-18",
     "title": "נועם זמיר — להפוך את הבית שלכם לבית אמיתי"
    },
    "noamzamir.yarden-zamir.com": {
+    "kitshn": true,
     "live": false,
     "since": "2026-12-26",
     "title": "נועם זמיר — להפוך את הבית שלכם לבית אמיתי"
    },
    "nz-south-island.yarden-zamir.com": {
+    "kitshn": true,
     "live": true,
     "since": "2026-12-18",
     "title": "האי הדרומי: טרקים וריצות"
    },
    "onion-climbers.com": {
+    "kitshn": true,
     "live": true,
     "since": "2025-06-10",
     "title": "Onion Climbers"
    },
    "posthog-duckdb.yarden-zamir.com": {
+    "kitshn": true,
     "live": true,
     "since": "2026-12-26",
     "title": "PostHog Leaves DuckDB"
    },
    "prepare-to-dye.yarden-zamir.com": {
+    "kitshn": false,
     "live": false,
     "since": "2025-12-24",
     "title": "prepare-to-dye.yarden-zamir.com"
    },
    "prints.yarden-zamir.com": {
+    "kitshn": true,
     "live": true,
     "since": "2026-12-26",
     "title": "Print Lab · Yarden Zamir"
    },
    "psychometric-formulas.yarden-zamir.com": {
+    "kitshn": true,
     "live": true,
     "since": "2026-12-26",
     "title": "דף נוסחאות פסיכומטרי"
    },
    "psychometric.yarden-zamir.com": {
+    "kitshn": false,
     "live": true,
     "since": "2026-10-17",
     "title": "פסיכו־דו־קרב"
    },
    "redcanyon.yarden-zamir.com": {
+    "kitshn": true,
     "live": true,
     "since": "2026-12-26",
     "title": "הקניון האדום: גיאולוגיה"
    },
    "riffle.yarden-zamir.com": {
+    "kitshn": true,
     "live": true,
     "since": "2026-07-08",
     "title": "Riffle"
    },
    "stickfight.yarden-zamir.com": {
+    "kitshn": true,
     "live": true,
     "since": "2026-12-24",
     "title": "The Big Cheese"
    },
    "stremio-subtitles.yarden-zamir.com": {
+    "kitshn": true,
     "live": true,
     "since": "2026-11-11",
     "title": "Subtitle Translator"
    },
    "tal-raz.com": {
+    "kitshn": true,
     "live": true,
     "since": "2026-12-18",
     "title": "טל רז — תכשיט של טיול | ואדי עארה מזוית אחרת — מפגש בין נוף, אומנויות ותרבויות"
    },
    "tal-raz.yarden-zamir.com": {
+    "kitshn": true,
     "live": false,
     "since": "2026-12-26",
     "title": "טל רז — תכשיט של טיול | ואדי עארה מזוית אחרת — מפגש בין נוף, אומנויות ותרבויות"
    },
    "the-riffle.yarden-zamir.com": {
+    "kitshn": true,
     "live": false,
     "since": "2026-10-16",
     "title": "The Riffle · Vol. 1 · No. 11 · 19 December 2026"
    },
    "tick3d.yarden-zamir.com": {
+    "kitshn": true,
     "live": true,
     "since": "2026-10-04",
     "title": "tick3d · 3D tic-tac-toe"
    },
    "wadiara.yarden-zamir.com": {
+    "kitshn": true,
     "live": true,
     "since": "2026-12-26",
     "title": "מרבד ירוק — ואדי עארה | מארג של אנשים, תרבויות ונופים"
    },
    "www.onion-climbers.com": {
+    "kitshn": false,
     "live": false,
     "since": "2026-09-29",
     "title": "www.onion-climbers.com"
    },
    "www.yarden-zamir.com": {
+    "kitshn": true,
     "live": true,
     "since": "2022-11-21",
     "title": "an open sourced mind🧠"
    },
    "yam2yam.yarden-zamir.com": {
+    "kitshn": true,
     "live": true,
     "since": "2026-09-07",
     "title": "Sea to Sea Dossier"
@@ -2712,7 +2833,7 @@
   }
  },
  "tap": {
-  "at": "2026-12-26T09:04:02Z",
+  "at": "2026-12-26T09:22:05Z",
   "data": [
    {
     "desc": "Browse, search, and resume Claude Code and opencode sessions with fzf",
