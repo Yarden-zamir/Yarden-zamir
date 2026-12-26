@@ -15,7 +15,7 @@
   }
  },
  "curseforge": {
-  "at": "2026-12-26T08:22:16Z",
+  "at": "2026-12-26T08:24:11Z",
   "data": {
    "ae2-personal-me-system": 395,
    "columnquickswap": 146,
@@ -25,9 +25,9 @@
   }
  },
  "github": {
-  "at": "2026-12-26T08:22:16Z",
+  "at": "2026-12-26T08:24:11Z",
   "data": {
-   "contributions": 16489,
+   "contributions": 16492,
    "name": "Yarden zamir",
    "repos": [
     {
@@ -207,16 +207,16 @@
      "stargazerCount": 1
     },
     {
-     "commits": 41,
+     "commits": 42,
      "createdAt": "2022-01-18T09:03:46Z",
      "description": "My GitHub profile README",
      "homepageUrl": null,
      "isArchived": false,
      "isFork": false,
-     "last": "2026-10-02T18:05:35Z",
+     "last": "2026-12-26T08:23:17Z",
      "name": "Yarden-zamir",
      "nameWithOwner": "Yarden-zamir/Yarden-zamir",
-     "recent": 6,
+     "recent": 7,
      "releases": {
       "totalCount": 0
      },
@@ -1231,16 +1231,16 @@
      "stargazerCount": 1
     },
     {
-     "commits": 1972,
+     "commits": 1973,
      "createdAt": "2026-05-28T14:49:23Z",
      "description": "Deploy GitHub repos to your own VPS with GitHub Actions, with pull request previews",
      "homepageUrl": "https://kitshn.yarden-zamir.com",
      "isArchived": false,
      "isFork": false,
-     "last": "2026-12-26T08:17:10Z",
+     "last": "2026-12-26T08:23:27Z",
      "name": "kitshn",
      "nameWithOwner": "Yarden-zamir/kitshn",
-     "recent": 1927,
+     "recent": 1928,
      "releases": {
       "totalCount": 636
      },
@@ -2307,13 +2307,13 @@
     ],
     [
      "2026-12-20",
-     1352
+     1355
     ]
    ]
   }
  },
  "kitshn": {
-  "at": "2026-12-26T08:22:16Z",
+  "at": "2026-12-26T08:24:11Z",
   "data": [
    "apk.yarden-zamir.com",
    "books.yarden-zamir.com",
@@ -2363,7 +2363,7 @@
   ]
  },
  "modrinth": {
-  "at": "2026-12-26T08:22:16Z",
+  "at": "2026-12-26T08:24:11Z",
   "data": {
    "ae2-personal-me-system": {
     "description": "provides a wearable personal terminal that replaces your inventory key",
@@ -2432,7 +2432,7 @@
   }
  },
  "releases": {
-  "at": "2026-12-26T08:22:16Z",
+  "at": "2026-12-26T08:24:11Z",
   "data": {
    "Yarden-zamir/ProjectGear": 1999,
    "Yarden-zamir/bookmarkctl": 7,
@@ -2457,7 +2457,7 @@
   }
  },
  "sites": {
-  "at": "2026-12-26T08:22:16Z",
+  "at": "2026-12-26T08:24:11Z",
   "data": {
    "3tees.yarden-zamir.com": {
     "live": true,
@@ -2712,7 +2712,7 @@
   }
  },
  "tap": {
-  "at": "2026-12-26T08:22:16Z",
+  "at": "2026-12-26T08:24:11Z",
   "data": [
    {
     "desc": "Browse, search, and resume Claude Code and opencode sessions with fzf",
