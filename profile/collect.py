@@ -70,7 +70,7 @@ def graphql(query, **variables):
 
 
 REPOS = """query($owner:String!,$after:String){repositoryOwner(login:$owner){repositories(first:50,after:$after,privacy:PUBLIC,ownerAffiliations:OWNER){
-pageInfo{hasNextPage endCursor} nodes{name nameWithOwner description homepageUrl isFork isArchived createdAt stargazerCount releases{totalCount}}}}}"""
+pageInfo{hasNextPage endCursor} nodes{databaseId name nameWithOwner description homepageUrl isFork isArchived createdAt stargazerCount releases{totalCount}}}}}"""
 
 
 def github():
@@ -215,13 +215,13 @@ def hidden(host):
 
 
 def look(host):
-    """The title of the page that a stranger gets at this host. "" is an answer without a public page, such as a login.
-    None is no answer at all."""
+    """The title of the page that a stranger gets at this host, and the day of its kitshn release, if it names one.
+    The title "" is an answer without a public page, such as a login. None is no answer at all."""
     url = f"https://{host}/"
     try:
         socket.getaddrinfo(host, 443)
     except OSError:
-        return None
+        return None, ""
     opener = urllib.request.build_opener(NoRedirect)
     for n in range(3):
         try:
@@ -229,23 +229,25 @@ def look(host):
                 try:
                     with opener.open(urllib.request.Request(url, headers=AGENT), timeout=10) as r:
                         kind = r.headers.get("Content-Type", "")
+                        release = re.match(r"(20\d\d)(\d\d)(\d\d)(\d\d)(\d\d)", r.headers.get("x-kitshn-release", ""))
+                        day = "{}-{}-{}T{}:{}".format(*release.groups()) if release else ""
                         if "application/pdf" in kind:
-                            return host
+                            return host, day
                         if "text/html" not in kind:
-                            return ""
+                            return "", ""
                         title = re.search(r"<title[^>]*>([^<]*)", r.read(200_000).decode(errors="ignore"), re.I)
-                        return html.unescape(title[1]).strip() if title and title[1].strip() else host
+                        return html.unescape(title[1]).strip() if title and title[1].strip() else host, day
                 except urllib.error.HTTPError as e:
                     target = urllib.parse.urljoin(url, e.headers.get("Location") or "")
                     if e.code not in (301, 302, 303, 307, 308) or host_of(target) != host_of(url) or re.search(r"/auth|log-?in|sign_?in", target):
                         if e.code < 500:
-                            return ""
+                            return "", ""
                         raise
                     url = target
-            return ""
+            return "", ""
         except (urllib.error.URLError, TimeoutError, ConnectionError, ValueError):
             time.sleep(2 * n)
-    return None
+    return None, ""
 
 
 def kitshn_state():
@@ -263,7 +265,7 @@ def mark(host):
 
 def public_hosts(state):
     rooms = {r["id"]: r["name"] for r in state["rooms"]}
-    found, off = set(), set()
+    found, off, source = set(), set(), {}
     for card in state["cards"]:
         open_to_all = card["publicView"] and any(g["leafId"] == "everyone" for g in card["grants"])
         preview = any(link["relation"] == "preview_of" for link in card["links"])
@@ -275,11 +277,14 @@ def public_hosts(state):
         shown = rooms.get(card["roomId"], "Private") not in HIDDEN_ROOMS or hosts & SHOWN
         if shown and not any(map(hidden, hosts)):
             found |= hosts
+            # The id of a card that a repository deploys holds the number of that repository.
+            if number := re.match(r"app-.*?-(\d{6,})(-|$)", card["id"]):
+                source |= dict.fromkeys(hosts, int(number[1]))
         else:
             off |= hosts
     if not found:
         raise RuntimeError("kitshn shows no public site")
-    return {"shown": sorted(found), "off": sorted(map(mark, off - found))}
+    return {"shown": sorted(found), "off": sorted(map(mark, off - found)), "repos": source}
 
 
 def certificates(domain):
@@ -307,7 +312,19 @@ def sites(data):
     hosts = sorted(h for h in hosts if not hidden(h) and not NOT_A_SITE.search(h) and h not in skip and h != domain)
 
     with cf.ThreadPoolExecutor(24) as pool:
-        titles = dict(zip(hosts, pool.map(look, hosts)))
+        answers = dict(zip(hosts, pool.map(look, hosts)))
+    titles = {host: title for host, (title, _) in answers.items()}
+    numbers = {r["databaseId"]: r for r in gh["repos"]}
+    by_name = {r["name"].lower(): r for r in gh["repos"] if not r["isFork"]}
+    private = json.loads(os.environ.get("ACCOUNT_NUMBERS") or "{}").get("private_last", {})
+
+    def last_commit(host):
+        """The day of the last commit behind a site. A site without a repository has the day of its last release, if known."""
+        number = data["kitshn"]["data"].get("repos", {}).get(host)
+        repo = numbers.get(number) or repos.get(host) or by_name.get(host) or by_name.get((titles[host] or "").lower())
+        repo = repo or next((r for r in gh["repos"] if not r["isFork"] and host_of(r["homepageUrl"] or "") == host), None)
+        return (repo or {}).get("last") or private.get(str(number)) or answers[host][1] or known.get(host, {}).get("changed", "")
+
     # One site can answer at several hosts, with the same title or the same first word. Keep the shortest one.
     best, seen = [], set()
     for host in sorted((h for h in hosts if titles[h]), key=lambda h: (len(h), h)):
@@ -322,7 +339,7 @@ def sites(data):
         was, title = known.get(host, {}), titles[host]
         if not was and not title:
             continue
-        entry = {"title": title or was["title"], "live": host in best, "kitshn": host in shown or was.get("kitshn", False),
+        entry = {"changed": last_commit(host), "title": title or was["title"], "live": host in best, "kitshn": host in shown or was.get("kitshn", False),
                  "since": was.get("since") or (repos[host]["createdAt"][:10] if host in repos else today)}
         # A site that kitshn no longer shows was closed on purpose, so it gets no sign.
         broken = title is None and (host in shown or not entry["kitshn"]) or title == "" and host in shown

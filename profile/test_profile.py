@@ -66,13 +66,14 @@ class Profile(unittest.TestCase):
 
     def test_only_public_cards_in_shown_rooms_count(self):
         def card(host, room="a", public=True, who="everyone", links=()):
-            return {"publicView": public, "grants": [{"leafId": who}], "links": [{"relation": x} for x in links], "roomId": room,
+            return {"publicView": public, "grants": [{"leafId": who}], "links": [{"relation": x} for x in links], "roomId": room, "id": "app-thing-1234567-prod",
                     "capabilities": {"workload": {"config": {"hostname": host}}}, "status": None}
         rooms = [{"id": "a", "name": "Public sites"}, {"id": "b", "name": "Archive"}]
         cards = [card("yes.example"), card("closed.example", public=False), card("friend.example", who="dana"), card("old.example", "b"),
                  card("unknown.example", "c"), card("preview.example", links=["preview_of"]), card("shahar-zamir.com"), card("money.yarden-zamir.com", "b")]
         found = collect.public_hosts({"rooms": rooms, "cards": cards})
         self.assertEqual(found["shown"], ["money.yarden-zamir.com", "yes.example"])
+        self.assertEqual(found["repos"]["yes.example"], 1234567)
         self.assertIn(collect.mark("old.example"), found["off"])
         self.assertNotIn("old.example", json.dumps(found))
 
@@ -82,7 +83,7 @@ class Profile(unittest.TestCase):
         self.data["sites"] = {"data": known}
         self.data["kitshn"]["data"] = {"shown": ["up.yarden-zamir.com", *shown], "off": [collect.mark(h) for h in off]}
         answers = {"up.yarden-zamir.com": "Up"} | answers
-        with mock.patch.object(collect, "certificates", return_value=set()), mock.patch.object(collect, "look", side_effect=answers.get):
+        with mock.patch.object(collect, "certificates", return_value=set()), mock.patch.object(collect, "look", side_effect=lambda h: (answers.get(h), "")):
             return collect.sites(self.data)
 
     def test_a_site_that_is_down_says_back_soon_for_three_days(self):
@@ -106,6 +107,13 @@ class Profile(unittest.TestCase):
         self.assertNotIn(host, self.check(was, {host: "Shop"}, off=[host]))  # Moved to Archive, still open.
         self.assertNotIn("down", self.check(was, {host: ""})[host])  # Made private, so a login answers.
         self.assertIn("down", self.check(was, {host: None}, shown=[host])[host])  # Still on the map, but broken.
+
+    def test_the_newest_commit_comes_first(self):
+        sites = {f"{n}.yarden-zamir.com": {"title": n, "live": True, "since": "2026-12-26", "changed": day}
+                 for n, day in (("aaa", ""), ("bbb", "2026-12-01"), ("ccc", "2026-12-25"))}
+        self.data["sites"]["data"] = sites
+        page = self.page(self.data)
+        self.assertEqual(sorted(sites, key=lambda h: page.index(f'"https://{h}/"')), ["ccc.yarden-zamir.com", "bbb.yarden-zamir.com", "aaa.yarden-zamir.com"])
 
     def test_a_dead_project_with_a_new_commit_rises_for_a_week(self):
         repo = {"nameWithOwner": "Yarden-zamir/eldritch-gpt", "isFork": False, "createdAt": "2020-01-01", "last": "2023-06-13"}

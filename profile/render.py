@@ -46,8 +46,9 @@ def build(data):
                  ("CurseForge", sum(data["curseforge"]["data"].values()), "violet"),
                  ("GitHub", sum(data["releases"]["data"].values()), "accent")]
     total = sum(n for _, n, _ in downloads)
+    # The site with the newest commit comes first. Sites without a known commit or release stand at the end.
     live = sorted(((h, s) for h, s in sites.items() if s["live"]), key=lambda s: s[0])
-    live.sort(key=lambda s: s[1]["since"], reverse=True)
+    live.sort(key=lambda s: (s[1].get("changed", ""), s[1]["since"]), reverse=True)
     tap = sorted(tap, key=lambda f: f["updatedAt"], reverse=True)
     domain = host_of(github["website"])
     at = {name: dt.datetime.fromisoformat(source["at"]) for name, source in data.items()}
