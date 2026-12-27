@@ -2,6 +2,7 @@ name: Profile page
 
 # Draws README.md twice a day. It needs no secret and no outside action, so nothing in here expires.
 on:
+  # profile/send-account.sh starts it twice a day. This is the backup, and GitHub often runs it hours late.
   schedule: [{ cron: "17 4,16 * * *" }]
   workflow_dispatch:
   push:
