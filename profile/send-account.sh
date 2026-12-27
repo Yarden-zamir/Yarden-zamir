@@ -25,4 +25,6 @@ numbers=$(gh api graphql -F id="$id" -f query='query($id:ID!){viewer{
       private_grave: ([$r[] | select(.createdAt < $grave and ((.defaultBranchRef.target.history.nodes[0].committedDate // "") < $grave))] | length)
     }}')
 gh variable set ACCOUNT_NUMBERS --repo Yarden-zamir/Yarden-zamir --body "$numbers"
+# GitHub starts a scheduled run hours late, or not at all. So this machine starts the drawing, and the schedule is the backup.
+gh workflow run profile.yml --repo Yarden-zamir/Yarden-zamir --ref main
 echo "$numbers"
