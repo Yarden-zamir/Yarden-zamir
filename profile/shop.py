@@ -23,7 +23,6 @@ MOODS = {
     "amazed": "A black cat with huge eyes: 100 contributions or more.",
     "overclocked": "A black cat with spinning eyes and a coffee: 300 contributions or more.",
 }
-SCREEN = {"party": "hooray", "spooked": "BOO", "holiday": "closed-ish", "asleep": "zzz", "bored": "...", "amazed": "beep!!", "overclocked": "beepbeep"}
 
 
 def mood(days, joined, risen, today):
@@ -155,17 +154,17 @@ def checkout(p, week, mood, icons={}):
             spot += 1
         left = len(small) - spot
     if not week:
-        p.text(12, floor - 14, "Nothing on the belt this week. Suspicious.", SANS, 14, "muted")
+        p.text(12, floor - 14, "No commits in the last 7 days", SANS, 14, "muted")
     path(p, f"M640 {floor}V{floor - 34}h40V{floor}", "stone", "ink")
     path(p, f"M646 {floor - 26}h28", stroke="coral", thick=3)
     path(p, f"M673 {floor - 90}V{floor - 34}", stroke="ink", thick=3)
     p.rect(626, floor - 140, 94, 50, INK, 5, 1.5)
-    p.text(636, floor - 120, SCREEN.get(mood, "beep"), MONO, 13, "#6ee7a0")
-    p.text(636, floor - 102, f"x{len(week)}", BOLD, 16, "#6ee7a0")
+    p.text(636, floor - 120, "this week", MONO, 13, "#6ee7a0")
+    p.text(636, floor - 102, str(len(week)), BOLD, 16, "#6ee7a0")
     cat(p, 776, floor, mood)
-    note = "The last 7 days. The number is my commits this week."
+    note = "My commits in the last 7 days"
     if left:
-        note = f"The last 7 days, and {left} more projects in the cart."
+        note += f", {left} more projects not shown"
     p.text(4, floor + 35, note, SANS, 12.5, "muted")
     return floor + 44
 
@@ -174,8 +173,8 @@ def everything(p, projects):
     x, right = 26, p.width - 29
     if p.height:
         paper(p)
-    middle(p, 44, "The full receipt", BOLD, 22)
-    middle(p, 62, "every public project, by commits from me", SANS, 13, "muted")
+    middle(p, 44, "All projects", BOLD, 22)
+    middle(p, 62, "my commits in each public project", SANS, 13, "muted")
     rule(p, x, right, 76)
     y = 98
     for r in projects:
@@ -187,6 +186,4 @@ def everything(p, projects):
         y += 18.5
     rule(p, x, right, y - 4)
     line(p, x, right, y + 22, "Commits, all time", f"{sum(r['commits'] for r in projects):,}", 16)
-    line(p, x, right, y + 46, "Finished", "pending", 16)
-    middle(p, y + 76, "Thank you for scrolling", MONO, 12, "muted")
-    return y + 104
+    return y + 52
