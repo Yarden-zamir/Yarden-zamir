@@ -98,7 +98,7 @@ def build(data):
             p.text(at_x, y + 17, note, SANS, 12.5, "muted")
             at_x += width(note, SANS, 12.5) + 14
         y += 25 + boxes(p, downloads, x, y + 25) + 22
-        graveyard = f"{drawable(risen[0])} is back from the dead!" if risen else "projects with no commit from me in 2+ years"
+        graveyard = f"{drawable(risen[0])} has a new commit" if risen else "projects with no commit from me in 2+ years"
         for name, n, note, shapes in (("Graveyard", grave, graveyard, ["stone"] * grave),
                                       ("Tourist forks", tourists, "forked, looked around, never committed", ["bag"] * tourists)):
             line(p, x, right, y, name, str(n))
@@ -111,9 +111,8 @@ def build(data):
             y += 24 + 19 * math.ceil((n + 2 * extra) / 27) + 21
         rule(p, x, right, y - 8)
         middle(p, y + 17, f"Live on the web: {len(live)}", BOLD, 15)
-        middle(p, y + 35, "tear off a ticket", SANS, 13, "muted")
-        middle(p, y + 58, "No refunds on abandoned projects", MONO, 11.5, "muted")
-        return y + 84
+        middle(p, y + 41, "No refunds on abandoned projects", MONO, 11.5, "muted")
+        return y + 67
 
     def menu(p):
         x, right = 24, p.width - 27
@@ -129,7 +128,7 @@ def build(data):
             y += 22
         rule(p, x, right, y - 8)
         middle(p, y + 14, f"$ brew tap {TAP}", MONO, 12.5)
-        middle(p, y + 32, "click for the menu", SANS, 12.5, "muted")
+        middle(p, y + 32, f"brew.{domain}", SANS, 12.5, "muted")
         return y + 54
 
     def ticket(host, site):
@@ -170,15 +169,15 @@ def build(data):
     # A fork counts here too: the belt shows where the work went.
     week = sorted((r for r in github["repos"] if r["week"] and r["name"] != LOGIN and not r["name"].startswith(".")), key=lambda r: (r["week"], r["last"]), reverse=True)
     mood = shop.mood(github["days"], github["joined"], bool(risen), day.date())
-    scene = f"{shop.MOODS[mood]} It stands at the checkout. On the belt: the {len(week)} projects of this week, " + ", ".join(f"{r['name']} {r['week']}" for r in week)
+    scene = f"{shop.MOODS[mood]} {len(week)} projects with my commits in the last 7 days: " + ", ".join(f"{r['name']} {r['week']}" for r in week)
     # Two halves: beside each other on a desktop, below each other on a phone.
     checkout = "".join(picture(f"checkout-{i + 1}", shop.WIDE // 2, scene if i == 0 else "", lambda p: shop.checkout(p, week, mood, data.get("icons", {}).get("data", {})), start=i * shop.WIDE // 2, full=shop.WIDE) for i in (0, 1))
     everything = sorted((r for r in own if not r["name"].startswith(".")), key=lambda r: r["commits"], reverse=True)
     long = picture("everything", 440, f"All {len(everything)} public projects by commits: " + ", ".join(f"{r['name']} {r['commits']}" for r in everything), lambda p: shop.everything(p, everything))
     page = ["<!-- profile/render.py writes this file twice a day. Edit profile/intro.md or the script, not this file. -->",
             (HERE / "intro.md").read_text().strip(), checkout, " ".join(pictures), '<br clear="left">',
-            f"<details><summary><b>Print the full receipt</b> (it is long)</summary><br>\n\n{long}\n\n</details>",
-            f"<sub>{status} This page draws itself twice a day. [All {len(own)} projects](https://github.com/{LOGIN}?tab=repositories)</sub>"]
+            f"<details><summary><b>All projects by commits</b></summary><br>\n\n{long}\n\n</details>",
+            f"<sub>{status} [All {len(own)} projects](https://github.com/{LOGIN}?tab=repositories)</sub>"]
     (HERE.parent / "README.md").write_text("\n\n".join(page) + "\n")
     if output := os.environ.get("GITHUB_OUTPUT"):
         with open(output, "a") as f:
