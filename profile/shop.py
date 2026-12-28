@@ -159,7 +159,7 @@ def checkout(p, week, mood, icons={}):
     path(p, f"M646 {floor - 26}h28", stroke="coral", thick=3)
     path(p, f"M673 {floor - 90}V{floor - 34}", stroke="ink", thick=3)
     p.rect(626, floor - 140, 94, 50, INK, 5, 1.5)
-    p.text(636, floor - 120, "this week", MONO, 13, "#6ee7a0")
+    p.text(636, floor - 120, "projects", MONO, 13, "#6ee7a0")
     p.text(636, floor - 102, str(len(week)), BOLD, 16, "#6ee7a0")
     cat(p, 776, floor, mood)
     note = "My commits in the last 7 days"
